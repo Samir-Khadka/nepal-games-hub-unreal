@@ -15,15 +15,24 @@ ABallActor::ABallActor()
 	BallCollision->SetEnableGravity(true);
 	BallCollision->SetCollisionProfileName(TEXT("PhysicsActor"));
 
-	if (BallPhysicsMaterial)
-	{
-		BallCollision->SetPhysMaterialOverride(BallPhysicsMaterial);
-	}
-
 	BallMesh = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("BallMesh"));
 	BallMesh->SetupAttachment(BallCollision);
 	BallMesh->SetSimulatePhysics(false);
 	BallMesh->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+}
+
+void ABallActor::BeginPlay()
+{
+	Super::BeginPlay();
+
+	// The physics material is assigned in the editor, so it is only
+	// known after construction. Applying it here — not in the
+	// constructor, where it can only ever be null — is what makes the
+	// assignment take effect.
+	if (BallPhysicsMaterial)
+	{
+		BallCollision->SetPhysMaterialOverride(BallPhysicsMaterial);
+	}
 }
 
 void ABallActor::Kick(FVector Direction, float Power)

@@ -1,5 +1,6 @@
 // AI controller for teammates and opponents: formation holding,
-// forward runs, pressing, marking and goalkeeping.
+// defensive line, forward runs, pressing, goal-side marking, set
+// pieces and goalkeeping.
 #pragma once
 
 #include "CoreMinimal.h"
@@ -32,17 +33,35 @@ public:
 	UFUNCTION(BlueprintCallable, Category = "StreetFootball|AI")
 	void HoldFormationPosition();
 
+	// Defenders shift as a unit, holding a line goal-side of the ball.
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|AI")
+	void HoldDefensiveLine();
+
 	UFUNCTION(BlueprintCallable, Category = "StreetFootball|AI")
 	void MakeForwardRun();
 
 	UFUNCTION(BlueprintCallable, Category = "StreetFootball|AI")
 	void PressBallCarrier();
 
+	// Mark an opponent goal-side: between the opponent and our goal.
 	UFUNCTION(BlueprintCallable, Category = "StreetFootball|AI")
 	void MarkOpponent(AFootballerCharacter* Opponent);
 
+	// Take a position for a corner (attacking or defending).
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|AI")
+	void TakeCornerPosition(bool bAttacking);
+
+	// Take a position for a free kick (attacking or defending).
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|AI")
+	void TakeFreeKickPosition(bool bAttacking);
+
 	UFUNCTION(BlueprintCallable, Category = "StreetFootball|AI")
 	void PositionGoalkeeper();
+
+	// True when the ball is travelling toward our goal fast enough
+	// that the keeper should dive for it.
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|AI")
+	bool ShouldDiveForSave(FVector BallVelocity) const;
 
 	UFUNCTION(BlueprintCallable, Category = "StreetFootball|AI")
 	void DiveForSave(FVector BallDirection);

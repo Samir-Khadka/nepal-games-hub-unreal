@@ -21,9 +21,13 @@ open in the Unreal Editor on a Windows PC.
 - **Platform:** Windows first. Android packaging is a later step, not part of
   this scaffold.
 - **Game:** 11v11 football simulation — full matches, formations, rated
-  squads, shootouts, a league table, and Dream-Team-style squad building.
+  18-player squads with substitutions (5 max, at stoppages/halftime),
+  restarts (kickoff, throw-in, corner, goal kick), extra time and a
+  proper shootout for knockout ties, match stats and an events feed,
+  camera states with dynamic zoom, and Dream-Team-style squad building.
   Touch controls in the eFootball Mobile shape (virtual stick + Pass /
   Through / Shoot / Sprint / Switch buttons), plus keyboard and gamepad.
+  Fouls, offside and cards are deliberately NOT in this version.
 - **Teams:** four fictional Nepali street sides — Thamel Strikers, Patan
   Kings, Boudha Boys, Lakeside Rovers. No real clubs, players or brands
   anywhere, and no Konami/eFootball code, art or logos. Everything here is
@@ -42,13 +46,23 @@ Source/StreetFootball/
   StreetFootball.h/.cpp      Module entry point
   StreetFootballGameInstance.h/.cpp
   TeamData.h                 DataTable row structs (teams + players)
-  StreetFootballGameMode.h/.cpp    Match flow: kickoff, halves, goals, shootout
-  StreetFootballPlayerController.h/.cpp  Input, possession, switching
+  StreetFootballGameMode.h/.cpp    Match flow: halves, restarts, subs,
+                             extra time, shootout, stats, events feed
+  StreetFootballPlayerController.h/.cpp  Input, possession, switching,
+                             hold-to-charge shooting, wide camera view
   FootballerCharacter.h/.cpp  Movement, stamina, pass/shoot/tackle
   BallActor.h/.cpp           Ball physics (UE physics, not hand-rolled)
-  FootballAIController.h/.cpp     Teammates, opponents, goalkeeper
-  BroadcastCameraActor.h/.cpp     Elevated broadcast camera
-  FootballHUD.h/.cpp         Score bug, clock, stamina
+  FootballAIController.h/.cpp     Teammates, defensive line, marking,
+                             set pieces, goalkeeper
+  BroadcastCameraActor.h/.cpp     Elevated broadcast camera (4 states,
+                             dynamic zoom, goal celebration)
+  FootballHUD.h/.cpp         Score bug, clock, stamina, events feed,
+                             stats screen, subs, goal banner, shot charge
+tests/
+  verify_logic.py            Standalone logic harness (no engine needed)
+  static_checks.py           uproject / INI / C++ structure checks
+.github/workflows/
+  scaffold-check.yml         Runs both checks on every push
 Content/
   Maps/        StadiumMain level (created in the editor — see README inside)
   Characters/  Footballer meshes + animation (editor)
@@ -70,6 +84,19 @@ files and in `SETUP.md`. In short: create the StadiumMain map, import or
 assign a character mesh (the UE mannequin is the starting point), build the
 pitch/stadium/materials, lay out the UMG menus and HUD, import the two CSVs
 as DataTables, then compile and package for Windows.
+
+## Checks you can run without the editor
+
+```bash
+python3 tests/verify_logic.py    # game logic + CSVs vs TeamData.h
+python3 tests/static_checks.py   # uproject, INI files, C++ structure, input bindings
+```
+
+Both must pass (128 logic checks and 226 static checks at the time of
+writing) and both run on every push via `.github/workflows/scaffold-check.yml`.
+They catch data, config and logic mistakes — they do **not** prove the
+project compiles. Only opening it in the Unreal Editor on a PC with UE 5.8
+does that.
 
 ## Licence
 

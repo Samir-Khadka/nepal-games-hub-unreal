@@ -5,6 +5,14 @@
 #include "BallActor.h"
 #include "Kismet/GameplayStatics.h"
 
+// Shot charging: how long a full hold takes, and the power range it
+// maps to. A tap fires at ~600, a full 1.5 s hold at ~2400. ShootBall
+// clamps the result to 200..2500, so every charged shot stays inside
+// its range.
+static constexpr float ShotChargeMaxTime = 1.5f;
+static constexpr float ShotChargeMinPower = 600.0f;
+static constexpr float ShotChargeMaxPower = 2400.0f;
+
 AStreetFootballPlayerController::AStreetFootballPlayerController()
 	: ControlledFootballer(nullptr)
 	, BroadcastCamera(nullptr)
@@ -12,6 +20,9 @@ AStreetFootballPlayerController::AStreetFootballPlayerController()
 	, ShootChargeTime(0.0f)
 	, bShootCharging(false)
 {
+	// Tick is needed to accumulate the shot charge while the Shoot
+	// button is held.
+	PrimaryActorTick.bCanEverTick = true;
 }
 
 void AStreetFootballPlayerController::BeginPlay()
@@ -29,6 +40,19 @@ void AStreetFootballPlayerController::BeginPlay()
 	if (BroadcastCamera)
 	{
 		SetViewTargetWithBlend(BroadcastCamera, 1.0f);
+	}
+}
+
+void AStreetFootballPlayerController::Tick(float DeltaTime)
+{
+	Super::Tick(DeltaTime);
+
+	// Accumulate the shot charge while the Shoot button is held, up to
+	// a full hold. Without this Tick the charge could never grow and
+	// every shot would fire at the same power.
+	if (bShootCharging)
+	{
+		ShootChargeTime = FMath::Min(ShootChargeTime + DeltaTime, ShotChargeMaxTime);
 	}
 }
 
@@ -50,6 +74,7 @@ void AStreetFootballPlayerController::SetupInputComponent()
 	InputComponent->BindAction(TEXT("Sprint"), IE_Released, this, &AStreetFootballPlayerController::OnSprintReleased);
 	InputComponent->BindAction(TEXT("SwitchTackle"), IE_Pressed, this, &AStreetFootballPlayerController::OnSwitchTacklePressed);
 	InputComponent->BindAction(TEXT("Pause"), IE_Pressed, this, &AStreetFootballPlayerController::OnPausePressed);
+	InputComponent->BindAction(TEXT("WideView"), IE_Pressed, this, &AStreetFootballPlayerController::OnWideViewPressed);
 
 	InputComponent->BindAxis(TEXT("MoveForward"), this, &AStreetFootballPlayerController::OnMoveForward);
 	InputComponent->BindAxis(TEXT("MoveRight"), this, &AStreetFootballPlayerController::OnMoveRight);
@@ -143,13 +168,19 @@ void AStreetFootballPlayerController::OnShootReleased()
 		return;
 	}
 
-	// Charge time is tracked simply here; a held shot is stronger.
-	// The release itself fires the shot at a fixed base power scaled by
-	// how long the button was held is left to the HUD/charge UI in future
-	// work — the shot below uses a standard power.
+	// Hold-to-charge: a tap is a weak shot (~600), a full 1.5 s hold
+	// is a full-power shot (~2400). The charge was accumulated in Tick
+	// while the button was held.
+	const float ChargeFraction = GetShotChargeFraction();
+	const float ShotPower = ShotChargeMinPower + (ShotChargeMaxPower - ShotChargeMinPower) * ChargeFraction;
 	bShootCharging = false;
 	ShootChargeTime = 0.0f;
-	ControlledFootballer->ShootBall(ControlledFootballer->GetActorForwardVector(), 1200.0f);
+	ControlledFootballer->ShootBall(ControlledFootballer->GetActorForwardVector(), ShotPower);
+}
+
+float AStreetFootballPlayerController::GetShotChargeFraction() const
+{
+	return FMath::Clamp(ShootChargeTime / ShotChargeMaxTime, 0.0f, 1.0f);
 }
 
 void AStreetFootballPlayerController::OnSprintPressed()
@@ -188,6 +219,14 @@ void AStreetFootballPlayerController::OnSwitchTacklePressed()
 void AStreetFootballPlayerController::OnPausePressed()
 {
 	SetPause(true);
+}
+
+void AStreetFootballPlayerController::OnWideViewPressed()
+{
+	if (BroadcastCamera)
+	{
+		BroadcastCamera->ToggleWideView();
+	}
 }
 
 void AStreetFootballPlayerController::OnMoveForward(float Value)

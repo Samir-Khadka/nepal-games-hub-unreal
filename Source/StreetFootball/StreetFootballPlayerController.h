@@ -19,6 +19,7 @@ public:
 	AStreetFootballPlayerController();
 
 	virtual void BeginPlay() override;
+	virtual void Tick(float DeltaTime) override;
 	virtual void SetupInputComponent() override;
 
 	// The footballer currently under the player's control.
@@ -38,6 +39,9 @@ public:
 	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Control")
 	void SwitchToNearestFootballer();
 
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Control")
+	float GetShotChargeFraction() const;
+
 	// Input handlers (classic input; action/axis names must match DefaultInput.ini).
 	void OnPassPressed();
 	void OnThroughBallPressed();
@@ -47,6 +51,7 @@ public:
 	void OnSprintReleased();
 	void OnSwitchTacklePressed();
 	void OnPausePressed();
+	void OnWideViewPressed();
 	void OnMoveForward(float Value);
 	void OnMoveRight(float Value);
 

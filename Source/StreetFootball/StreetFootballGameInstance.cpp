@@ -7,6 +7,7 @@ UStreetFootballGameInstance::UStreetFootballGameInstance()
 	, SelectedFormation(TEXT("4-4-2"))
 	, MatchHalfLengthMinutes(3)
 	, Difficulty(1)
+	, bKnockoutMatch(false)
 {
 }
 
@@ -35,6 +36,11 @@ int32 UStreetFootballGameInstance::GetDifficulty() const
 	return Difficulty;
 }
 
+bool UStreetFootballGameInstance::IsKnockoutMatch() const
+{
+	return bKnockoutMatch;
+}
+
 void UStreetFootballGameInstance::SetSelectedHomeTeam(FName InTeam)
 {
 	SelectedHomeTeam = InTeam;
@@ -58,4 +64,9 @@ void UStreetFootballGameInstance::SetMatchHalfLengthMinutes(int32 InMinutes)
 void UStreetFootballGameInstance::SetDifficulty(int32 InDifficulty)
 {
 	Difficulty = FMath::Clamp(InDifficulty, 0, 2);
+}
+
+void UStreetFootballGameInstance::SetKnockoutMatch(bool bInKnockout)
+{
+	bKnockoutMatch = bInKnockout;
 }

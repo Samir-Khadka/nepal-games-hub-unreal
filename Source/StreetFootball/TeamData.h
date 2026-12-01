@@ -46,6 +46,11 @@ struct STREETFOOTBALL_API FTeamPlayerRow : public FTableRowBase
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "StreetFootball|Player")
 	FString PreferredFoot;
 
+	// "Starter" or "Substitute". Appended last so the existing column
+	// order is unchanged; the CSV header must list it last as well.
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "StreetFootball|Player")
+	FString SquadRole;
+
 	FTeamPlayerRow()
 		: PlayerName(TEXT(""))
 		, TeamName(NAME_None)
@@ -58,6 +63,7 @@ struct STREETFOOTBALL_API FTeamPlayerRow : public FTableRowBase
 		, Defending(50)
 		, Goalkeeping(50)
 		, PreferredFoot(TEXT("Right"))
+		, SquadRole(TEXT("Starter"))
 	{
 	}
 };

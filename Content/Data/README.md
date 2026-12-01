@@ -17,6 +17,10 @@ plain text; they become Unreal DataTables inside the editor.
 
 `UStreetFootballGameInstance` and `AStreetFootballGameMode` read
 `DT_Teams` and `DT_Players` at runtime: team ratings, formations and kit
-colours come from `DT_Teams`; the 11-player squads (positions, shirt
-numbers, per-skill ratings) come from `DT_Players`. Edit the CSVs and
-re-import to change the data — no C++ change is needed.
+colours come from `DT_Teams`; the 18-player squads (11 starters + 7
+substitutes — positions, shirt numbers, per-skill ratings, `SquadRole`)
+come from `DT_Players`. Edit the CSVs and re-import to change the data —
+no C++ change is needed. The CSV header order must match the struct
+field order in `TeamData.h` exactly (`SquadRole` last in
+`FTeamPlayerRow`); `tests/verify_logic.py` checks this, and the import
+will fail in the editor if the columns drift.

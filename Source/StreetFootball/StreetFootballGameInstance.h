@@ -33,6 +33,12 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "StreetFootball|Match Setup", meta = (ClampMin = "0", ClampMax = "2"))
 	int32 Difficulty;
 
+	// True when this match is a knockout tie: a draw after the second
+	// half goes to extra time, then a shootout, instead of ending as
+	// a draw. False for league matches.
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "StreetFootball|Match Setup")
+	bool bKnockoutMatch;
+
 	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Match Setup")
 	FName GetSelectedHomeTeam() const;
 
@@ -49,6 +55,9 @@ public:
 	int32 GetDifficulty() const;
 
 	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Match Setup")
+	bool IsKnockoutMatch() const;
+
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Match Setup")
 	void SetSelectedHomeTeam(FName InTeam);
 
 	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Match Setup")
@@ -62,4 +71,7 @@ public:
 
 	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Match Setup")
 	void SetDifficulty(int32 InDifficulty);
+
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Match Setup")
+	void SetKnockoutMatch(bool bInKnockout);
 };

@@ -3,6 +3,21 @@
 Everything in this file happens on **a Windows PC**. Nothing here can be
 done from the machine that wrote this scaffold.
 
+## 0. Sanity-check the scaffold (optional, no engine needed)
+
+Before opening the project, you can run the two Python checks from any
+machine with Python 3.10+ — no Unreal install required:
+
+```bash
+python3 tests/verify_logic.py    # game logic + CSVs vs TeamData.h
+python3 tests/static_checks.py   # uproject, INI files, C++ structure, input bindings
+```
+
+Both must exit 0. They also run automatically on every push via
+`.github/workflows/scaffold-check.yml`. They catch data, config and logic
+mistakes — they do **not** prove the project compiles; only step 5 below
+does that.
+
 ## 1. Check the PC meets the requirements
 
 | | Minimum | Recommended |
@@ -61,7 +76,10 @@ for its folder.
 1. **Data first:** in the Content Browser, import `Content/Data/teams.csv`
    and `Content/Data/players.csv` as DataTables (row structs `FTeamInfoRow`
    and `FTeamPlayerRow`). They land at `/Game/Data/DT_Teams` and
-   `/Game/Data/DT_Players`. See `Content/Data/README.md`.
+   `/Game/Data/DT_Players`. See `Content/Data/README.md`. The players
+   table has 18 rows per team (11 starters + 7 substitutes, `SquadRole`
+   column last); the CSV header order must match `TeamData.h`
+   field-for-field — `tests/verify_logic.py` checks this.
 2. **Stadium map:** create the level `Maps/StadiumMain` — 105×68 m pitch
    with mow stripes and markings, goals with nets, four stands, floodlight
    pylons, pagoda roofs and a Himalaya backdrop (see `GAME_DESIGN.md` for
@@ -72,12 +90,22 @@ for its folder.
    model. Build kit materials per team (colours are in `teams.csv`) and
    wire the run/kick/slide/dive animations. This is the biggest art job.
 4. **Camera:** place an `ABroadcastCameraActor` in the map and point the
-   PlayerController at it (it already looks for one at BeginPlay).
+   PlayerController at it (it already looks for one at BeginPlay). The
+   camera has four states (Open Play, Set Piece, Goal Celebration, Wide)
+   — set `SetPiece` state from the game mode when a restart begins, and
+   the wide view is toggled with V / the gamepad View button.
 5. **UI:** build the UMG widgets — main menu, squad screen, league table,
    pause menu, HUD (score bug, clock, stamina) — and wire them to the HUD
-   class and GameMode. The touch interface (virtual stick + Pass / Through
-   / Shoot / Sprint / Switch buttons) is a UMG touch interface; see
-   `GAME_DESIGN.md`.
+   class and GameMode. The C++ HUD already draws the score bug, clock,
+   stamina bar, events feed, stats screen, subs readout, goal banner and
+   shot-charge bar; the UMG layer is for menus, the squad screen (18
+   players per team, subs selectable at stoppages) and the touch
+   interface. The touch interface (virtual stick + Pass / Through /
+   Shoot / Sprint / Switch buttons) is a UMG touch interface; see
+   `GAME_DESIGN.md`. Wire the squad screen's substitution buttons to
+   `AStreetFootballGameMode::MakeSubstitution` (allowed only at a
+   stoppage or halftime — `CanSubstitute` tells the UI when) and the
+   stats screen to `AFootballHUD::SetShowStats`.
 6. **Audio:** add crowd ambience, whistle, kick and goal-cheer sounds
    (original or licensed only — never rip audio from another game).
 7. **Play-test:** Play In Editor, then a full match start to finish.

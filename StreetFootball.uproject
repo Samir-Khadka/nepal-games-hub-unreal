@@ -1,0 +1,1 @@
+{"Category":"","Description":"Nepal Games Hub — Street Football: an 11v11 football simulation built in Unreal Engine 5.8. Original fictional Nepali teams; no licensed content.","EngineAssociation":"5.8","FileVersion":3,"Modules":[{"AdditionalDependencies":["Engine"],"LoadingPhase":"Default","Name":"StreetFootball","Type":"Runtime"}]}

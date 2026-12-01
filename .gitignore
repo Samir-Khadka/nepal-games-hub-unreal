@@ -1,0 +1,14 @@
+# Unreal Engine 5 project ignores — generated build artefacts only.
+# Source, Config, Content and project files are all tracked.
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb

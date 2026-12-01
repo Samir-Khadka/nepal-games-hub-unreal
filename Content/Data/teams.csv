@@ -1,0 +1,5 @@
+TeamName,DisplayName,ShortName,PrimaryKitColor,SecondaryKitColor,Attack,Midfield,Defence,Formation,PlayStyle
+Thamel Strikers,Thamel Strikers,THA,"(R=226,G=59,B=59,A=255)","(R=255,G=255,B=255,A=255)",88,76,72,4-3-3,Fast Attack
+Patan Kings,Patan Kings,PTN,"(R=30,G=79,B=216,A=255)","(R=242,G=194,B=0,A=255)",80,80,80,4-4-2,Balanced
+Boudha Boys,Boudha Boys,BDB,"(R=46,G=125,B=50,A=255)","(R=255,G=213,B=79,A=255)",74,78,88,3-5-2,Defensive
+Lakeside Rovers,Lakeside Rovers,LKR,"(R=14,G=124,B=123,A=255)","(R=255,G=255,B=255,A=255)",79,88,76,4-3-3,Technical Passing

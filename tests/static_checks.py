@@ -16,7 +16,13 @@ Runs the checks the GitHub Actions workflow runs:
   4. Targeted regression checks for fixed bugs (ball physics material
      applied in BeginPlay, not the constructor; no fixed 1200 shot).
   5. No .uasset / .umap files anywhere in the tree.
-  6. The workflow file itself parses as YAML (PyYAML).
+  6. New expansion files (VARReview, CompetitionManager, updated
+     TeamData.h / GameMode / GameInstance / BallActor / HUD): the
+     declarations the rest of the project relies on are present, the
+     decision rules are in the .cpp files, and the CSV<->struct matches
+     for the new tables live in tests/verify_logic.py (section 1) —
+     every new table is checked there, not here.
+  7. The workflow file itself parses as YAML (PyYAML).
 
 Usage: python3 tests/static_checks.py   (exit code 0 = all checks pass)
 """
@@ -273,7 +279,201 @@ def test_no_binary_assets():
 
 
 # ---------------------------------------------------------------------------
-# 6. Workflow YAML parses.
+# 6. Expansion files: VAR, goal-line technology, competitions, new tables.
+# ---------------------------------------------------------------------------
+def _struct_field_order(header_text, struct_name):
+    """Field names of one struct in TeamData.h, in declaration order."""
+    match = re.search(
+        r"struct\s+(?:STREETFOOTBALL_API\s+)?" + re.escape(struct_name) + r"\b.*?\{(.*?)\n\};",
+        header_text, re.DOTALL)
+    assert match, f"struct {struct_name} not found in TeamData.h"
+    fields = []
+    for line in match.group(1).splitlines():
+        m = re.match(r"\s*(FString|FName|FText|FColor|int32)\s+(\w+)\s*;", line)
+        if m:
+            fields.append(m.group(2))
+    return fields
+
+
+def test_expansion_files():
+    var_h = SOURCE_DIR / "VARReview.h"
+    var_cpp = SOURCE_DIR / "VARReview.cpp"
+    comp_h = SOURCE_DIR / "CompetitionManager.h"
+    comp_cpp = SOURCE_DIR / "CompetitionManager.cpp"
+    team_data_h = SOURCE_DIR / "TeamData.h"
+    game_mode_h = SOURCE_DIR / "StreetFootballGameMode.h"
+    game_mode_cpp = SOURCE_DIR / "StreetFootballGameMode.cpp"
+    game_instance_h = SOURCE_DIR / "StreetFootballGameInstance.h"
+    game_instance_cpp = SOURCE_DIR / "StreetFootballGameInstance.cpp"
+    ball_h = SOURCE_DIR / "BallActor.h"
+    ball_cpp = SOURCE_DIR / "BallActor.cpp"
+    hud_h = SOURCE_DIR / "FootballHUD.h"
+    hud_cpp = SOURCE_DIR / "FootballHUD.cpp"
+
+    for path in (var_h, var_cpp, comp_h, comp_cpp):
+        check(f"expansion file exists: {path.relative_to(ROOT)}", path.exists())
+
+    headers = sorted(SOURCE_DIR.glob("*.h"))
+    sources = sorted(SOURCE_DIR.glob("*.cpp"))
+    check("12 headers including VARReview.h and CompetitionManager.h",
+          len(headers) == 12 and var_h in headers and comp_h in headers,
+          f"{len(headers)} headers")
+    check("11 sources including VARReview.cpp and CompetitionManager.cpp",
+          len(sources) == 11 and var_cpp in sources and comp_cpp in sources,
+          f"{len(sources)} sources")
+
+    # VARReview: enums, class, review API, decision rules in the .cpp.
+    var_h_text = var_h.read_text()
+    check("VARReview.h declares EVARIncidentType with 4 incident types",
+          all(v in var_h_text for v in
+              ("Goal", "PenaltyDecision", "RedCardOffence", "MistakenIdentity")))
+    check("VARReview.h declares EVARDecision with 7 decisions",
+          all(v in var_h_text for v in
+              ("GoalStands", "GoalDisallowed", "PenaltyAwarded", "PenaltyNotAwarded",
+               "CardUpheld", "CardOverturned", "NoDecision")))
+    check("VARReview.h declares the review API (Begin/Tick/Resolve/Reset)",
+          all(v in var_h_text for v in
+              ("BeginReview", "TickReview", "ResolveReview", "ResetReview",
+               "ReviewDurationSeconds", "EVARReviewState")))
+    var_cpp_text = var_cpp.read_text()
+    check("VARReview.cpp sets the review duration to 4.0 s",
+          "ReviewDurationSeconds(4.0f)" in var_cpp_text)
+    check("VARReview.cpp refuses a review while one is running",
+          "CurrentState == EVARReviewState::Reviewing" in var_cpp_text
+          and "return false" in var_cpp_text)
+    check("VARReview.cpp contains every VAR decision outcome",
+          all(v in var_cpp_text for v in
+              ("GoalDisallowed", "GoalStands", "PenaltyAwarded",
+               "PenaltyNotAwarded", "CardOverturned", "CardUpheld")))
+    check("VARReview.cpp: goal decision uses offside OR handball",
+          "bOffsideEvidence || bHandballEvidence" in var_cpp_text)
+    check("VARReview.cpp: penalty decision uses the foul flag",
+          "bFoulEvidence" in var_cpp_text)
+    check("VARReview.cpp: card decisions use the wrong-player flag",
+          var_cpp_text.count("bWrongPlayerEvidence") >= 2)
+
+    # CompetitionManager: API surface and the tiebreak order in the .cpp.
+    comp_h_text = comp_h.read_text()
+    check("CompetitionManager.h declares the league API",
+          all(v in comp_h_text for v in
+              ("GenerateRoundRobinFixtures", "RecordLeagueResult",
+               "GetLeagueTable", "GetLeagueChampion")))
+    check("CompetitionManager.h declares the group + knockout API",
+          all(v in comp_h_text for v in
+              ("CreateGroups", "GetGroupAdvancers", "GenerateKnockoutRound",
+               "RecordKnockoutResult", "ResolveKnockoutShootout",
+               "GetTournamentWinner", "IsTournamentComplete")))
+    check("CompetitionManager.h declares FLeagueTableRow, FGroupStanding, FKnockoutTie",
+          all(v in comp_h_text for v in
+              ("FLeagueTableRow", "FGroupStanding", "FKnockoutTie",
+               "FCompetitionFixture", "FCompetitionGroup")))
+    comp_cpp_text = comp_cpp.read_text()
+    check("CompetitionManager.cpp sorts by points, then GD, then GF, then name",
+          "A.Points > B.Points" in comp_cpp_text
+          and "A.GoalDifference() > B.GoalDifference()" in comp_cpp_text
+          and "A.GoalsFor > B.GoalsFor" in comp_cpp_text
+          and "A.TeamName < B.TeamName" in comp_cpp_text)
+    check("CompetitionManager.cpp awards 3 points for a win",
+          "Row.Points += 3" in comp_cpp_text)
+    check("CompetitionManager.cpp has the away-goals rule for two-legged ties",
+          "AwayTeamAwayGoals" in comp_cpp_text
+          and "HomeTeamAwayGoals" in comp_cpp_text)
+    check("CompetitionManager.cpp: a drawn single leg needs a shootout",
+          "bShootoutRequired = true" in comp_cpp_text)
+
+    # BallActor: goal-line API, 22 cm collision sphere, 11 cm fallback.
+    ball_h_text = ball_h.read_text()
+    check("BallActor.h declares EGoalLineResult (GoalConfirmed / NoGoal / CheckRequired)",
+          all(v in ball_h_text for v in ("GoalConfirmed", "NoGoal", "CheckRequired")))
+    check("BallActor.h declares HasWholeBallCrossedLine and CheckGoalLine",
+          "HasWholeBallCrossedLine" in ball_h_text and "CheckGoalLine" in ball_h_text)
+    ball_cpp_text = ball_cpp.read_text()
+    check("BallActor.cpp: collision sphere radius is 22 cm",
+          "InitSphereRadius(22.0f)" in ball_cpp_text)
+    check("BallActor.cpp: radius fallback is 11 cm with no component",
+          "return 11.0f" in ball_cpp_text)
+    check("BallActor.cpp: whole-ball rule compares centre past line + radius",
+          "BallX >= GoalLineX + BallRadiusCm" in ball_cpp_text
+          and "BallX <= GoalLineX - BallRadiusCm" in ball_cpp_text)
+    check("BallActor.cpp: NoGoal only when more than one radius short",
+          "ShortOfLineCm > BallRadiusCm" in ball_cpp_text)
+
+    # GameMode: owns the VAR review, exposes the goal-line check.
+    game_mode_h_text = game_mode_h.read_text()
+    check("GameMode.h owns a UStreetFootballVARReview",
+          "UStreetFootballVARReview* VARReview" in game_mode_h_text)
+    check("GameMode.h exposes RequestVARReview and CheckGoalLineForGoal",
+          "RequestVARReview" in game_mode_h_text
+          and "CheckGoalLineForGoal" in game_mode_h_text)
+    check("GameMode.h includes VARReview.h and BallActor.h",
+          '#include "VARReview.h"' in game_mode_h_text
+          and '#include "BallActor.h"' in game_mode_h_text)
+    game_mode_cpp_text = game_mode_cpp.read_text()
+    check("GameMode.cpp: goal lines at X = +/-5250 cm",
+          "5250.0f" in game_mode_cpp_text)
+    check("GameMode.cpp: a VAR review pauses the match clock",
+          "VARReview->TickReview(DeltaTime)" in game_mode_cpp_text)
+    check("GameMode.cpp: a near-line ball is logged as a goal-line check event",
+          "Goal-line check: ball close to the line" in game_mode_cpp_text)
+
+    # GameInstance: owns the competition manager and the competition starts.
+    gi_h_text = game_instance_h.read_text()
+    check("GameInstance.h owns a UCompetitionManager",
+          "UCompetitionManager* CompetitionManager" in gi_h_text)
+    check("GameInstance.h exposes the competition starters and Legends mode",
+          all(v in gi_h_text for v in
+              ("StartLeagueSeason", "StartWorldCupStyleTournament",
+               "StartChampionsLeagueStyleTournament", "SelectLegendsTeam",
+               "SelectedCompetition", "SelectedNationalTeam", "bLegendsMode")))
+    gi_cpp_text = game_instance_cpp.read_text()
+    check("GameInstance.cpp: league season sets 'League Season'",
+          'SelectedCompetition = TEXT("League Season")' in gi_cpp_text)
+    check("GameInstance.cpp: World Cup style sets 'FIFA World Cup'",
+          'SelectedCompetition = TEXT("FIFA World Cup")' in gi_cpp_text)
+    check("GameInstance.cpp: Champions League style sets 'UEFA Champions League'",
+          'SelectedCompetition = TEXT("UEFA Champions League")' in gi_cpp_text)
+    check("GameInstance.cpp: Legends XI is selected by name",
+          'SelectedHomeTeam = FName(TEXT("Legends XI"))' in gi_cpp_text)
+
+    # HUD: VAR banner and goal-line check line.
+    hud_h_text = hud_h.read_text()
+    check("FootballHUD.h exposes SetVARReviewState and SetGoalLineCheck",
+          "SetVARReviewState" in hud_h_text and "SetGoalLineCheck" in hud_h_text)
+    hud_cpp_text = hud_cpp.read_text()
+    check("FootballHUD.cpp draws the VAR REVIEW banner",
+          'DrawText(TEXT("VAR REVIEW")' in hud_cpp_text)
+    check("FootballHUD.cpp implements SetVARReviewState and SetGoalLineCheck",
+          "AFootballHUD::SetVARReviewState" in hud_cpp_text
+          and "AFootballHUD::SetGoalLineCheck" in hud_cpp_text)
+
+    # TeamData.h: all eight DataTable structs, with the new player order.
+    team_data_text = team_data_h.read_text()
+    for struct_name in ("FTeamPlayerRow", "FTeamInfoRow", "FNationalTeamRow",
+                        "FNationalSquadRow", "FClubRow", "FLeagueRow",
+                        "FCompetitionRow", "FLegendRow"):
+        check(f"TeamData.h declares {struct_name}",
+              f"struct STREETFOOTBALL_API {struct_name}" in team_data_text)
+    player_fields = _struct_field_order(team_data_text, "FTeamPlayerRow")
+    check("TeamData.h: FTeamPlayerRow starts with PlayerID, ends with Nation",
+          player_fields[0] == "PlayerID" and player_fields[-1] == "Nation",
+          f"{player_fields}")
+    expected_orders = {
+        "FNationalTeamRow": ["TeamCode", "TeamName", "Confederation"],
+        "FNationalSquadRow": ["TeamCode", "PlayerID", "Position", "ShirtNumber", "SquadRole"],
+        "FClubRow": ["ClubName", "Country", "LeagueName", "HasSquad"],
+        "FLeagueRow": ["LeagueName", "Country", "Tier", "NumClubs", "PromotionRelegation"],
+        "FCompetitionRow": ["CompetitionName", "Scope", "Format", "NumTeams", "Frequency"],
+        "FLegendRow": ["LegendID", "PlayerName", "Nation", "Position",
+                       "EraYears", "MainClubs", "Note"],
+    }
+    for struct_name, expected in expected_orders.items():
+        got = _struct_field_order(team_data_text, struct_name)
+        check(f"TeamData.h: {struct_name} field order is {expected}",
+              got == expected, f"got {got}")
+
+
+# ---------------------------------------------------------------------------
+# 7. Workflow YAML parses.
 # ---------------------------------------------------------------------------
 def test_workflow_yaml():
     workflow = ROOT / ".github" / "workflows" / "scaffold-check.yml"
@@ -306,6 +506,7 @@ def main():
     test_cpp_files()
     test_regressions()
     test_no_binary_assets()
+    test_expansion_files()
     test_workflow_yaml()
     print()
     if FAILURES:

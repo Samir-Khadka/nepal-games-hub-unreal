@@ -1,0 +1,212 @@
+TeamCode,TeamName,Confederation
+AFG,Afghanistan,AFC
+AUS,Australia,AFC
+BHR,Bahrain,AFC
+BAN,Bangladesh,AFC
+BHU,Bhutan,AFC
+BRU,Brunei,AFC
+CAM,Cambodia,AFC
+CHN,China PR,AFC
+TPE,Chinese Taipei,AFC
+GUM,Guam,AFC
+HKG,Hong Kong,AFC
+IND,India,AFC
+IDN,Indonesia,AFC
+IRN,Iran,AFC
+IRQ,Iraq,AFC
+JPN,Japan,AFC
+JOR,Jordan,AFC
+KOR,Korea Republic,AFC
+KWT,Kuwait,AFC
+KGZ,Kyrgyzstan,AFC
+LAO,Laos,AFC
+LBN,Lebanon,AFC
+MAC,Macau,AFC
+MAS,Malaysia,AFC
+MDV,Maldives,AFC
+MNG,Mongolia,AFC
+MYA,Myanmar,AFC
+NEP,Nepal,AFC
+PRK,Korea DPR,AFC
+OMA,Oman,AFC
+PAK,Pakistan,AFC
+PLE,Palestine,AFC
+PHI,Philippines,AFC
+QAT,Qatar,AFC
+KSA,Saudi Arabia,AFC
+SIN,Singapore,AFC
+SRI,Sri Lanka,AFC
+SYR,Syria,AFC
+TJK,Tajikistan,AFC
+THA,Thailand,AFC
+TLS,Timor-Leste,AFC
+TKM,Turkmenistan,AFC
+UAE,United Arab Emirates,AFC
+UZB,Uzbekistan,AFC
+VIE,Vietnam,AFC
+YEM,Yemen,AFC
+ALG,Algeria,CAF
+ANG,Angola,CAF
+BEN,Benin,CAF
+BOT,Botswana,CAF
+BFA,Burkina Faso,CAF
+BDI,Burundi,CAF
+CMR,Cameroon,CAF
+CPV,Cabo Verde,CAF
+CTA,Central African Republic,CAF
+CHA,Chad,CAF
+COM,Comoros,CAF
+CGO,Congo,CAF
+COD,DR Congo,CAF
+CIV,Côte d'Ivoire,CAF
+DJI,Djibouti,CAF
+EGY,Egypt,CAF
+EQG,Equatorial Guinea,CAF
+ERI,Eritrea,CAF
+SWZ,Eswatini,CAF
+ETH,Ethiopia,CAF
+GAB,Gabon,CAF
+GAM,Gambia,CAF
+GHA,Ghana,CAF
+GUI,Guinea,CAF
+GNB,Guinea-Bissau,CAF
+KEN,Kenya,CAF
+LES,Lesotho,CAF
+LBR,Liberia,CAF
+LBY,Libya,CAF
+MAD,Madagascar,CAF
+MWI,Malawi,CAF
+MLI,Mali,CAF
+MTN,Mauritania,CAF
+MUS,Mauritius,CAF
+MAR,Morocco,CAF
+MOZ,Mozambique,CAF
+NAM,Namibia,CAF
+NIG,Niger,CAF
+NGA,Nigeria,CAF
+RWA,Rwanda,CAF
+STP,São Tomé and Príncipe,CAF
+SEN,Senegal,CAF
+SEY,Seychelles,CAF
+SLE,Sierra Leone,CAF
+SOM,Somalia,CAF
+RSA,South Africa,CAF
+SSD,South Sudan,CAF
+SDN,Sudan,CAF
+TAN,Tanzania,CAF
+TOG,Togo,CAF
+TUN,Tunisia,CAF
+UGA,Uganda,CAF
+ZAM,Zambia,CAF
+ZIM,Zimbabwe,CAF
+AIA,Anguilla,CONCACAF
+ATG,Antigua and Barbuda,CONCACAF
+ARU,Aruba,CONCACAF
+BHS,Bahamas,CONCACAF
+BRB,Barbados,CONCACAF
+BLZ,Belize,CONCACAF
+BER,Bermuda,CONCACAF
+VGB,British Virgin Islands,CONCACAF
+CAN,Canada,CONCACAF
+CAY,Cayman Islands,CONCACAF
+CRC,Costa Rica,CONCACAF
+CUB,Cuba,CONCACAF
+CUW,Curaçao,CONCACAF
+DMA,Dominica,CONCACAF
+DOM,Dominican Republic,CONCACAF
+SLV,El Salvador,CONCACAF
+GRN,Grenada,CONCACAF
+GTM,Guatemala,CONCACAF
+GUY,Guyana,CONCACAF
+HAI,Haiti,CONCACAF
+HON,Honduras,CONCACAF
+JAM,Jamaica,CONCACAF
+MEX,Mexico,CONCACAF
+MSR,Montserrat,CONCACAF
+NIC,Nicaragua,CONCACAF
+PAN,Panama,CONCACAF
+PUR,Puerto Rico,CONCACAF
+SKN,Saint Kitts and Nevis,CONCACAF
+LCA,Saint Lucia,CONCACAF
+VIN,Saint Vincent and the Grenadines,CONCACAF
+SUR,Suriname,CONCACAF
+TCA,Turks and Caicos Islands,CONCACAF
+TTO,Trinidad and Tobago,CONCACAF
+USA,United States,CONCACAF
+VIR,US Virgin Islands,CONCACAF
+ARG,Argentina,CONMEBOL
+BOL,Bolivia,CONMEBOL
+BRA,Brazil,CONMEBOL
+CHI,Chile,CONMEBOL
+COL,Colombia,CONMEBOL
+ECU,Ecuador,CONMEBOL
+PAR,Paraguay,CONMEBOL
+PER,Peru,CONMEBOL
+URU,Uruguay,CONMEBOL
+VEN,Venezuela,CONMEBOL
+ASA,American Samoa,OFC
+COK,Cook Islands,OFC
+FIJ,Fiji,OFC
+NCL,New Caledonia,OFC
+NZL,New Zealand,OFC
+PNG,Papua New Guinea,OFC
+SAM,Samoa,OFC
+SOL,Solomon Islands,OFC
+TAH,Tahiti,OFC
+TGA,Tonga,OFC
+VAN,Vanuatu,OFC
+ALB,Albania,UEFA
+AND,Andorra,UEFA
+ARM,Armenia,UEFA
+AUT,Austria,UEFA
+AZE,Azerbaijan,UEFA
+BLR,Belarus,UEFA
+BEL,Belgium,UEFA
+BIH,Bosnia and Herzegovina,UEFA
+BUL,Bulgaria,UEFA
+CRO,Croatia,UEFA
+CYP,Cyprus,UEFA
+CZE,Czechia,UEFA
+DEN,Denmark,UEFA
+ENG,England,UEFA
+EST,Estonia,UEFA
+FRO,Faroe Islands,UEFA
+FIN,Finland,UEFA
+FRA,France,UEFA
+GEO,Georgia,UEFA
+GER,Germany,UEFA
+GIB,Gibraltar,UEFA
+GRE,Greece,UEFA
+HUN,Hungary,UEFA
+ISL,Iceland,UEFA
+IRL,Republic of Ireland,UEFA
+ISR,Israel,UEFA
+ITA,Italy,UEFA
+KAZ,Kazakhstan,UEFA
+KOS,Kosovo,UEFA
+LVA,Latvia,UEFA
+LIE,Liechtenstein,UEFA
+LTU,Lithuania,UEFA
+LUX,Luxembourg,UEFA
+MLT,Malta,UEFA
+MDA,Moldova,UEFA
+MNE,Montenegro,UEFA
+NED,Netherlands,UEFA
+MKD,North Macedonia,UEFA
+NIR,Northern Ireland,UEFA
+NOR,Norway,UEFA
+POL,Poland,UEFA
+POR,Portugal,UEFA
+ROU,Romania,UEFA
+RUS,Russia,UEFA
+SMR,San Marino,UEFA
+SCO,Scotland,UEFA
+SRB,Serbia,UEFA
+SVK,Slovakia,UEFA
+SVN,Slovenia,UEFA
+ESP,Spain,UEFA
+SWE,Sweden,UEFA
+SUI,Switzerland,UEFA
+TUR,Türkiye,UEFA
+UKR,Ukraine,UEFA
+WAL,Wales,UEFA

@@ -25,10 +25,13 @@ AStreetFootballGameMode::AStreetFootballGameMode()
 	, ShootoutGoalsAway(0)
 	, ShootoutWinnerTeamIndex(-1)
 	, BallPossessorTeamIndex(-1)
+	, bVARReviewActive(false)
 	, PhaseBeforeRestart(EMatchPhase::FirstHalf)
 	, RestartTimerSeconds(0.0f)
 {
 	PrimaryActorTick.bCanEverTick = true;
+
+	VARReview = CreateDefaultSubobject<UStreetFootballVARReview>(TEXT("VARReview"));
 
 	DefaultPawnClass = AFootballerCharacter::StaticClass();
 	PlayerControllerClass = AStreetFootballPlayerController::StaticClass();
@@ -38,6 +41,21 @@ AStreetFootballGameMode::AStreetFootballGameMode()
 void AStreetFootballGameMode::Tick(float DeltaTime)
 {
 	Super::Tick(DeltaTime);
+
+	// A VAR review pauses the match: the clock does not advance while
+	// the review is active. The review itself counts down here, and
+	// its decision is added to the match-events feed when it resolves.
+	if (VARReview && VARReview->GetCurrentState() == EVARReviewState::Reviewing)
+	{
+		VARReview->TickReview(DeltaTime);
+		if (VARReview->GetCurrentState() == EVARReviewState::Resolved)
+		{
+			bVARReviewActive = false;
+			AddMatchEvent(FString::Printf(TEXT("VAR decision: %s"), *VARReview->GetCurrentDecisionText()));
+		}
+		UpdateHUD();
+		return;
+	}
 
 	// A restart is a short pause: count it down, then resume the phase
 	// open play was in before the restart.
@@ -98,6 +116,12 @@ void AStreetFootballGameMode::StartMatch()
 	HomeStats = FMatchStats();
 	AwayStats = FMatchStats();
 	MatchEvents.Empty();
+	if (VARReview)
+	{
+		VARReview->ResetReview();
+	}
+	bVARReviewActive = false;
+	CurrentVARIncidentText.Empty();
 	CurrentPhase = EMatchPhase::FirstHalf;
 	AddMatchEvent(TEXT("Kick-off"));
 }
@@ -633,4 +657,61 @@ void AStreetFootballGameMode::UpdateHUD()
 	HUD->SetClockText(GetMatchClockText());
 	HUD->SetMatchStats(HomeStats, AwayStats, GetPossessionPercent(true));
 	HUD->SetSubsRemaining(GetSubsRemaining(true), GetSubsRemaining(false));
+	HUD->SetVARReviewState(bVARReviewActive, CurrentVARIncidentText);
+}
+
+bool AStreetFootballGameMode::RequestVARReview(EVARIncidentType IncidentType, bool bOffsideEvidence, bool bFoulEvidence, bool bHandballEvidence, bool bWrongPlayerEvidence)
+{
+	if (!VARReview)
+	{
+		return false;
+	}
+
+	if (!VARReview->BeginReview(IncidentType, bOffsideEvidence, bFoulEvidence, bHandballEvidence, bWrongPlayerEvidence))
+	{
+		return false;
+	}
+
+	bVARReviewActive = true;
+	CurrentVARIncidentText = VARReview->GetCurrentIncidentText();
+	AddMatchEvent(FString::Printf(TEXT("VAR review: %s"), *CurrentVARIncidentText));
+	return true;
+}
+
+EVARReviewState AStreetFootballGameMode::GetVARState() const
+{
+	return VARReview ? VARReview->GetCurrentState() : EVARReviewState::Idle;
+}
+
+EVARDecision AStreetFootballGameMode::GetVARDecision() const
+{
+	return VARReview ? VARReview->GetCurrentDecision() : EVARDecision::NoDecision;
+}
+
+EGoalLineResult AStreetFootballGameMode::CheckGoalLineForGoal(ABallActor* Ball, bool bHomeAttackingPositiveX)
+{
+	if (!Ball)
+	{
+		return EGoalLineResult::NoGoal;
+	}
+
+	// Goal lines at X = +/-5250 cm on the 105 m pitch, the same goal
+	// X the AI already uses (see FootballAIController).
+	const float GoalLineX = bHomeAttackingPositiveX ? 5250.0f : -5250.0f;
+	const EGoalLineResult Result = Ball->CheckGoalLine(GoalLineX, bHomeAttackingPositiveX);
+	if (Result == EGoalLineResult::CheckRequired)
+	{
+		AddMatchEvent(TEXT("Goal-line check: ball close to the line"));
+		if (GetWorld())
+		{
+			if (APlayerController* PC = GetWorld()->GetFirstPlayerController())
+			{
+				if (AFootballHUD* HUD = Cast<AFootballHUD>(PC->GetHUD()))
+				{
+					HUD->SetGoalLineCheck(TEXT("Goal-line check: ball close to the line"));
+				}
+			}
+		}
+	}
+	return Result;
 }

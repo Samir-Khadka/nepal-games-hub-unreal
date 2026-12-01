@@ -1,9 +1,11 @@
 // Game instance: carries the match setup (teams, formation, length,
-// difficulty) from the menu into the match level.
+// difficulty) from the menu into the match level, plus the
+// competition setup (league / tournament / Legends mode).
 #pragma once
 
 #include "CoreMinimal.h"
 #include "Engine/GameInstance.h"
+#include "CompetitionManager.h"
 #include "StreetFootballGameInstance.generated.h"
 
 UCLASS()
@@ -38,6 +40,24 @@ public:
 	// a draw. False for league matches.
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "StreetFootball|Match Setup")
 	bool bKnockoutMatch;
+
+	// Competition in play, e.g. "FIFA World Cup", "UEFA Champions
+	// League", "League Season". Empty when no competition is set.
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "StreetFootball|Competition")
+	FString SelectedCompetition;
+
+	// National team code for tournament play, e.g. "NEP".
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "StreetFootball|Competition")
+	FName SelectedNationalTeam;
+
+	// True when the home team is the Legends XI (see SelectLegendsTeam).
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "StreetFootball|Competition")
+	bool bLegendsMode;
+
+	// Competition engine for league tables, groups and knockout
+	// rounds. Created in the constructor.
+	UPROPERTY(BlueprintReadOnly, Category = "StreetFootball|Competition")
+	UCompetitionManager* CompetitionManager;
 
 	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Match Setup")
 	FName GetSelectedHomeTeam() const;
@@ -74,4 +94,48 @@ public:
 
 	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Match Setup")
 	void SetKnockoutMatch(bool bInKnockout);
+
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Competition")
+	FString GetSelectedCompetition() const;
+
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Competition")
+	FName GetSelectedNationalTeam() const;
+
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Competition")
+	bool IsLegendsMode() const;
+
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Competition")
+	UCompetitionManager* GetCompetitionManager() const;
+
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Competition")
+	void SetSelectedCompetition(const FString& InCompetition);
+
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Competition")
+	void SetSelectedNationalTeam(FName InTeam);
+
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Competition")
+	void SetLegendsMode(bool bInLegendsMode);
+
+	// Start a league season: reset the competition and build the
+	// round-robin fixtures for these teams.
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Competition")
+	void StartLeagueSeason(const TArray<FString>& TeamNames);
+
+	// Start a World Cup style tournament: reset the competition and
+	// split these national teams into groups of 4. The team count
+	// must divide into groups of 4, or no groups are made.
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Competition")
+	void StartWorldCupStyleTournament(const TArray<FString>& NationalTeams);
+
+	// Start a Champions League style tournament: reset the competition
+	// and split these clubs into groups of 4. The club count must
+	// divide into groups of 4, or no groups are made.
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Competition")
+	void StartChampionsLeagueStyleTournament(const TArray<FString>& ClubNames);
+
+	// Pick the Legends XI as the home team and turn Legends mode on.
+	// The Legends XI roster comes from legends.csv via the editor
+	// (see FLegendRow in TeamData.h).
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Competition")
+	void SelectLegendsTeam();
 };

@@ -1,73 +1,2335 @@
-PlayerName,TeamName,Position,ShirtNumber,Pace,Shooting,Passing,Dribbling,Defending,Goalkeeping,PreferredFoot,SquadRole
-Aarav Sharma,Thamel Strikers,GK,1,52,30,55,48,60,84,Right,Starter
-Bibek Tamang,Thamel Strikers,DF,2,74,42,62,60,79,28,Right,Starter
-Sujan Rai,Thamel Strikers,DF,3,72,38,60,58,81,25,Left,Starter
-Nabin Shrestha,Thamel Strikers,DF,4,70,45,64,62,78,30,Right,Starter
-Rohan Gurung,Thamel Strikers,DF,5,76,40,61,59,77,26,Right,Starter
-Prakash Magar,Thamel Strikers,MF,6,78,66,80,82,62,20,Right,Starter
-Deepak KC,Thamel Strikers,MF,7,80,70,82,84,58,18,Right,Starter
-Anish Thapa,Thamel Strikers,MF,8,77,68,79,80,64,22,Left,Starter
-Sandesh Limbu,Thamel Strikers,FW,9,88,84,70,82,40,15,Right,Starter
-Kiran Bhandari,Thamel Strikers,FW,10,90,82,72,85,38,14,Right,Starter
-Ujjwal Adhikari,Thamel Strikers,FW,11,87,80,68,81,42,16,Left,Starter
-Milan Basnet,Patan Kings,GK,1,50,28,52,46,58,82,Right,Starter
-Roshan Maharjan,Patan Kings,DF,2,72,40,63,61,80,27,Right,Starter
-Sagar Poudel,Patan Kings,DF,3,70,36,61,59,82,24,Left,Starter
-Bikash Karki,Patan Kings,DF,4,73,44,65,63,79,28,Right,Starter
-Niraj Shahi,Patan Kings,DF,5,71,39,62,60,81,26,Right,Starter
-Aashish Raut,Patan Kings,MF,6,75,64,79,78,68,20,Right,Starter
-Pradeep Chaudhary,Patan Kings,MF,7,74,66,81,79,66,19,Right,Starter
-Sushil Dangol,Patan Kings,MF,8,76,68,80,80,64,21,Left,Starter
-Hemant Joshi,Patan Kings,MF,9,73,62,78,77,70,18,Right,Starter
-Ramesh Neupane,Patan Kings,FW,10,84,81,70,80,44,15,Right,Starter
-Suraj Kharel,Patan Kings,FW,11,82,79,68,78,46,14,Left,Starter
-Dipesh Lama,Boudha Boys,GK,1,51,29,54,47,62,85,Right,Starter
-Tenzing Sherpa,Boudha Boys,DF,2,71,38,60,58,86,26,Right,Starter
-Aakash Bista,Boudha Boys,DF,3,69,36,62,60,87,25,Left,Starter
-Bijay Ghimire,Boudha Boys,DF,4,70,40,63,61,85,27,Right,Starter
-Pasang Tamang,Boudha Boys,MF,5,74,60,78,76,72,20,Right,Starter
-Nischal Sunam,Boudha Boys,MF,6,75,62,79,77,70,19,Right,Starter
-Gaurav Singh,Boudha Boys,MF,7,73,64,80,78,68,18,Left,Starter
-Kamal Oli,Boudha Boys,MF,8,72,58,77,75,74,21,Right,Starter
-Rupesh Budhathoki,Boudha Boys,MF,9,76,66,76,79,66,17,Right,Starter
-Manish Khadka,Boudha Boys,FW,10,83,80,68,79,45,15,Right,Starter
-Saroj Panta,Boudha Boys,FW,11,81,78,66,77,48,14,Left,Starter
-Bibek Pun,Lakeside Rovers,GK,1,53,31,56,49,61,83,Right,Starter
-Anil Gurung,Lakeside Rovers,DF,2,73,41,66,63,78,27,Right,Starter
-Santosh Thakuri,Lakeside Rovers,DF,3,71,37,64,61,80,25,Left,Starter
-Yash Rana,Lakeside Rovers,DF,4,72,43,65,62,79,28,Right,Starter
-Prashant Bhattarai,Lakeside Rovers,DF,5,74,39,63,60,77,26,Right,Starter
-Ashish Sapkota,Lakeside Rovers,MF,6,78,68,86,84,60,20,Right,Starter
-Rojan Shrestha,Lakeside Rovers,MF,7,79,70,85,83,62,19,Left,Starter
-Suman Ale,Lakeside Rovers,MF,8,77,66,87,85,58,18,Right,Starter
-Bibash Chhetri,Lakeside Rovers,FW,9,86,82,74,83,42,15,Right,Starter
-Nikesh Thapa,Lakeside Rovers,FW,10,88,80,72,84,40,14,Right,Starter
-Sushant KC,Lakeside Rovers,FW,11,85,79,70,81,44,16,Left,Starter
-Nawaraj Karki,Thamel Strikers,GK,12,46,26,50,44,55,76,Right,Substitute
-Sujit Rana,Thamel Strikers,DF,13,68,36,56,54,72,24,Right,Substitute
-Dinesh Adhikari,Thamel Strikers,DF,14,66,34,55,52,74,22,Left,Substitute
-Rabi Thapa,Thamel Strikers,MF,15,72,60,74,75,56,16,Right,Substitute
-Pawan Basnet,Thamel Strikers,MF,16,71,58,73,74,58,18,Left,Substitute
-Bishal Gurung,Thamel Strikers,FW,17,82,74,64,76,36,12,Right,Substitute
-Aakash Shrestha,Thamel Strikers,FW,18,80,72,62,74,38,13,Left,Substitute
-Hemraj Sharma,Patan Kings,GK,12,45,25,48,42,54,75,Right,Substitute
-Ganesh Khadka,Patan Kings,DF,13,66,35,57,55,73,23,Right,Substitute
-Krishna Poudel,Patan Kings,DF,14,64,33,56,53,75,21,Left,Substitute
-Yubaraj Karki,Patan Kings,MF,15,70,58,73,72,60,17,Right,Substitute
-Tek Bahadur Thapa,Patan Kings,MF,16,69,56,72,71,62,16,Right,Substitute
-Suman Rai,Patan Kings,FW,17,78,72,62,73,38,12,Right,Substitute
-Nirajan Shrestha,Patan Kings,FW,18,77,70,60,71,40,13,Left,Substitute
-Tashi Lama,Boudha Boys,GK,12,47,26,49,43,56,77,Right,Substitute
-Sonam Gurung,Boudha Boys,DF,13,65,34,55,53,78,23,Right,Substitute
-Dawa Sherpa,Boudha Boys,DF,14,63,32,54,52,80,22,Left,Substitute
-Pemba Tamang,Boudha Boys,MF,15,69,55,72,71,64,17,Right,Substitute
-Lakpa Sherpa,Boudha Boys,MF,16,68,54,71,70,66,16,Left,Substitute
-Mingma Rai,Boudha Boys,FW,17,77,71,61,72,40,12,Right,Substitute
-Chiring Sherpa,Boudha Boys,FW,18,76,69,60,70,42,13,Left,Substitute
-Rajan Thapa,Lakeside Rovers,GK,12,46,27,51,44,55,76,Right,Substitute
-Bikram Gurung,Lakeside Rovers,DF,13,67,36,58,56,71,24,Right,Substitute
-Sanjay Adhikari,Lakeside Rovers,DF,14,65,34,57,54,73,22,Left,Substitute
-Dipendra Shahi,Lakeside Rovers,MF,15,72,60,78,77,54,17,Right,Substitute
-Keshab Raut,Lakeside Rovers,MF,16,71,59,77,76,56,16,Left,Substitute
-Ankit Karki,Lakeside Rovers,FW,17,80,72,66,75,36,12,Right,Substitute
-Saroj Bhandari,Lakeside Rovers,FW,18,79,70,64,73,38,13,Left,Substitute
+PlayerID,PlayerName,TeamName,Position,ShirtNumber,Pace,Shooting,Passing,Dribbling,Defending,Goalkeeping,PreferredFoot,SquadRole,Nation
+P0001,Aarav Sharma,Thamel Strikers,GK,1,52,30,55,48,60,84,Right,Starter,NEP
+P0002,Bibek Tamang,Thamel Strikers,DF,2,74,42,62,60,79,28,Right,Starter,NEP
+P0003,Sujan Rai,Thamel Strikers,DF,3,72,38,60,58,81,25,Left,Starter,NEP
+P0004,Nabin Shrestha,Thamel Strikers,DF,4,70,45,64,62,78,30,Right,Starter,NEP
+P0005,Rohan Gurung,Thamel Strikers,DF,5,76,40,61,59,77,26,Right,Starter,NEP
+P0006,Prakash Magar,Thamel Strikers,MF,6,78,66,80,82,62,20,Right,Starter,NEP
+P0007,Deepak KC,Thamel Strikers,MF,7,80,70,82,84,58,18,Right,Starter,NEP
+P0008,Anish Thapa,Thamel Strikers,MF,8,77,68,79,80,64,22,Left,Starter,NEP
+P0009,Sandesh Limbu,Thamel Strikers,FW,9,88,84,70,82,40,15,Right,Starter,NEP
+P0010,Kiran Bhandari,Thamel Strikers,FW,10,90,82,72,85,38,14,Right,Starter,NEP
+P0011,Ujjwal Adhikari,Thamel Strikers,FW,11,87,80,68,81,42,16,Left,Starter,NEP
+P0012,Milan Basnet,Patan Kings,GK,1,50,28,52,46,58,82,Right,Starter,NEP
+P0013,Roshan Maharjan,Patan Kings,DF,2,72,40,63,61,80,27,Right,Starter,NEP
+P0014,Sagar Poudel,Patan Kings,DF,3,70,36,61,59,82,24,Left,Starter,NEP
+P0015,Bikash Karki,Patan Kings,DF,4,73,44,65,63,79,28,Right,Starter,NEP
+P0016,Niraj Shahi,Patan Kings,DF,5,71,39,62,60,81,26,Right,Starter,NEP
+P0017,Aashish Raut,Patan Kings,MF,6,75,64,79,78,68,20,Right,Starter,NEP
+P0018,Pradeep Chaudhary,Patan Kings,MF,7,74,66,81,79,66,19,Right,Starter,NEP
+P0019,Sushil Dangol,Patan Kings,MF,8,76,68,80,80,64,21,Left,Starter,NEP
+P0020,Hemant Joshi,Patan Kings,MF,9,73,62,78,77,70,18,Right,Starter,NEP
+P0021,Ramesh Neupane,Patan Kings,FW,10,84,81,70,80,44,15,Right,Starter,NEP
+P0022,Suraj Kharel,Patan Kings,FW,11,82,79,68,78,46,14,Left,Starter,NEP
+P0023,Dipesh Lama,Boudha Boys,GK,1,51,29,54,47,62,85,Right,Starter,NEP
+P0024,Tenzing Sherpa,Boudha Boys,DF,2,71,38,60,58,86,26,Right,Starter,NEP
+P0025,Aakash Bista,Boudha Boys,DF,3,69,36,62,60,87,25,Left,Starter,NEP
+P0026,Bijay Ghimire,Boudha Boys,DF,4,70,40,63,61,85,27,Right,Starter,NEP
+P0027,Pasang Tamang,Boudha Boys,MF,5,74,60,78,76,72,20,Right,Starter,NEP
+P0028,Nischal Sunam,Boudha Boys,MF,6,75,62,79,77,70,19,Right,Starter,NEP
+P0029,Gaurav Singh,Boudha Boys,MF,7,73,64,80,78,68,18,Left,Starter,NEP
+P0030,Kamal Oli,Boudha Boys,MF,8,72,58,77,75,74,21,Right,Starter,NEP
+P0031,Rupesh Budhathoki,Boudha Boys,MF,9,76,66,76,79,66,17,Right,Starter,NEP
+P0032,Manish Khadka,Boudha Boys,FW,10,83,80,68,79,45,15,Right,Starter,NEP
+P0033,Saroj Panta,Boudha Boys,FW,11,81,78,66,77,48,14,Left,Starter,NEP
+P0034,Bibek Pun,Lakeside Rovers,GK,1,53,31,56,49,61,83,Right,Starter,NEP
+P0035,Anil Gurung,Lakeside Rovers,DF,2,73,41,66,63,78,27,Right,Starter,NEP
+P0036,Santosh Thakuri,Lakeside Rovers,DF,3,71,37,64,61,80,25,Left,Starter,NEP
+P0037,Yash Rana,Lakeside Rovers,DF,4,72,43,65,62,79,28,Right,Starter,NEP
+P0038,Prashant Bhattarai,Lakeside Rovers,DF,5,74,39,63,60,77,26,Right,Starter,NEP
+P0039,Ashish Sapkota,Lakeside Rovers,MF,6,78,68,86,84,60,20,Right,Starter,NEP
+P0040,Rojan Shrestha,Lakeside Rovers,MF,7,79,70,85,83,62,19,Left,Starter,NEP
+P0041,Suman Ale,Lakeside Rovers,MF,8,77,66,87,85,58,18,Right,Starter,NEP
+P0042,Bibash Chhetri,Lakeside Rovers,FW,9,86,82,74,83,42,15,Right,Starter,NEP
+P0043,Nikesh Thapa,Lakeside Rovers,FW,10,88,80,72,84,40,14,Right,Starter,NEP
+P0044,Sushant KC,Lakeside Rovers,FW,11,85,79,70,81,44,16,Left,Starter,NEP
+P0045,Nawaraj Karki,Thamel Strikers,GK,12,46,26,50,44,55,76,Right,Substitute,NEP
+P0046,Sujit Rana,Thamel Strikers,DF,13,68,36,56,54,72,24,Right,Substitute,NEP
+P0047,Dinesh Adhikari,Thamel Strikers,DF,14,66,34,55,52,74,22,Left,Substitute,NEP
+P0048,Rabi Thapa,Thamel Strikers,MF,15,72,60,74,75,56,16,Right,Substitute,NEP
+P0049,Pawan Basnet,Thamel Strikers,MF,16,71,58,73,74,58,18,Left,Substitute,NEP
+P0050,Bishal Gurung,Thamel Strikers,FW,17,82,74,64,76,36,12,Right,Substitute,NEP
+P0051,Aakash Shrestha,Thamel Strikers,FW,18,80,72,62,74,38,13,Left,Substitute,NEP
+P0052,Hemraj Sharma,Patan Kings,GK,12,45,25,48,42,54,75,Right,Substitute,NEP
+P0053,Ganesh Khadka,Patan Kings,DF,13,66,35,57,55,73,23,Right,Substitute,NEP
+P0054,Krishna Poudel,Patan Kings,DF,14,64,33,56,53,75,21,Left,Substitute,NEP
+P0055,Yubaraj Karki,Patan Kings,MF,15,70,58,73,72,60,17,Right,Substitute,NEP
+P0056,Tek Bahadur Thapa,Patan Kings,MF,16,69,56,72,71,62,16,Right,Substitute,NEP
+P0057,Suman Rai,Patan Kings,FW,17,78,72,62,73,38,12,Right,Substitute,NEP
+P0058,Nirajan Shrestha,Patan Kings,FW,18,77,70,60,71,40,13,Left,Substitute,NEP
+P0059,Tashi Lama,Boudha Boys,GK,12,47,26,49,43,56,77,Right,Substitute,NEP
+P0060,Sonam Gurung,Boudha Boys,DF,13,65,34,55,53,78,23,Right,Substitute,NEP
+P0061,Dawa Sherpa,Boudha Boys,DF,14,63,32,54,52,80,22,Left,Substitute,NEP
+P0062,Pemba Tamang,Boudha Boys,MF,15,69,55,72,71,64,17,Right,Substitute,NEP
+P0063,Lakpa Sherpa,Boudha Boys,MF,16,68,54,71,70,66,16,Left,Substitute,NEP
+P0064,Mingma Rai,Boudha Boys,FW,17,77,71,61,72,40,12,Right,Substitute,NEP
+P0065,Chiring Sherpa,Boudha Boys,FW,18,76,69,60,70,42,13,Left,Substitute,NEP
+P0066,Rajan Thapa,Lakeside Rovers,GK,12,46,27,51,44,55,76,Right,Substitute,NEP
+P0067,Bikram Gurung,Lakeside Rovers,DF,13,67,36,58,56,71,24,Right,Substitute,NEP
+P0068,Sanjay Adhikari,Lakeside Rovers,DF,14,65,34,57,54,73,22,Left,Substitute,NEP
+P0069,Dipendra Shahi,Lakeside Rovers,MF,15,72,60,78,77,54,17,Right,Substitute,NEP
+P0070,Keshab Raut,Lakeside Rovers,MF,16,71,59,77,76,56,16,Left,Substitute,NEP
+P0071,Ankit Karki,Lakeside Rovers,FW,17,80,72,66,75,36,12,Right,Substitute,NEP
+P0072,Saroj Bhandari,Lakeside Rovers,FW,18,79,70,64,73,38,13,Left,Substitute,NEP
+P0101,David Raya,Arsenal,GK,1,46,19,75,56,46,90,Right,Starter,ESP
+P0102,William Saliba,Arsenal,DF,2,76,53,70,68,86,16,Right,Starter,FRA
+P0103,Gabriel Magalhães,Arsenal,DF,3,74,60,68,66,87,18,Left,Starter,BRA
+P0104,Jurriën Timber,Arsenal,DF,4,72,50,68,66,80,16,Right,Starter,NED
+P0105,Riccardo Calafiori,Arsenal,DF,5,73,51,69,67,81,17,Left,Starter,ITA
+P0106,Declan Rice,Arsenal,MF,6,77,77,83,79,85,13,Right,Starter,ENG
+P0107,Martín Ødegaard,Arsenal,MF,7,74,76,88,86,66,10,Left,Starter,NOR
+P0108,Martín Zubimendi,Arsenal,MF,8,76,72,88,82,86,14,Right,Starter,ESP
+P0109,Mikel Merino,Arsenal,MF,9,78,78,82,78,80,14,Left,Starter,ESP
+P0110,Bukayo Saka,Arsenal,FW,10,90,86,84,90,57,12,Left,Starter,ENG
+P0111,Viktor Gyökeres,Arsenal,FW,11,90,90,74,84,47,12,Right,Starter,SWE
+P0112,Kepa Arrizabalaga,Arsenal,GK,12,42,17,64,50,40,80,Right,Substitute,ESP
+P0113,Ben White,Arsenal,DF,13,75,54,73,71,79,15,Right,Substitute,ENG
+P0114,Myles Lewis-Skelly,Arsenal,DF,14,81,61,77,79,81,17,Left,Substitute,ENG
+P0115,Christian Nørgaard,Arsenal,MF,15,71,65,77,73,79,11,Right,Substitute,DEN
+P0116,Ethan Nwaneri,Arsenal,MF,16,81,75,77,83,54,11,Left,Substitute,ENG
+P0117,Gabriel Martinelli,Arsenal,FW,17,90,82,76,86,50,12,Right,Substitute,BRA
+P0118,Leandro Trossard,Arsenal,FW,18,84,82,78,84,50,10,Right,Substitute,BEL
+P0119,Emiliano Martínez,Aston Villa,GK,1,46,20,72,56,46,91,Right,Starter,ARG
+P0120,Matty Cash,Aston Villa,DF,2,76,54,72,70,84,20,Right,Starter,POL
+P0121,Ezri Konsa,Aston Villa,DF,3,80,57,74,74,86,20,Right,Starter,ENG
+P0122,Pau Torres,Aston Villa,DF,4,74,57,80,74,86,20,Left,Starter,ESP
+P0123,Lucas Digne,Aston Villa,DF,5,75,53,71,69,83,19,Left,Starter,FRA
+P0124,Boubacar Kamara,Aston Villa,MF,6,77,69,79,77,81,11,Right,Starter,FRA
+P0125,John McGinn,Aston Villa,MF,7,77,75,79,79,77,11,Right,Starter,SCO
+P0126,Youri Tielemans,Aston Villa,MF,8,78,80,88,84,74,14,Right,Starter,BEL
+P0127,Morgan Rogers,Aston Villa,MF,9,86,82,80,86,57,12,Right,Starter,ENG
+P0128,Ollie Watkins,Aston Villa,FW,10,84,82,70,78,43,8,Right,Starter,ENG
+P0129,Harvey Elliott,Aston Villa,FW,11,80,76,80,84,53,8,Left,Starter,ENG
+P0130,Marco Bizot,Aston Villa,GK,12,38,13,60,46,36,76,Right,Substitute,NED
+P0131,Tyrone Mings,Aston Villa,DF,13,72,50,68,66,78,17,Left,Substitute,ENG
+P0132,Ian Maatsen,Aston Villa,DF,14,72,50,68,66,78,17,Left,Substitute,NED
+P0133,Amadou Onana,Aston Villa,MF,15,77,71,79,77,81,13,Right,Substitute,BEL
+P0134,Ross Barkley,Aston Villa,MF,16,76,74,80,80,68,14,Right,Substitute,ENG
+P0135,Donyell Malen,Aston Villa,FW,17,89,81,73,83,43,11,Right,Substitute,NED
+P0136,Jadon Sancho,Aston Villa,FW,18,88,80,80,88,47,12,Right,Substitute,ENG
+P0137,Đorđe Petrović,Bournemouth,GK,1,42,16,68,52,42,81,Right,Starter,SRB
+P0138,Adam Smith,Bournemouth,DF,2,75,54,71,69,77,17,Right,Starter,ENG
+P0139,Marcos Senesi,Bournemouth,DF,3,74,60,76,72,84,20,Left,Starter,ARG
+P0140,Bafodé Diakité,Bournemouth,DF,4,78,55,72,70,82,18,Right,Starter,FRA
+P0141,Adrien Truffert,Bournemouth,DF,5,79,57,73,73,79,17,Left,Starter,FRA
+P0142,Tyler Adams,Bournemouth,MF,6,82,70,80,78,84,14,Right,Starter,USA
+P0143,Alex Scott,Bournemouth,MF,7,80,74,82,82,72,14,Right,Starter,ENG
+P0144,Ryan Christie,Bournemouth,MF,8,79,75,81,79,73,13,Left,Starter,SCO
+P0145,Marcus Tavernier,Bournemouth,MF,9,81,75,79,81,67,13,Left,Starter,ENG
+P0146,Evanilson,Bournemouth,FW,10,84,82,70,80,40,10,Right,Starter,BRA
+P0147,Antoine Semenyo,Bournemouth,FW,11,89,83,73,85,49,11,Right,Starter,GHA
+P0148,Will Dennis,Bournemouth,GK,12,42,17,64,50,40,80,Right,Substitute,ENG
+P0149,James Hill,Bournemouth,DF,13,68,46,64,62,74,13,Right,Substitute,ENG
+P0150,Julio Soler,Bournemouth,DF,14,68,46,64,62,74,13,Left,Substitute,ARG
+P0151,Lewis Cook,Bournemouth,MF,15,72,66,78,74,74,10,Right,Substitute,ENG
+P0152,David Brooks,Bournemouth,MF,16,82,74,78,82,50,10,Left,Substitute,WAL
+P0153,Justin Kluivert,Bournemouth,FW,17,84,80,76,82,48,10,Right,Substitute,NED
+P0154,Amine Adli,Bournemouth,FW,18,82,76,72,80,43,8,Left,Substitute,MAR
+P0155,Caoimhín Kelleher,Brentford,GK,1,46,20,72,56,46,85,Right,Starter,IRL
+P0156,Michael Kayode,Brentford,DF,2,81,57,71,73,79,17,Right,Starter,ITA
+P0157,Nathan Collins,Brentford,DF,3,76,60,74,72,84,20,Right,Starter,IRL
+P0158,Sepp van den Berg,Brentford,DF,4,75,54,71,69,81,17,Right,Starter,NED
+P0159,Kristoffer Ajer,Brentford,DF,5,75,57,71,69,81,17,Right,Starter,NOR
+P0160,Vitaly Janelt,Brentford,MF,6,76,68,80,76,82,14,Left,Starter,GER
+P0161,Jordan Henderson,Brentford,MF,7,74,70,82,76,80,14,Right,Starter,ENG
+P0162,Mikkel Damsgaard,Brentford,MF,8,76,72,82,80,60,10,Right,Starter,DEN
+P0163,Mathias Jensen,Brentford,MF,9,76,72,82,78,68,12,Right,Starter,DEN
+P0164,Igor Thiago,Brentford,FW,10,84,82,70,80,42,10,Right,Starter,BRA
+P0165,Kevin Schade,Brentford,FW,11,90,80,72,84,44,12,Right,Starter,GER
+P0166,Hákon Valdimarsson,Brentford,GK,12,42,17,64,50,40,80,Right,Substitute,ISL
+P0167,Aaron Hickey,Brentford,DF,13,79,61,75,75,79,19,Right,Substitute,SCO
+P0168,Rico Henry,Brentford,DF,14,80,58,72,74,78,18,Left,Substitute,ENG
+P0169,Frank Onyeka,Brentford,MF,15,74,68,78,76,68,14,Right,Substitute,NGA
+P0170,Yehor Yarmoliuk,Brentford,MF,16,70,64,74,72,64,10,Right,Substitute,UKR
+P0171,Dango Ouattara,Brentford,FW,17,88,78,70,80,45,10,Right,Substitute,BFA
+P0172,Fábio Carvalho,Brentford,FW,18,83,77,79,83,49,11,Right,Substitute,POR
+P0173,Bart Verbruggen,Brighton & Hove Albion,GK,1,42,16,68,52,42,82,Right,Starter,NED
+P0174,Ferdi Kadıoğlu,Brighton & Hove Albion,DF,2,83,63,77,81,79,17,Right,Starter,TUR
+P0175,Lewis Dunk,Brighton & Hove Albion,DF,3,72,60,76,70,86,20,Right,Starter,ENG
+P0176,Jan Paul van Hecke,Brighton & Hove Albion,DF,4,75,54,73,71,83,17,Right,Starter,NED
+P0177,Maxim De Cuyper,Brighton & Hove Albion,DF,5,79,59,75,75,79,17,Left,Starter,BEL
+P0178,Carlos Baleba,Brighton & Hove Albion,MF,6,82,72,80,82,86,14,Right,Starter,CMR
+P0179,Yasin Ayari,Brighton & Hove Albion,MF,7,77,71,79,79,71,11,Right,Starter,SWE
+P0180,Georginio Rutter,Brighton & Hove Albion,MF,8,78,74,76,80,53,8,Left,Starter,FRA
+P0181,Mats Wieffer,Brighton & Hove Albion,MF,9,76,70,80,78,78,12,Right,Starter,NED
+P0182,Danny Welbeck,Brighton & Hove Albion,FW,10,83,81,73,79,49,11,Right,Starter,ENG
+P0183,Yankuba Minteh,Brighton & Hove Albion,FW,11,86,76,68,82,40,8,Left,Starter,GAM
+P0184,Jason Steele,Brighton & Hove Albion,GK,12,38,13,60,46,36,76,Right,Substitute,ENG
+P0185,Joël Veltman,Brighton & Hove Albion,DF,13,75,56,73,71,81,19,Right,Substitute,NED
+P0186,Olivier Boscagli,Brighton & Hove Albion,DF,14,77,56,75,73,81,19,Left,Substitute,FRA
+P0187,Jack Hinshelwood,Brighton & Hove Albion,MF,15,77,69,77,77,79,13,Right,Substitute,ENG
+P0188,Diego Gómez,Brighton & Hove Albion,MF,16,80,74,78,80,72,12,Right,Substitute,PAR
+P0189,Kaoru Mitoma,Brighton & Hove Albion,FW,17,87,79,75,87,44,9,Right,Substitute,JPN
+P0190,Brajan Gruda,Brighton & Hove Albion,FW,18,82,76,76,82,43,8,Left,Substitute,GER
+P0191,Martin Dúbravka,Burnley,GK,1,40,16,64,50,40,80,Right,Starter,SVK
+P0192,Kyle Walker,Burnley,DF,2,81,54,71,73,79,15,Right,Starter,ENG
+P0193,Axel Tuanzebe,Burnley,DF,3,79,51,69,67,79,17,Right,Starter,ENG
+P0194,Maxime Estève,Burnley,DF,4,73,51,69,67,79,17,Left,Starter,FRA
+P0195,Lucas Pires,Burnley,DF,5,79,57,73,75,77,17,Left,Starter,BRA
+P0196,Josh Cullen,Burnley,MF,6,75,69,81,77,79,13,Right,Starter,IRL
+P0197,Lesley Ugochukwu,Burnley,MF,7,79,69,77,77,79,13,Right,Starter,FRA
+P0198,Florentino Luís,Burnley,MF,8,74,66,78,74,82,12,Right,Starter,POR
+P0199,Hannibal Mejbri,Burnley,MF,9,79,71,77,81,69,13,Right,Starter,TUN
+P0200,Lyle Foster,Burnley,FW,10,83,77,67,77,41,9,Right,Starter,RSA
+P0201,Jaidon Anthony,Burnley,FW,11,83,75,71,79,47,9,Right,Starter,ENG
+P0202,Max Weiß,Burnley,GK,12,39,14,61,47,37,77,Right,Substitute,GER
+P0203,Hjalmar Ekdal,Burnley,DF,13,70,50,68,66,76,16,Right,Substitute,SWE
+P0204,Joe Worrall,Burnley,DF,14,74,57,72,70,80,20,Right,Substitute,ENG
+P0205,Jacob Bruun Larsen,Burnley,MF,15,80,72,72,76,53,8,Right,Substitute,DEN
+P0206,Aaron Ramsey,Burnley,MF,16,74,72,78,76,68,12,Right,Substitute,WAL
+P0207,Zian Flemming,Burnley,FW,17,81,79,73,77,46,11,Right,Substitute,NED
+P0208,Marcus Edwards,Burnley,FW,18,88,78,76,86,47,12,Left,Substitute,ENG
+P0209,Robert Sánchez,Chelsea,GK,1,42,16,68,52,42,82,Right,Starter,ESP
+P0210,Marc Cucurella,Chelsea,DF,2,78,60,76,76,84,18,Left,Starter,ESP
+P0211,Levi Colwill,Chelsea,DF,3,78,57,76,74,86,20,Left,Starter,ENG
+P0212,Trevoh Chalobah,Chelsea,DF,4,77,56,73,71,83,19,Right,Starter,ENG
+P0213,Malo Gusto,Chelsea,DF,5,80,56,72,74,78,14,Right,Starter,FRA
+P0214,Moisés Caicedo,Chelsea,MF,6,77,69,79,77,87,11,Right,Starter,ECU
+P0215,Enzo Fernández,Chelsea,MF,7,77,75,87,83,75,13,Right,Starter,ARG
+P0216,Cole Palmer,Chelsea,MF,8,83,87,87,89,56,11,Left,Starter,ENG
+P0217,Reece James,Chelsea,MF,9,82,72,82,80,84,16,Right,Starter,ENG
+P0218,João Pedro,Chelsea,FW,10,85,85,77,85,46,11,Right,Starter,BRA
+P0219,Estêvão,Chelsea,FW,11,87,79,75,87,39,9,Left,Starter,BRA
+P0220,Filip Jörgensen,Chelsea,GK,12,41,16,63,49,39,79,Right,Substitute,DEN
+P0221,Wesley Fofana,Chelsea,DF,13,82,57,74,72,84,20,Right,Substitute,FRA
+P0222,Benoît Badiashile,Chelsea,DF,14,76,57,74,72,82,20,Left,Substitute,FRA
+P0223,Andrey Santos,Chelsea,MF,15,76,70,80,78,78,12,Right,Substitute,BRA
+P0224,Roméo Lavia,Chelsea,MF,16,78,70,82,80,80,14,Right,Substitute,BEL
+P0225,Pedro Neto,Chelsea,FW,17,89,81,77,87,49,11,Right,Substitute,POR
+P0226,Liam Delap,Chelsea,FW,18,82,80,66,76,46,8,Right,Substitute,ENG
+P0227,Dean Henderson,Crystal Palace,GK,1,42,16,68,52,42,82,Right,Starter,ENG
+P0228,Daniel Muñoz,Crystal Palace,DF,2,82,62,74,76,80,16,Right,Starter,COL
+P0229,Marc Guéhi,Crystal Palace,DF,3,75,54,73,71,84,17,Right,Starter,ENG
+P0230,Maxence Lacroix,Crystal Palace,DF,4,74,52,70,68,82,18,Right,Starter,FRA
+P0231,Tyrick Mitchell,Crystal Palace,DF,5,78,53,70,72,78,16,Left,Starter,ENG
+P0232,Adam Wharton,Crystal Palace,MF,6,78,72,86,82,78,14,Right,Starter,ENG
+P0233,Daichi Kamada,Crystal Palace,MF,7,78,74,80,82,68,12,Right,Starter,JPN
+P0234,Will Hughes,Crystal Palace,MF,8,74,70,78,76,74,12,Right,Starter,ENG
+P0235,Jefferson Lerma,Crystal Palace,MF,9,72,66,74,72,78,10,Right,Starter,COL
+P0236,Jean-Philippe Mateta,Crystal Palace,FW,10,81,83,67,77,44,9,Right,Starter,FRA
+P0237,Yeremy Pino,Crystal Palace,FW,11,86,80,78,86,48,10,Left,Starter,ESP
+P0238,Walter Benítez,Crystal Palace,GK,12,42,17,64,50,40,80,Right,Substitute,ARG
+P0239,Jaydee Canvot,Crystal Palace,DF,13,80,57,74,72,82,20,Right,Substitute,FRA
+P0240,Chris Richards,Crystal Palace,DF,14,76,53,70,68,78,16,Right,Substitute,USA
+P0241,Cheick Doucouré,Crystal Palace,MF,15,75,65,77,75,79,11,Right,Substitute,MLI
+P0242,Justin Devenny,Crystal Palace,MF,16,76,68,74,76,66,10,Right,Substitute,NIR
+P0243,Ismaïla Sarr,Crystal Palace,FW,17,87,77,71,83,44,9,Right,Substitute,SEN
+P0244,Eddie Nketiah,Crystal Palace,FW,18,86,82,70,80,44,12,Right,Substitute,ENG
+P0245,Jordan Pickford,Everton,GK,1,46,18,72,55,45,87,Right,Starter,ENG
+P0246,Jake O'Brien,Everton,DF,2,74,53,70,68,80,16,Right,Starter,IRL
+P0247,James Tarkowski,Everton,DF,3,74,60,74,70,86,20,Right,Starter,ENG
+P0248,Jarrad Branthwaite,Everton,DF,4,76,52,70,68,84,18,Left,Starter,ENG
+P0249,Vitalii Mykolenko,Everton,DF,5,80,60,76,76,82,20,Left,Starter,UKR
+P0250,Idrissa Gueye,Everton,MF,6,78,68,78,76,86,14,Right,Starter,SEN
+P0251,James Garner,Everton,MF,7,75,69,79,77,75,11,Right,Starter,ENG
+P0252,Kiernan Dewsbury-Hall,Everton,MF,8,76,72,78,78,68,10,Left,Starter,ENG
+P0253,Jack Grealish,Everton,MF,9,84,78,84,90,57,12,Right,Starter,ENG
+P0254,Thierno Barry,Everton,FW,10,86,82,70,80,44,12,Right,Starter,FRA
+P0255,Iliman Ndiaye,Everton,FW,11,85,79,73,85,49,9,Right,Starter,SEN
+P0256,Mark Travers,Everton,GK,12,38,13,60,46,36,76,Right,Substitute,IRL
+P0257,Nathan Patterson,Everton,DF,13,79,59,73,75,79,19,Right,Substitute,SCO
+P0258,Michael Keane,Everton,DF,14,74,60,72,70,82,20,Right,Substitute,ENG
+P0259,Tim Iroegbunam,Everton,MF,15,74,66,74,72,74,10,Right,Substitute,ENG
+P0260,Carlos Alcaraz,Everton,MF,16,77,73,79,79,67,11,Right,Substitute,ARG
+P0261,Beto,Everton,FW,17,81,77,63,73,39,9,Right,Substitute,GNB
+P0262,Tyler Dibling,Everton,FW,18,83,75,71,81,44,9,Left,Substitute,ENG
+P0263,Bernd Leno,Fulham,GK,1,40,16,66,50,40,83,Right,Starter,GER
+P0264,Timothy Castagne,Fulham,DF,2,78,58,72,74,78,14,Right,Starter,BEL
+P0265,Joachim Andersen,Fulham,DF,3,73,57,75,69,83,17,Right,Starter,DEN
+P0266,Calvin Bassey,Fulham,DF,4,80,60,74,72,86,20,Left,Starter,NGA
+P0267,Antonee Robinson,Fulham,DF,5,82,56,74,76,78,14,Left,Starter,USA
+P0268,Sander Berge,Fulham,MF,6,74,68,80,76,80,12,Right,Starter,NOR
+P0269,Saša Lukić,Fulham,MF,7,75,67,79,75,77,11,Right,Starter,SRB
+P0270,Alex Iwobi,Fulham,MF,8,78,72,78,80,60,10,Right,Starter,NGA
+P0271,Andreas Pereira,Fulham,MF,9,75,75,81,81,59,11,Right,Starter,BRA
+P0272,Raúl Jiménez,Fulham,FW,10,77,81,71,75,44,9,Right,Starter,MEX
+P0273,Kevin,Fulham,FW,11,87,81,73,83,43,11,Right,Starter,BRA
+P0274,Benjamin Lecomte,Fulham,GK,12,40,15,62,48,38,78,Right,Substitute,FRA
+P0275,Issa Diop,Fulham,DF,13,76,57,72,70,82,20,Right,Substitute,FRA
+P0276,Ryan Sessegnon,Fulham,DF,14,84,64,74,78,76,18,Left,Substitute,ENG
+P0277,Emile Smith Rowe,Fulham,MF,15,80,76,80,84,55,12,Right,Substitute,ENG
+P0278,Tom Cairney,Fulham,MF,16,74,72,80,78,70,18,Left,Substitute,ENG
+P0279,Harry Wilson,Fulham,FW,17,82,80,78,82,50,10,Right,Substitute,WAL
+P0280,Rodrigo Muniz,Fulham,FW,18,83,81,69,79,43,11,Right,Substitute,BRA
+P0281,Lucas Perri,Leeds United,GK,1,42,16,66,50,40,79,Right,Starter,BRA
+P0282,Jayden Bogle,Leeds United,DF,2,84,62,76,78,80,18,Right,Starter,ENG
+P0283,Joe Rodon,Leeds United,DF,3,75,56,73,71,83,19,Right,Starter,WAL
+P0284,Pascal Struijk,Leeds United,DF,4,72,56,72,68,80,16,Left,Starter,NED
+P0285,Gabriel Gudmundsson,Leeds United,DF,5,80,60,74,76,80,18,Left,Starter,SWE
+P0286,Ethan Ampadu,Leeds United,MF,6,74,68,78,74,80,12,Right,Starter,WAL
+P0287,Sean Longstaff,Leeds United,MF,7,78,72,80,78,78,14,Right,Starter,ENG
+P0288,Anton Stach,Leeds United,MF,8,72,68,78,74,76,10,Right,Starter,GER
+P0289,Ao Tanaka,Leeds United,MF,9,76,70,78,78,70,10,Right,Starter,JPN
+P0290,Dominic Calvert-Lewin,Leeds United,FW,10,81,81,67,75,44,9,Right,Starter,ENG
+P0291,Noah Okafor,Leeds United,FW,11,85,79,71,81,41,9,Right,Starter,SUI
+P0292,Karl Darlow,Leeds United,GK,12,41,16,63,49,39,79,Right,Substitute,WAL
+P0293,Jaka Bijol,Leeds United,DF,13,75,59,73,71,81,19,Right,Substitute,SVN
+P0294,Sebastiaan Bornauw,Leeds United,DF,14,70,53,68,66,78,16,Right,Substitute,BEL
+P0295,Ilia Gruev,Leeds United,MF,15,70,64,74,72,64,10,Right,Substitute,BUL
+P0296,Brenden Aaronson,Leeds United,MF,16,86,74,78,84,57,12,Right,Substitute,USA
+P0297,Joël Piroe,Leeds United,FW,17,82,82,72,78,44,12,Right,Substitute,NED
+P0298,Wilfried Gnonto,Leeds United,FW,18,88,78,74,84,47,12,Right,Substitute,ITA
+P0299,Alisson Becker,Liverpool,GK,1,47,20,74,57,47,92,Right,Starter,BRA
+P0300,Jeremie Frimpong,Liverpool,DF,2,87,61,75,81,77,15,Right,Starter,NED
+P0301,Ibrahima Konaté,Liverpool,DF,3,78,55,72,70,86,18,Right,Starter,FRA
+P0302,Virgil van Dijk,Liverpool,DF,4,74,58,74,70,88,16,Right,Starter,NED
+P0303,Milos Kerkez,Liverpool,DF,5,84,60,76,80,78,16,Left,Starter,HUN
+P0304,Ryan Gravenberch,Liverpool,MF,6,82,76,86,86,80,14,Right,Starter,NED
+P0305,Alexis Mac Allister,Liverpool,MF,7,79,79,87,85,77,13,Left,Starter,ARG
+P0306,Dominik Szoboszlai,Liverpool,MF,8,81,81,83,83,69,11,Right,Starter,HUN
+P0307,Florian Wirtz,Liverpool,MF,9,83,81,87,89,54,9,Right,Starter,GER
+P0308,Mohamed Salah,Liverpool,FW,10,90,90,82,90,48,10,Left,Starter,EGY
+P0309,Hugo Ekitiké,Liverpool,FW,11,87,85,74,84,40,10,Right,Starter,FRA
+P0310,Giorgi Mamardashvili,Liverpool,GK,12,44,18,68,52,44,84,Right,Substitute,GEO
+P0311,Andy Robertson,Liverpool,DF,13,81,61,79,79,81,17,Left,Substitute,SCO
+P0312,Joe Gomez,Liverpool,DF,14,79,56,73,71,83,19,Right,Substitute,ENG
+P0313,Curtis Jones,Liverpool,MF,15,78,74,80,82,72,12,Right,Substitute,ENG
+P0314,Wataru Endo,Liverpool,MF,16,72,64,78,74,80,12,Right,Substitute,JPN
+P0315,Cody Gakpo,Liverpool,FW,17,88,86,78,86,50,12,Right,Substitute,NED
+P0316,Alexander Isak,Liverpool,FW,18,89,91,77,87,43,11,Right,Substitute,SWE
+P0317,Gianluigi Donnarumma,Manchester City,GK,1,47,20,74,57,47,93,Right,Starter,ITA
+P0318,Matheus Nunes,Manchester City,DF,2,83,63,77,81,75,17,Right,Starter,POR
+P0319,Rúben Dias,Manchester City,DF,3,71,54,73,69,87,17,Right,Starter,POR
+P0320,Joško Gvardiol,Manchester City,DF,4,82,64,80,80,88,20,Left,Starter,CRO
+P0321,Rayan Aït-Nouri,Manchester City,DF,5,86,64,78,82,80,18,Left,Starter,ALG
+P0322,Rodri,Manchester City,MF,6,73,73,91,83,89,15,Right,Starter,ESP
+P0323,Bernardo Silva,Manchester City,MF,7,82,78,88,90,67,14,Left,Starter,POR
+P0324,Tijjani Reijnders,Manchester City,MF,8,82,78,86,84,74,14,Right,Starter,NED
+P0325,Phil Foden,Manchester City,MF,9,83,81,83,87,54,9,Left,Starter,ENG
+P0326,Erling Haaland,Manchester City,FW,10,89,93,72,84,45,12,Left,Starter,NOR
+P0327,Omar Marmoush,Manchester City,FW,11,89,85,77,85,46,11,Right,Starter,EGY
+P0328,James Trafford,Manchester City,GK,12,41,16,63,49,39,79,Right,Substitute,ENG
+P0329,John Stones,Manchester City,DF,13,70,53,76,70,82,16,Right,Substitute,ENG
+P0330,Nathan Aké,Manchester City,DF,14,76,55,74,72,84,18,Left,Substitute,NED
+P0331,Nico González,Manchester City,MF,15,78,72,84,80,78,14,Right,Substitute,ESP
+P0332,Rayan Cherki,Manchester City,MF,16,85,81,85,89,46,11,Left,Substitute,FRA
+P0333,Jérémy Doku,Manchester City,FW,17,90,76,74,88,38,8,Right,Substitute,BEL
+P0334,Savinho,Manchester City,FW,18,88,80,76,88,44,12,Left,Substitute,BRA
+P0335,Senne Lammens,Manchester United,GK,1,42,16,66,50,40,78,Right,Starter,BEL
+P0336,Luke Shaw,Manchester United,DF,2,79,61,77,77,81,17,Left,Starter,ENG
+P0337,Lisandro Martínez,Manchester United,DF,3,76,60,76,72,84,18,Left,Starter,ARG
+P0338,Matthijs de Ligt,Manchester United,DF,4,72,56,72,68,84,16,Right,Starter,NED
+P0339,Leny Yoro,Manchester United,DF,5,82,57,74,74,86,20,Right,Starter,FRA
+P0340,Bruno Fernandes,Manchester United,MF,6,76,80,86,82,66,10,Right,Starter,POR
+P0341,Casemiro,Manchester United,MF,7,70,70,76,72,82,10,Right,Starter,BRA
+P0342,Kobbie Mainoo,Manchester United,MF,8,77,71,83,83,75,13,Right,Starter,ENG
+P0343,Mason Mount,Manchester United,MF,9,78,76,80,82,68,12,Right,Starter,ENG
+P0344,Matheus Cunha,Manchester United,FW,10,82,80,76,84,48,8,Right,Starter,BRA
+P0345,Bryan Mbeumo,Manchester United,FW,11,88,84,76,84,45,10,Left,Starter,CMR
+P0346,Altay Bayındır,Manchester United,GK,12,42,17,64,50,40,80,Right,Substitute,TUR
+P0347,Noussair Mazraoui,Manchester United,DF,13,82,62,78,80,82,18,Right,Substitute,MAR
+P0348,Harry Maguire,Manchester United,DF,14,72,64,74,70,84,20,Right,Substitute,ENG
+P0349,Manuel Ugarte,Manchester United,MF,15,78,66,78,76,84,14,Right,Substitute,URU
+P0350,Amad Diallo,Manchester United,MF,16,84,76,74,84,48,8,Left,Substitute,CIV
+P0351,Benjamin Šeško,Manchester United,FW,17,84,82,66,78,40,8,Right,Substitute,SVN
+P0352,Joshua Zirkzee,Manchester United,FW,18,79,75,67,73,37,9,Right,Substitute,NED
+P0353,Nick Pope,Newcastle United,GK,1,42,18,66,50,42,85,Right,Starter,ENG
+P0354,Kieran Trippier,Newcastle United,DF,2,76,62,80,76,78,16,Right,Starter,ENG
+P0355,Fabian Schär,Newcastle United,DF,3,73,63,77,71,85,19,Right,Starter,SUI
+P0356,Sven Botman,Newcastle United,DF,4,72,53,72,68,84,16,Left,Starter,NED
+P0357,Dan Burn,Newcastle United,DF,5,70,56,70,66,82,16,Left,Starter,ENG
+P0358,Sandro Tonali,Newcastle United,MF,6,80,74,84,80,82,12,Right,Starter,ITA
+P0359,Bruno Guimarães,Newcastle United,MF,7,76,74,84,82,78,10,Right,Starter,BRA
+P0360,Joelinton,Newcastle United,MF,8,76,72,76,76,80,10,Left,Starter,BRA
+P0361,Jacob Ramsey,Newcastle United,MF,9,79,71,75,79,67,11,Right,Starter,ENG
+P0362,Nick Woltemade,Newcastle United,FW,10,80,82,72,78,40,8,Right,Starter,GER
+P0363,Anthony Gordon,Newcastle United,FW,11,89,81,75,85,51,11,Right,Starter,ENG
+P0364,Aaron Ramsdale,Newcastle United,GK,12,38,13,60,46,36,76,Right,Substitute,ENG
+P0365,Tino Livramento,Newcastle United,DF,13,82,56,72,76,78,14,Right,Substitute,ENG
+P0366,Malick Thiaw,Newcastle United,DF,14,78,57,74,72,84,20,Right,Substitute,GER
+P0367,Joe Willock,Newcastle United,MF,15,82,74,78,80,70,14,Right,Substitute,ENG
+P0368,Lewis Miley,Newcastle United,MF,16,75,69,79,77,71,11,Right,Substitute,ENG
+P0369,Harvey Barnes,Newcastle United,FW,17,86,80,74,82,48,10,Right,Substitute,ENG
+P0370,Yoane Wissa,Newcastle United,FW,18,87,83,71,81,46,11,Right,Substitute,COD
+P0371,Matz Sels,Nottingham Forest,GK,1,43,19,69,53,43,86,Right,Starter,BEL
+P0372,Ola Aina,Nottingham Forest,DF,2,83,61,75,77,81,17,Right,Starter,NGA
+P0373,Nikola Milenković,Nottingham Forest,DF,3,72,58,70,68,84,18,Right,Starter,SRB
+P0374,Murillo,Nottingham Forest,DF,4,76,53,72,70,82,16,Left,Starter,BRA
+P0375,Neco Williams,Nottingham Forest,DF,5,78,58,72,74,76,14,Right,Starter,WAL
+P0376,Elliot Anderson,Nottingham Forest,MF,6,78,72,82,80,78,12,Right,Starter,ENG
+P0377,Douglas Luiz,Nottingham Forest,MF,7,77,75,85,81,79,13,Right,Starter,BRA
+P0378,Morgan Gibbs-White,Nottingham Forest,MF,8,81,79,85,85,66,13,Right,Starter,ENG
+P0379,Dan Ndoye,Nottingham Forest,MF,9,82,76,72,80,53,8,Right,Starter,SUI
+P0380,Chris Wood,Nottingham Forest,FW,10,78,85,66,72,45,10,Right,Starter,NZL
+P0381,Igor Jesus,Nottingham Forest,FW,11,82,80,68,76,40,8,Right,Starter,BRA
+P0382,John Victor,Nottingham Forest,GK,12,39,14,61,47,37,77,Right,Substitute,BRA
+P0383,Morato,Nottingham Forest,DF,13,76,55,72,70,80,18,Left,Substitute,BRA
+P0384,Jair Cunha,Nottingham Forest,DF,14,78,57,74,72,82,20,Right,Substitute,BRA
+P0385,Ibrahim Sangaré,Nottingham Forest,MF,15,76,68,80,76,82,14,Right,Substitute,CIV
+P0386,Nicolás Domínguez,Nottingham Forest,MF,16,75,69,79,77,75,11,Right,Substitute,ARG
+P0387,Callum Hudson-Odoi,Nottingham Forest,FW,17,86,78,74,86,45,10,Right,Substitute,ENG
+P0388,Taiwo Awoniyi,Nottingham Forest,FW,18,83,79,65,75,41,9,Right,Substitute,NGA
+P0389,Robin Roefs,Sunderland,GK,1,43,17,67,51,41,79,Right,Starter,NED
+P0390,Trai Hume,Sunderland,DF,2,82,60,76,78,82,18,Right,Starter,NIR
+P0391,Omar Alderete,Sunderland,DF,3,73,54,71,69,81,17,Left,Starter,PAR
+P0392,Nordi Mukiele,Sunderland,DF,4,81,57,73,75,79,15,Right,Starter,FRA
+P0393,Reinildo Mandava,Sunderland,DF,5,81,59,75,75,81,17,Left,Starter,MOZ
+P0394,Granit Xhaka,Sunderland,MF,6,75,77,87,79,81,13,Right,Starter,SUI
+P0395,Noah Sadiki,Sunderland,MF,7,78,68,78,78,76,12,Right,Starter,COD
+P0396,Enzo Le Fée,Sunderland,MF,8,79,73,83,83,69,13,Right,Starter,FRA
+P0397,Habib Diarra,Sunderland,MF,9,80,72,76,80,74,12,Right,Starter,SEN
+P0398,Wilson Isidor,Sunderland,FW,10,88,82,72,82,44,12,Right,Starter,FRA
+P0399,Brian Brobbey,Sunderland,FW,11,84,82,70,80,47,12,Right,Starter,NED
+P0400,Anthony Patterson,Sunderland,GK,12,39,14,61,47,37,77,Right,Substitute,ENG
+P0401,Daniel Ballard,Sunderland,DF,13,73,54,71,67,79,17,Right,Substitute,NIR
+P0402,Luke O'Nien,Sunderland,DF,14,74,56,72,70,76,16,Right,Substitute,ENG
+P0403,Chris Rigg,Sunderland,MF,15,79,73,77,81,69,13,Right,Substitute,ENG
+P0404,Simon Adingra,Sunderland,MF,16,87,75,73,83,46,11,Right,Substitute,CIV
+P0405,Chemsdine Talbi,Sunderland,FW,17,84,74,70,80,40,8,Right,Substitute,MAR
+P0406,Eliezer Mayenda,Sunderland,FW,18,84,78,70,80,42,10,Right,Substitute,ESP
+P0407,Guglielmo Vicario,Tottenham Hotspur,GK,1,43,17,69,53,43,85,Right,Starter,ITA
+P0408,Pedro Porro,Tottenham Hotspur,DF,2,80,62,78,78,76,14,Right,Starter,ESP
+P0409,Cristian Romero,Tottenham Hotspur,DF,3,77,59,73,71,88,19,Right,Starter,ARG
+P0410,Micky van de Ven,Tottenham Hotspur,DF,4,86,53,70,70,84,16,Left,Starter,NED
+P0411,Destiny Udogie,Tottenham Hotspur,DF,5,81,59,75,77,79,15,Left,Starter,ITA
+P0412,Rodrigo Bentancur,Tottenham Hotspur,MF,6,77,71,81,79,81,13,Right,Starter,URU
+P0413,João Palhinha,Tottenham Hotspur,MF,7,74,68,78,76,88,14,Right,Starter,POR
+P0414,Pape Matar Sarr,Tottenham Hotspur,MF,8,78,70,76,78,74,10,Right,Starter,SEN
+P0415,Xavi Simons,Tottenham Hotspur,MF,9,82,78,80,86,48,8,Right,Starter,NED
+P0416,Mohammed Kudus,Tottenham Hotspur,FW,10,88,82,76,88,50,10,Right,Starter,GHA
+P0417,Richarlison,Tottenham Hotspur,FW,11,85,83,71,81,51,11,Right,Starter,BRA
+P0418,Antonín Kinský,Tottenham Hotspur,GK,12,39,14,61,47,37,77,Right,Substitute,CZE
+P0419,Kevin Danso,Tottenham Hotspur,DF,13,75,54,71,69,81,17,Right,Substitute,AUT
+P0420,Ben Davies,Tottenham Hotspur,DF,14,76,57,74,72,82,20,Left,Substitute,WAL
+P0421,Lucas Bergvall,Tottenham Hotspur,MF,15,77,71,79,81,69,11,Right,Substitute,SWE
+P0422,Archie Gray,Tottenham Hotspur,MF,16,75,67,77,77,75,11,Right,Substitute,ENG
+P0423,Dominic Solanke,Tottenham Hotspur,FW,17,83,83,71,79,46,11,Right,Substitute,ENG
+P0424,Brennan Johnson,Tottenham Hotspur,FW,18,85,79,69,79,41,9,Right,Substitute,WAL
+P0425,Alphonse Areola,West Ham United,GK,1,42,16,66,50,42,81,Right,Starter,FRA
+P0426,Aaron Wan-Bissaka,West Ham United,DF,2,84,55,72,76,82,16,Right,Starter,ENG
+P0427,Jean-Clair Todibo,West Ham United,DF,3,76,58,74,72,84,18,Right,Starter,FRA
+P0428,Max Kilman,West Ham United,DF,4,76,57,76,72,86,20,Left,Starter,ENG
+P0429,El Hadji Malick Diouf,West Ham United,DF,5,81,59,73,75,77,15,Left,Starter,SEN
+P0430,Tomáš Souček,West Ham United,MF,6,72,76,72,70,78,10,Right,Starter,CZE
+P0431,Lucas Paquetá,West Ham United,MF,7,77,77,83,83,64,11,Left,Starter,BRA
+P0432,James Ward-Prowse,West Ham United,MF,8,74,76,84,78,70,12,Right,Starter,ENG
+P0433,Mateus Fernandes,West Ham United,MF,9,78,72,80,80,70,12,Right,Starter,POR
+P0434,Jarrod Bowen,West Ham United,FW,10,85,83,75,83,54,9,Right,Starter,ENG
+P0435,Niclas Füllkrug,West Ham United,FW,11,79,85,69,75,46,11,Right,Starter,GER
+P0436,Mads Hermansen,West Ham United,GK,12,40,15,62,48,38,78,Right,Substitute,DEN
+P0437,Konstantinos Mavropanos,West Ham United,DF,13,75,57,71,69,79,17,Right,Substitute,GRE
+P0438,Kyle Walker-Peters,West Ham United,DF,14,80,58,74,76,78,16,Right,Substitute,ENG
+P0439,Andy Irving,West Ham United,MF,15,73,67,77,75,67,13,Right,Substitute,SCO
+P0440,Freddie Potts,West Ham United,MF,16,73,67,77,75,67,13,Right,Substitute,ENG
+P0441,Crysencio Summerville,West Ham United,FW,17,89,79,73,85,43,11,Right,Substitute,NED
+P0442,Callum Wilson,West Ham United,FW,18,78,78,66,74,40,8,Right,Substitute,ENG
+P0443,José Sá,Wolverhampton Wanderers,GK,1,42,18,66,52,42,82,Right,Starter,POR
+P0444,Matt Doherty,Wolverhampton Wanderers,DF,2,75,59,71,71,77,15,Right,Starter,IRL
+P0445,Emmanuel Agbadou,Wolverhampton Wanderers,DF,3,75,54,71,69,81,17,Right,Starter,CIV
+P0446,Yerson Mosquera,Wolverhampton Wanderers,DF,4,78,55,72,70,82,18,Right,Starter,COL
+P0447,Hugo Bueno,Wolverhampton Wanderers,DF,5,80,58,74,76,78,16,Left,Starter,ESP
+P0448,João Gomes,Wolverhampton Wanderers,MF,6,78,70,78,78,82,12,Right,Starter,BRA
+P0449,André,Wolverhampton Wanderers,MF,7,76,70,82,78,84,14,Right,Starter,BRA
+P0450,Jean-Ricner Bellegarde,Wolverhampton Wanderers,MF,8,81,73,79,83,69,13,Right,Starter,FRA
+P0451,Fer López,Wolverhampton Wanderers,MF,9,82,76,78,82,62,14,Right,Starter,ESP
+P0452,Jørgen Strand Larsen,Wolverhampton Wanderers,FW,10,83,85,69,79,43,11,Right,Starter,NOR
+P0453,Hwang Hee-chan,Wolverhampton Wanderers,FW,11,86,80,72,82,48,10,Right,Starter,KOR
+P0454,Sam Johnstone,Wolverhampton Wanderers,GK,12,41,16,63,49,39,79,Right,Substitute,ENG
+P0455,Santiago Bueno,Wolverhampton Wanderers,DF,13,76,57,74,72,82,20,Right,Substitute,URU
+P0456,Toti Gomes,Wolverhampton Wanderers,DF,14,75,54,71,69,79,17,Left,Substitute,POR
+P0457,Rodrigo Gomes,Wolverhampton Wanderers,MF,15,81,71,73,79,61,11,Right,Substitute,POR
+P0458,Marshall Munetsi,Wolverhampton Wanderers,MF,16,77,71,75,77,77,13,Right,Substitute,ZIM
+P0459,Tolu Arokodare,Wolverhampton Wanderers,FW,17,83,81,67,77,43,11,Right,Substitute,NGA
+P0460,Mateus Mané,Wolverhampton Wanderers,FW,18,86,78,72,82,44,12,Right,Substitute,POR
+P0501,Antonio Sivera,Alavés,GK,1,45,30,55,45,40,82,Right,Starter,ESP
+P0502,Nahuel Tenaglia,Alavés,DF,2,78,55,68,70,78,35,Right,Starter,ARG
+P0503,Abdel Abqar,Getafe,DF,14,74,45,62,60,79,30,Right,Substitute,MAR
+P0504,Moussa Diarra,Alavés,DF,4,76,48,60,62,77,32,Left,Starter,MLI
+P0505,Jon Pacheco,Alavés,DF,5,76,50,70,68,78,30,Right,Starter,ESP
+P0506,Jon Guridi,Alavés,MF,6,72,65,78,74,70,30,Right,Starter,ESP
+P0507,Ander Guevara,Alavés,MF,7,70,62,76,72,74,28,Right,Starter,ESP
+P0508,Carlos Vicente,Alavés,MF,8,84,68,72,80,55,25,Right,Starter,ESP
+P0509,Carles Aleñá,Alavés,MF,9,76,70,78,78,62,25,Left,Starter,ESP
+P0510,Lucas Boyé,Alavés,FW,10,80,78,64,74,45,20,Right,Starter,ARG
+P0511,Toni Martínez,Alavés,FW,11,78,76,60,72,40,18,Right,Starter,ESP
+P0512,Raúl Fernández,Alavés,GK,12,45,28,55,45,40,76,Right,Substitute,ESP
+P0513,Yusi,Alavés,DF,13,78,45,62,65,74,30,Right,Substitute,MAR
+P0514,Facundo Garcés,Alavés,DF,14,72,45,58,58,75,28,Right,Substitute,ARG
+P0515,Antonio Blanco,Alavés,MF,15,71,60,74,70,72,28,Right,Substitute,ESP
+P0516,Pablo Ibáñez,Alavés,MF,16,72,64,74,72,72,25,Right,Substitute,ESP
+P0517,Jon Karrikaburu,Alavés,FW,17,80,74,58,72,38,18,Right,Substitute,ESP
+P0518,Mariano Díaz,Alavés,FW,18,82,76,60,72,40,18,Right,Substitute,DOM
+P0519,Unai Simón,Athletic Club,GK,1,50,30,58,48,42,87,Right,Starter,ESP
+P0520,Andoni Gorosabel,Athletic Club,DF,2,80,55,70,72,78,30,Right,Starter,ESP
+P0521,Dani Vivian,Athletic Club,DF,3,78,50,64,62,84,32,Right,Starter,ESP
+P0522,Aitor Paredes,Athletic Club,DF,4,76,48,66,64,82,30,Right,Starter,ESP
+P0523,Yuri Berchiche,Athletic Club,DF,5,79,60,72,74,80,30,Left,Starter,ESP
+P0524,Mikel Jauregizar,Athletic Club,MF,6,76,68,78,76,78,28,Right,Starter,ESP
+P0525,Iñigo Ruiz de Galarreta,Athletic Club,MF,7,72,62,80,76,70,25,Right,Starter,ESP
+P0526,Oihan Sancet,Athletic Club,MF,8,76,80,78,82,62,25,Right,Starter,ESP
+P0527,Álex Berenguer,Athletic Club,MF,9,82,76,74,82,58,22,Right,Starter,ESP
+P0528,Iñaki Williams,Athletic Club,FW,10,90,80,72,84,45,20,Right,Starter,ESP
+P0529,Nico Williams,Athletic Club,FW,11,92,82,76,90,40,20,Right,Starter,ESP
+P0530,Alex Padilla,Athletic Club,GK,12,48,28,50,44,38,76,Right,Substitute,ESP
+P0531,Yeray Álvarez,Athletic Club,DF,13,74,45,62,60,80,30,Right,Substitute,ESP
+P0532,Adama Boiro,Athletic Club,DF,14,82,52,64,70,74,28,Left,Substitute,ESP
+P0533,Unai Gómez,Athletic Club,MF,15,76,70,74,76,64,25,Right,Substitute,ESP
+P0534,Mikel Vesga,Athletic Club,MF,16,68,62,76,72,74,28,Right,Substitute,ESP
+P0535,Gorka Guruzeta,Athletic Club,FW,17,80,78,64,74,42,18,Right,Substitute,ESP
+P0536,Maroan Sannadi,Athletic Club,FW,18,82,76,60,74,40,18,Right,Substitute,MAR
+P0537,Jan Oblak,Atlético Madrid,GK,1,50,28,60,48,42,91,Right,Starter,SVN
+P0538,Marcos Llorente,Atlético Madrid,DF,2,84,74,78,80,80,35,Right,Starter,ESP
+P0539,Robin Le Normand,Atlético Madrid,DF,3,76,48,66,64,84,30,Right,Starter,ESP
+P0540,José María Giménez,Atlético Madrid,DF,4,75,50,62,60,85,32,Right,Starter,URU
+P0541,Javi Galán,Atlético Madrid,DF,5,84,60,72,76,78,30,Left,Starter,ESP
+P0542,Thiago Almada,Atlético Madrid,MF,6,80,78,80,84,60,22,Right,Starter,ARG
+P0543,Pablo Barrios,Atlético Madrid,MF,7,78,70,80,78,76,28,Right,Starter,ESP
+P0544,Álex Baena,Atlético Madrid,MF,8,82,78,84,86,60,22,Left,Starter,ESP
+P0545,Giuliano Simeone,Atlético Madrid,MF,9,86,76,72,82,68,25,Right,Starter,ARG
+P0546,Julián Alvarez,Atlético Madrid,FW,10,86,88,80,88,55,20,Right,Starter,ARG
+P0547,Antoine Griezmann,Atlético Madrid,FW,11,82,87,86,87,55,18,Left,Starter,FRA
+P0548,Juan Musso,Atlético Madrid,GK,12,48,28,55,45,40,82,Right,Substitute,ARG
+P0549,Nahuel Molina,Atlético Madrid,DF,13,82,62,72,76,80,30,Right,Substitute,ARG
+P0550,Clément Lenglet,Atlético Madrid,DF,14,74,48,66,64,82,30,Left,Substitute,FRA
+P0551,Conor Gallagher,Atlético Madrid,MF,15,80,74,76,78,76,25,Right,Substitute,ENG
+P0552,Koke,Atlético Madrid,MF,16,70,68,82,78,72,25,Right,Substitute,ESP
+P0553,Alexander Sørloth,Atlético Madrid,FW,17,82,84,64,76,45,18,Left,Substitute,NOR
+P0554,Samuel Lino,Atlético Madrid,FW,18,88,76,72,84,48,18,Right,Substitute,BRA
+P0555,Joan García,Barcelona,GK,1,52,30,62,50,44,85,Right,Starter,ESP
+P0556,Jules Koundé,Barcelona,DF,2,84,64,76,78,86,32,Right,Starter,FRA
+P0557,Pau Cubarsí,Barcelona,DF,3,76,48,78,72,84,30,Right,Starter,ESP
+P0558,Iñigo Martínez,Barcelona,DF,4,74,55,76,70,84,30,Left,Starter,ESP
+P0559,Alejandro Balde,Barcelona,DF,5,92,62,74,84,78,28,Left,Starter,ESP
+P0560,Pedri,Barcelona,MF,6,82,78,90,92,72,25,Right,Starter,ESP
+P0561,Frenkie de Jong,Barcelona,MF,7,80,74,88,88,78,25,Right,Starter,NED
+P0562,Dani Olmo,Barcelona,MF,8,82,82,84,88,60,22,Right,Starter,ESP
+P0563,Gavi,Barcelona,MF,9,80,74,82,86,72,25,Right,Starter,ESP
+P0564,Lamine Yamal,Barcelona,FW,10,90,86,84,93,40,18,Left,Starter,ESP
+P0565,Robert Lewandowski,Barcelona,FW,11,76,90,76,84,45,18,Right,Starter,POL
+P0566,Wojciech Szczęsny,Barcelona,GK,12,48,28,58,46,40,85,Right,Substitute,POL
+P0567,Ronald Araújo,Barcelona,DF,13,82,55,68,66,87,32,Right,Substitute,URU
+P0568,Eric García,Barcelona,DF,14,76,58,74,72,80,30,Right,Substitute,ESP
+P0569,Marc Casadó,Barcelona,MF,15,76,64,78,76,76,25,Right,Substitute,ESP
+P0570,Fermín López,Barcelona,MF,16,80,80,76,82,62,22,Right,Substitute,ESP
+P0571,Raphinha,Barcelona,FW,17,90,86,80,88,48,18,Left,Substitute,BRA
+P0572,Ferran Torres,Barcelona,FW,18,86,82,74,84,42,18,Right,Substitute,ESP
+P0573,Álvaro Valles,Betis,GK,1,50,28,58,48,40,81,Right,Starter,ESP
+P0574,Héctor Bellerín,Betis,DF,2,84,60,72,78,78,30,Right,Starter,ESP
+P0575,Marc Bartra,Betis,DF,3,76,55,70,68,81,30,Right,Starter,ESP
+P0576,Diego Llorente,Betis,DF,4,76,52,68,66,82,30,Right,Starter,ESP
+P0577,Ricardo Rodríguez,Betis,DF,5,78,64,74,74,80,28,Left,Starter,SUI
+P0578,Johnny Cardoso,Betis,MF,6,76,68,78,76,80,28,Right,Starter,USA
+P0579,Pablo Fornals,Betis,MF,7,78,74,80,80,68,25,Right,Starter,ESP
+P0580,Isco,Betis,MF,8,74,80,86,88,55,20,Right,Starter,ESP
+P0581,Giovani Lo Celso,Betis,MF,9,78,78,82,85,62,22,Left,Starter,ARG
+P0582,Antony,Betis,FW,10,88,82,76,88,45,18,Left,Starter,BRA
+P0583,Cucho Hernández,Betis,FW,11,86,82,72,84,42,18,Right,Starter,COL
+P0584,Adrián,Betis,GK,12,46,26,52,44,38,78,Right,Substitute,ESP
+P0585,Aitor Ruibal,Betis,DF,13,80,66,70,74,76,28,Right,Substitute,ESP
+P0586,Natan,Betis,DF,14,78,50,64,64,80,30,Left,Substitute,BRA
+P0587,Sergi Altimira,Betis,MF,15,74,64,76,74,74,25,Right,Substitute,ESP
+P0588,Marc Roca,Betis,MF,16,70,66,78,74,72,25,Right,Substitute,ESP
+P0589,Abde Ezzalzouli,Betis,FW,17,88,78,72,86,45,18,Right,Substitute,MAR
+P0590,Chimy Ávila,Betis,FW,18,82,80,68,80,48,18,Right,Substitute,ARG
+P0591,Vicente Guaita,Celta Vigo,GK,1,48,28,56,46,40,82,Right,Starter,ESP
+P0592,Óscar Mingueza,Celta Vigo,DF,2,82,64,74,76,78,30,Right,Starter,ESP
+P0593,Carl Starfelt,Celta Vigo,DF,3,78,48,64,62,82,30,Right,Starter,SWE
+P0594,Marcos Alonso,Celta Vigo,DF,4,76,68,74,72,80,28,Left,Starter,ESP
+P0595,Javi Rodríguez,Celta Vigo,DF,5,80,58,70,72,78,28,Right,Starter,ESP
+P0596,Fran Beltrán,Celta Vigo,MF,6,74,66,78,76,76,25,Right,Starter,ESP
+P0597,Ilaix Moriba,Celta Vigo,MF,7,78,70,76,80,74,25,Right,Starter,GUI
+P0598,Hugo Sotelo,Celta Vigo,MF,8,74,68,78,78,70,25,Right,Starter,ESP
+P0599,Damián Rodríguez,Celta Vigo,MF,9,76,68,76,76,72,25,Right,Starter,ESP
+P0600,Iago Aspas,Celta Vigo,FW,10,78,84,80,84,45,18,Left,Starter,ESP
+P0601,Borja Iglesias,Celta Vigo,FW,11,76,82,68,76,42,18,Right,Starter,ESP
+P0602,Iván Villar,Celta Vigo,GK,12,48,28,54,44,38,79,Right,Substitute,ESP
+P0603,Yoel Lago,Celta Vigo,DF,13,76,48,62,62,76,30,Right,Substitute,ESP
+P0604,Sergio Carreira,Celta Vigo,DF,14,80,58,68,72,76,28,Right,Substitute,ESP
+P0605,Williot Swedberg,Celta Vigo,MF,15,82,76,74,82,55,22,Right,Substitute,SWE
+P0606,Hugo Álvarez,Celta Vigo,MF,16,82,72,74,80,58,22,Right,Substitute,ESP
+P0607,Pablo Durán,Celta Vigo,FW,17,82,78,66,78,42,18,Right,Substitute,ESP
+P0608,Ferran Jutglà,Celta Vigo,FW,18,82,78,68,78,42,18,Right,Substitute,ESP
+P0609,Matías Dituro,Elche,GK,1,50,28,56,46,40,79,Right,Starter,ARG
+P0610,Álvaro Núñez,Elche,DF,2,80,58,68,72,76,28,Right,Starter,ESP
+P0611,David Affengruber,Elche,DF,3,76,50,64,62,78,30,Right,Starter,AUT
+P0612,Pedro Bigas,Elche,DF,4,74,52,66,64,78,30,Left,Starter,ESP
+P0613,José Salinas,Elche,DF,5,80,60,70,72,76,28,Left,Starter,ESP
+P0614,Aleix Febas,Elche,MF,6,74,66,80,78,68,25,Right,Starter,ESP
+P0615,Marc Aguado,Elche,MF,7,72,62,76,74,74,25,Right,Starter,ESP
+P0616,Germán Valera,Elche,MF,8,82,72,72,80,58,22,Right,Starter,ESP
+P0617,Rodrigo Mendoza,Elche,MF,9,78,70,76,78,64,22,Right,Starter,ESP
+P0618,Rafa Mir,Elche,FW,10,80,78,64,76,42,18,Right,Starter,ESP
+P0619,Álvaro Rodríguez,Elche,FW,11,80,78,62,76,44,18,Right,Starter,URU
+P0620,Iñaki Peña,Elche,GK,12,48,28,56,46,40,78,Right,Substitute,ESP
+P0621,Víctor Chust,Elche,DF,13,76,48,64,62,77,30,Right,Substitute,ESP
+P0622,Bambo Diaby,Elche,DF,14,80,50,60,62,76,30,Right,Substitute,ESP
+P0623,Martim Neto,Elche,MF,15,74,64,76,74,72,25,Right,Substitute,POR
+P0624,Nico Fernández,Elche,MF,16,80,72,74,80,58,22,Left,Substitute,ARG
+P0625,André Silva,Elche,FW,17,80,80,70,80,42,18,Right,Substitute,POR
+P0626,Mourad El Ghezouani,Elche,FW,18,78,76,60,74,40,18,Right,Substitute,MAR
+P0627,Marko Dmitrović,Espanyol,GK,1,50,28,56,46,40,80,Right,Starter,SRB
+P0628,Omar El Hilali,Espanyol,DF,2,82,58,68,72,78,28,Right,Starter,MAR
+P0629,Marash Kumbulla,Espanyol,DF,3,78,50,64,62,80,30,Right,Starter,ALB
+P0630,Leandro Cabrera,Espanyol,DF,4,74,52,64,62,80,30,Left,Starter,URU
+P0631,Carlos Romero,Espanyol,DF,5,80,60,70,72,78,28,Left,Starter,ESP
+P0632,Pol Lozano,Espanyol,MF,6,74,64,78,74,74,25,Right,Starter,ESP
+P0633,Urko González de Zárate,Espanyol,MF,7,74,62,76,72,76,25,Right,Starter,ESP
+P0634,Edu Expósito,Espanyol,MF,8,76,72,80,78,68,22,Right,Starter,ESP
+P0635,Jofre Carreras,Espanyol,MF,9,84,74,72,82,55,20,Right,Starter,ESP
+P0636,Javi Puado,Espanyol,FW,10,84,80,72,82,45,18,Right,Starter,ESP
+P0637,Roberto Fernández,Espanyol,FW,11,80,78,66,76,42,18,Right,Starter,ESP
+P0638,Ángel Fortuño,Espanyol,GK,12,46,26,50,42,36,75,Right,Substitute,ESP
+P0639,Fernando Calero,Espanyol,DF,13,76,52,66,64,78,30,Right,Substitute,ESP
+P0640,Sergi Gómez,Espanyol,DF,14,76,50,66,64,79,30,Right,Substitute,ESP
+P0641,Antoniu Roca,Espanyol,MF,15,80,70,74,78,60,22,Right,Substitute,ESP
+P0642,Pere Milla,Espanyol,MF,16,78,74,74,78,58,20,Right,Substitute,ESP
+P0643,Alejo Véliz,Espanyol,FW,17,80,76,62,76,42,18,Right,Substitute,ARG
+P0644,Irvin Cardona,Espanyol,FW,18,82,76,70,78,45,18,Right,Substitute,FRA
+P0645,David Soria,Getafe,GK,1,50,28,56,46,40,82,Right,Starter,ESP
+P0646,Djené Dakonam,Getafe,DF,2,80,55,64,66,82,30,Right,Starter,TOG
+P0647,Domingos Duarte,Getafe,DF,3,76,50,64,62,80,30,Right,Starter,POR
+P0648,Juan Iglesias,Getafe,DF,4,80,58,70,72,78,28,Right,Starter,ESP
+P0649,Diego Rico,Getafe,DF,5,78,62,72,74,78,28,Left,Starter,ESP
+P0650,Luis Milla,Getafe,MF,6,74,68,80,76,76,25,Right,Starter,ESP
+P0651,Mauro Arambarri,Getafe,MF,7,76,72,76,76,80,25,Right,Starter,URU
+P0652,Álex Sola,Getafe,MF,8,82,70,72,78,64,22,Right,Starter,ESP
+P0653,Carles Pérez,Getafe,MF,9,84,74,74,82,55,20,Right,Starter,ESP
+P0654,Borja Mayoral,Getafe,FW,10,78,82,68,78,42,18,Right,Starter,ESP
+P0655,Christantus Uche,Getafe,FW,11,84,78,66,80,55,18,Right,Starter,NGA
+P0656,Jiří Letáček,Getafe,GK,12,48,28,52,44,38,76,Right,Substitute,CZE
+P0657,Allan Nyom,Getafe,DF,13,78,55,66,68,78,28,Right,Substitute,CMR
+P0658,Jonny Otto,Alavés,DF,3,78,52,70,70,76,18,Right,Starter,ESP
+P0659,Yellu Santiago,Getafe,MF,15,76,66,74,76,70,25,Right,Substitute,ESP
+P0660,Mario Martín,Getafe,MF,16,74,64,76,74,76,25,Right,Substitute,ESP
+P0661,Adrián Liso,Getafe,FW,17,82,76,68,78,42,18,Right,Substitute,ESP
+P0662,Peter Federico,Getafe,FW,18,84,74,70,80,45,18,Right,Substitute,ESP
+P0663,Paulo Gazzaniga,Girona,GK,1,50,28,58,48,40,83,Right,Starter,ARG
+P0664,Arnau Martínez,Girona,DF,2,82,62,72,76,78,28,Right,Starter,ESP
+P0665,Daley Blind,Girona,DF,3,74,58,78,74,82,30,Left,Starter,NED
+P0666,Ladislav Krejčí,Girona,DF,4,76,60,70,68,82,30,Left,Starter,CZE
+P0667,Miguel Gutiérrez,Girona,DF,5,82,64,76,78,80,28,Left,Starter,ESP
+P0668,Iván Martín,Girona,MF,6,78,74,80,80,68,22,Right,Starter,ESP
+P0669,Yangel Herrera,Girona,MF,7,76,72,78,76,78,25,Right,Starter,VEN
+P0670,Donny van de Beek,Girona,MF,8,76,74,80,80,68,22,Right,Starter,NED
+P0671,Oriol Romeu,Girona,MF,9,70,60,78,72,78,25,Right,Starter,ESP
+P0672,Viktor Tsygankov,Girona,FW,10,84,80,78,84,48,18,Left,Starter,UKR
+P0673,Cristhian Stuani,Girona,FW,11,76,82,64,76,42,18,Right,Starter,URU
+P0674,Vladyslav Krapyvtsov,Girona,GK,12,48,28,52,44,38,76,Right,Substitute,UKR
+P0675,Alejandro Francés,Girona,DF,13,78,55,68,70,78,28,Right,Substitute,ESP
+P0676,Hugo Rincón,Girona,DF,14,80,58,68,72,76,28,Right,Substitute,ESP
+P0677,Jhon Solís,Girona,MF,15,76,66,76,74,76,25,Right,Substitute,COL
+P0678,Arthur Melo,Girona,MF,16,74,68,82,80,68,25,Right,Substitute,BRA
+P0679,Abel Ruiz,Girona,FW,17,80,78,68,78,42,18,Right,Substitute,ESP
+P0680,Bojan Miovski,Girona,FW,18,80,80,64,76,42,18,Right,Substitute,MKD
+P0681,Mathew Ryan,Levante,GK,1,50,28,58,48,40,80,Right,Starter,AUS
+P0682,Adrián de la Fuente,Levante,DF,2,78,55,66,68,79,30,Right,Starter,ESP
+P0683,Unai Elgezabal,Levante,DF,3,74,50,64,62,78,30,Right,Starter,ESP
+P0684,Jorge Cabello,Levante,DF,4,76,52,64,64,78,30,Right,Starter,ESP
+P0685,Xavi Grande,Levante,DF,5,80,58,68,72,76,28,Right,Starter,ESP
+P0686,Pablo Martínez,Levante,MF,6,76,70,78,76,70,25,Right,Starter,ESP
+P0687,Oriol Rey,Levante,MF,7,72,62,78,74,76,25,Right,Starter,ESP
+P0688,Carlos Álvarez,Levante,MF,8,82,74,76,82,58,20,Right,Starter,ESP
+P0689,Iván Romero,Levante,MF,9,80,76,72,80,55,20,Right,Starter,ESP
+P0690,José Luis Morales,Levante,FW,10,84,80,74,82,42,18,Right,Starter,ESP
+P0691,Roger Brugué,Levante,FW,11,84,78,70,80,45,18,Right,Starter,ESP
+P0692,Pablo Cuñat,Levante,GK,12,46,26,50,42,36,73,Right,Substitute,ESP
+P0693,Álex Muñoz,Levante,DF,13,78,58,68,70,77,28,Left,Substitute,ESP
+P0694,Jeremy Toljan,Levante,DF,14,80,58,70,72,77,28,Right,Substitute,GER
+P0695,Giorgi Kochorashvili,Levante,MF,15,78,70,78,78,72,25,Right,Substitute,GEO
+P0696,Sergio Lozano,Levante,MF,16,74,70,76,76,62,22,Right,Substitute,ESP
+P0697,Carlos Espí,Levante,FW,17,80,76,64,76,42,18,Right,Substitute,ESP
+P0698,Etta Eyong,Levante,FW,18,82,78,62,78,42,18,Right,Substitute,CMR
+P0699,Leo Román,Mallorca,GK,1,50,28,56,46,40,80,Right,Starter,ESP
+P0700,Pablo Maffeo,Mallorca,DF,2,82,62,72,76,80,28,Right,Starter,ESP
+P0701,Martin Valjent,Mallorca,DF,3,78,52,66,64,82,30,Right,Starter,SVK
+P0702,Antonio Raíllo,Mallorca,DF,4,76,55,68,66,82,30,Right,Starter,ESP
+P0703,Johan Mojica,Mallorca,DF,5,84,64,74,78,80,28,Left,Starter,COL
+P0704,Samú Costa,Mallorca,MF,6,76,66,78,76,80,25,Right,Starter,POR
+P0705,Omar Mascarell,Mallorca,MF,7,74,64,78,74,78,25,Right,Starter,ESP
+P0706,Dani Rodríguez,Mallorca,MF,8,76,72,78,78,66,22,Right,Starter,ESP
+P0707,Sergi Darder,Mallorca,MF,9,76,74,82,80,68,22,Right,Starter,ESP
+P0708,Vedat Muriqi,Mallorca,FW,10,78,82,68,76,48,18,Right,Starter,KOS
+P0709,Takuma Asano,Mallorca,FW,11,86,78,72,80,45,18,Right,Starter,JPN
+P0710,Dominik Greif,Mallorca,GK,12,50,28,54,46,40,79,Right,Substitute,SVK
+P0711,Mateu Morey,Mallorca,DF,13,80,60,70,72,77,28,Right,Substitute,ESP
+P0712,José Copete,Mallorca,DF,14,78,52,64,62,80,30,Left,Substitute,ESP
+P0713,Manu Morlanes,Mallorca,MF,15,74,66,78,76,74,25,Right,Substitute,ESP
+P0714,Antonio Sánchez,Mallorca,MF,16,76,68,76,76,68,22,Right,Substitute,ESP
+P0715,Abdón Prats,Mallorca,FW,17,78,78,66,74,42,18,Right,Substitute,ESP
+P0716,Jan Virgili,Mallorca,FW,18,82,76,70,80,42,18,Right,Substitute,ESP
+P0717,Sergio Herrera,Osasuna,GK,1,50,28,56,46,40,81,Right,Starter,ESP
+P0718,Jesús Areso,Osasuna,DF,2,82,62,70,74,79,28,Right,Starter,ESP
+P0719,Alejandro Catena,Osasuna,DF,3,76,52,66,64,81,30,Right,Starter,ESP
+P0720,Enzo Boyomo,Osasuna,DF,4,78,50,64,62,81,30,Right,Starter,CMR
+P0721,Abel Bretones,Osasuna,DF,5,80,62,70,74,78,28,Left,Starter,ESP
+P0722,Lucas Torró,Osasuna,MF,6,74,66,76,74,78,25,Right,Starter,ESP
+P0723,Jon Moncayola,Osasuna,MF,7,76,68,78,76,76,25,Right,Starter,ESP
+P0724,Aimar Oroz,Osasuna,MF,8,78,74,80,80,66,22,Right,Starter,ESP
+P0725,Rubén García,Osasuna,MF,9,80,74,78,80,60,20,Left,Starter,ESP
+P0726,Ante Budimir,Osasuna,FW,10,78,84,68,78,45,18,Right,Starter,CRO
+P0727,Bryan Zaragoza,Osasuna,FW,11,86,78,72,84,45,18,Right,Starter,ESP
+P0728,Aitor Fernández,Osasuna,GK,12,48,28,54,44,38,78,Right,Substitute,ESP
+P0729,Juan Cruz,Osasuna,DF,13,78,58,68,70,77,28,Left,Substitute,ESP
+P0730,Unai García,Osasuna,DF,14,74,50,64,62,79,30,Right,Substitute,ESP
+P0731,Moi Gómez,Osasuna,MF,15,76,72,78,78,64,22,Right,Substitute,ESP
+P0732,Iker Muñoz,Osasuna,MF,16,74,64,76,74,74,25,Right,Substitute,ESP
+P0733,Kike Barja,Osasuna,FW,17,80,76,68,78,42,18,Right,Substitute,ESP
+P0734,Raúl García de Haro,Osasuna,FW,18,78,78,66,76,42,18,Right,Substitute,ESP
+P0735,Augusto Batalla,Rayo Vallecano,GK,1,50,28,56,46,40,80,Right,Starter,ARG
+P0736,Andrei Rațiu,Rayo Vallecano,DF,2,86,62,72,78,80,28,Right,Starter,ROU
+P0737,Florian Lejeune,Rayo Vallecano,DF,3,76,55,68,66,82,30,Right,Starter,FRA
+P0738,Abdul Mumin,Rayo Vallecano,DF,4,80,52,64,64,81,30,Right,Starter,GHA
+P0739,Pep Chavarría,Rayo Vallecano,DF,5,80,58,70,72,78,28,Left,Starter,ESP
+P0740,Óscar Valentín,Rayo Vallecano,MF,6,76,66,76,74,80,25,Right,Starter,ESP
+P0741,Pathé Ciss,Rayo Vallecano,MF,7,76,68,76,74,80,25,Right,Starter,SEN
+P0742,Isi Palazón,Rayo Vallecano,MF,8,80,76,78,82,60,20,Left,Starter,ESP
+P0743,Álvaro García,Rayo Vallecano,MF,9,86,76,74,84,58,20,Right,Starter,ESP
+P0744,Jorge de Frutos,Rayo Vallecano,FW,10,86,80,72,82,45,18,Right,Starter,ESP
+P0745,Sergio Camello,Rayo Vallecano,FW,11,82,78,68,78,42,18,Right,Starter,ESP
+P0746,Dani Cárdenas,Rayo Vallecano,GK,12,48,28,54,44,38,77,Right,Substitute,ESP
+P0747,Alfonso Espino,Rayo Vallecano,DF,13,78,58,68,70,78,28,Left,Substitute,URU
+P0748,Luiz Felipe,Rayo Vallecano,DF,14,78,52,66,64,80,30,Right,Substitute,BRA
+P0749,Pedro Díaz,Rayo Vallecano,MF,15,74,68,78,76,72,25,Right,Substitute,ESP
+P0750,Unai López,Rayo Vallecano,MF,16,76,70,78,78,70,25,Right,Substitute,ESP
+P0751,Randy Nteka,Rayo Vallecano,FW,17,82,78,66,78,45,18,Right,Substitute,COD
+P0752,Óscar Trejo,Rayo Vallecano,FW,18,74,74,76,78,55,20,Right,Substitute,ARG
+P0753,Thibaut Courtois,Real Madrid,GK,1,52,28,60,50,44,91,Left,Starter,BEL
+P0754,Trent Alexander-Arnold,Real Madrid,DF,2,82,72,88,82,78,30,Right,Starter,ENG
+P0755,Éder Militão,Real Madrid,DF,3,82,55,68,68,87,32,Right,Starter,BRA
+P0756,Dean Huijsen,Real Madrid,DF,4,78,55,74,70,85,30,Right,Starter,ESP
+P0757,Álvaro Carreras,Real Madrid,DF,5,84,64,74,78,82,28,Left,Starter,ESP
+P0758,Aurélien Tchouaméni,Real Madrid,MF,6,78,70,80,78,84,28,Right,Starter,FRA
+P0759,Federico Valverde,Real Madrid,MF,7,84,82,82,82,82,25,Right,Starter,URU
+P0760,Jude Bellingham,Real Madrid,MF,8,82,86,84,88,74,22,Right,Starter,ENG
+P0761,Arda Güler,Real Madrid,MF,9,80,80,86,88,55,20,Left,Starter,TUR
+P0762,Kylian Mbappé,Real Madrid,FW,10,94,91,80,90,40,18,Right,Starter,FRA
+P0763,Vinícius Júnior,Real Madrid,FW,11,94,86,78,91,42,18,Right,Starter,BRA
+P0764,Andriy Lunin,Real Madrid,GK,12,50,28,58,48,40,84,Right,Substitute,UKR
+P0765,Dani Carvajal,Real Madrid,DF,13,80,64,76,78,84,30,Right,Substitute,ESP
+P0766,Antonio Rüdiger,Real Madrid,DF,14,80,55,68,66,86,30,Right,Substitute,GER
+P0767,Eduardo Camavinga,Real Madrid,MF,15,82,72,78,82,80,25,Left,Substitute,FRA
+P0768,Dani Ceballos,Real Madrid,MF,16,76,72,82,82,68,22,Right,Substitute,ESP
+P0769,Rodrygo,Real Madrid,FW,17,90,84,78,88,45,18,Right,Substitute,BRA
+P0770,Brahim Díaz,Real Madrid,FW,18,86,80,78,88,45,18,Right,Substitute,MAR
+P0771,Aarón Escandell,Real Oviedo,GK,1,50,28,56,46,40,79,Right,Starter,ESP
+P0772,Oier Luengo,Real Oviedo,DF,2,76,52,66,64,79,30,Right,Starter,ESP
+P0773,Dani Calvo,Real Oviedo,DF,3,74,50,64,62,79,30,Right,Starter,ESP
+P0774,Eric Bailly,Real Oviedo,DF,4,78,52,66,64,80,30,Right,Starter,CIV
+P0775,Javi López,Real Oviedo,DF,5,80,58,70,72,77,28,Left,Starter,ESP
+P0776,Kwasi Sibo,Real Oviedo,MF,6,76,64,76,74,78,25,Right,Starter,GHA
+P0777,Santiago Colombatto,Real Oviedo,MF,7,74,66,78,76,74,25,Left,Starter,ARG
+P0778,Alberto Reina,Real Oviedo,MF,8,74,68,78,76,70,25,Right,Starter,ESP
+P0779,Ilyas Chaira,Real Oviedo,MF,9,82,72,74,80,58,20,Right,Starter,MAR
+P0780,Salomón Rondón,Real Oviedo,FW,10,78,80,68,76,45,18,Right,Starter,VEN
+P0781,Federico Viñas,Real Oviedo,FW,11,80,79,64,76,42,18,Right,Starter,URU
+P0782,Horatiu Moldovan,Real Oviedo,GK,12,48,28,54,44,38,77,Right,Substitute,ROU
+P0783,David Costas,Real Oviedo,DF,13,76,50,64,62,78,30,Right,Substitute,ESP
+P0784,Nacho Vidal,Real Oviedo,DF,14,80,58,68,72,77,28,Right,Substitute,ESP
+P0785,César de la Hoz,Real Oviedo,MF,15,72,62,76,72,76,25,Right,Substitute,ESP
+P0786,Luka Ilić,Real Oviedo,MF,16,76,70,76,78,66,22,Left,Substitute,SRB
+P0787,Álex Forés,Real Oviedo,FW,17,80,76,64,76,42,18,Right,Substitute,ESP
+P0788,Josip Brekalo,Real Oviedo,FW,18,82,76,72,80,45,18,Right,Substitute,CRO
+P0789,Álex Remiro,Real Sociedad,GK,1,50,28,58,48,42,84,Right,Starter,ESP
+P0790,Jon Aramburu,Real Sociedad,DF,2,82,60,70,74,80,28,Right,Starter,VEN
+P0791,Igor Zubeldia,Real Sociedad,DF,3,76,55,68,66,82,30,Right,Starter,ESP
+P0792,Nayef Aguerd,Real Sociedad,DF,4,80,55,70,68,83,30,Left,Starter,MAR
+P0793,Aihen Muñoz,Real Sociedad,DF,5,80,60,72,74,79,28,Left,Starter,ESP
+P0794,Brais Méndez,Real Sociedad,MF,6,78,78,80,82,64,22,Left,Starter,ESP
+P0795,Luka Sučić,Real Sociedad,MF,7,78,76,80,80,70,22,Right,Starter,CRO
+P0796,Pablo Marín,Real Sociedad,MF,8,76,70,78,78,68,22,Right,Starter,ESP
+P0797,Jon Gorrotxategi,Real Sociedad,MF,9,74,64,76,74,76,25,Right,Starter,ESP
+P0798,Mikel Oyarzabal,Real Sociedad,FW,10,82,84,78,84,50,18,Left,Starter,ESP
+P0799,Ander Barrenetxea,Real Sociedad,FW,11,86,78,74,84,45,18,Right,Starter,ESP
+P0800,Unai Marrero,Real Sociedad,GK,12,48,28,52,44,38,76,Right,Substitute,ESP
+P0801,Aritz Elustondo,Real Sociedad,DF,13,76,52,66,64,80,30,Right,Substitute,ESP
+P0802,Hamari Traoré,Real Sociedad,DF,14,82,58,70,72,79,28,Right,Substitute,MLI
+P0803,Benat Turrientes,Real Sociedad,MF,15,74,66,78,76,74,25,Right,Substitute,ESP
+P0804,Arsen Zakharyan,Real Sociedad,MF,16,80,76,78,82,60,20,Right,Substitute,RUS
+P0805,Gonçalo Guedes,Real Sociedad,FW,17,84,78,74,82,45,18,Right,Substitute,POR
+P0806,Carlos Fernández,Real Sociedad,FW,18,78,78,66,76,42,18,Right,Substitute,ESP
+P0807,Ørjan Nyland,Sevilla,GK,1,50,28,56,46,40,81,Right,Starter,NOR
+P0808,José Ángel Carmona,Sevilla,DF,2,82,62,70,74,79,28,Right,Starter,ESP
+P0809,César Azpilicueta,Sevilla,DF,3,74,52,70,70,82,16,Right,Starter,ESP
+P0810,Tanguy Nianzou,Sevilla,DF,4,78,55,68,66,81,30,Right,Starter,FRA
+P0811,Adrià Pedrosa,Sevilla,DF,5,82,64,74,76,79,28,Left,Starter,ESP
+P0812,Djibril Sow,Sevilla,MF,6,78,72,78,78,78,25,Right,Starter,SUI
+P0813,Lucien Agoumé,Sevilla,MF,7,76,66,78,76,78,25,Right,Starter,FRA
+P0814,Saúl Ñíguez,Sevilla,MF,8,76,74,80,78,72,22,Left,Starter,ESP
+P0815,Nemanja Gudelj,Sevilla,MF,9,74,68,78,74,78,25,Right,Starter,SRB
+P0816,Dodi Lukebakio,Sevilla,FW,10,86,82,74,84,45,18,Right,Starter,BEL
+P0817,Isaac Romero,Sevilla,FW,11,82,80,68,78,42,18,Right,Starter,ESP
+P0818,Álvaro Fernández,Sevilla,GK,12,48,28,54,44,38,78,Right,Substitute,ESP
+P0819,Kike Salas,Sevilla,DF,13,78,55,66,66,79,30,Left,Substitute,ESP
+P0820,Juanlu Sánchez,Sevilla,DF,14,82,66,72,76,77,28,Right,Substitute,ESP
+P0821,Albert Sambi Lokonga,Sevilla,MF,15,76,68,78,76,74,25,Right,Substitute,BEL
+P0822,Peque Fernández,Sevilla,MF,16,78,74,74,78,60,20,Right,Substitute,ESP
+P0823,Akor Adams,Sevilla,FW,17,82,78,64,76,42,18,Right,Substitute,NGA
+P0824,Chidera Ejuke,Sevilla,FW,18,86,76,72,84,45,18,Left,Substitute,NGA
+P0825,Julen Agirrezabala,Valencia,GK,1,50,28,56,46,40,80,Right,Starter,ESP
+P0826,Dimitri Foulquier,Valencia,DF,2,80,60,70,72,78,28,Right,Starter,FRA
+P0827,César Tárrega,Valencia,DF,3,76,52,66,64,80,30,Right,Starter,ESP
+P0828,Yarek Gasiorowski,Valencia,DF,4,78,52,66,64,80,30,Left,Starter,ESP
+P0829,Jesús Vázquez,Valencia,DF,5,80,60,70,72,77,28,Left,Starter,ESP
+P0830,Javi Guerra,Valencia,MF,6,78,74,80,80,76,25,Right,Starter,ESP
+P0831,Enzo Barrenechea,Valencia,MF,7,76,68,78,76,78,25,Right,Starter,ARG
+P0832,Pepelu,Valencia,MF,8,74,68,80,76,76,25,Right,Starter,ESP
+P0833,André Almeida,Valencia,MF,9,78,74,78,80,64,22,Right,Starter,POR
+P0834,Hugo Duro,Valencia,FW,10,82,82,68,78,45,18,Right,Starter,ESP
+P0835,Diego López,Valencia,FW,11,84,78,72,82,45,18,Right,Starter,ESP
+P0836,Stole Dimitrievski,Valencia,GK,12,48,28,54,44,38,78,Right,Substitute,MKD
+P0837,Thierry Correia,Valencia,DF,13,82,60,70,74,77,28,Right,Substitute,POR
+P0838,Max Aarons,Valencia,DF,14,82,60,70,74,77,28,Right,Substitute,ENG
+P0839,Sergi Canós,Valencia,MF,15,80,72,74,78,60,20,Right,Substitute,ESP
+P0840,Luis Rioja,Valencia,MF,16,80,74,74,80,58,20,Right,Substitute,ESP
+P0841,Dani Raba,Valencia,FW,17,80,78,70,80,45,18,Right,Substitute,ESP
+P0842,Fran Pérez,Valencia,FW,18,82,76,70,80,42,18,Right,Substitute,ESP
+P0843,Luiz Júnior,Villarreal,GK,1,50,28,56,46,40,82,Right,Starter,BRA
+P0844,Juan Foyth,Villarreal,DF,2,80,60,72,74,82,30,Right,Starter,ARG
+P0845,Logan Costa,Villarreal,DF,3,80,52,66,64,82,30,Right,Starter,CPV
+P0846,Rafa Marín,Villarreal,DF,4,78,52,66,64,81,30,Right,Starter,ESP
+P0847,Sergi Cardona,Villarreal,DF,5,82,62,74,76,80,28,Left,Starter,ESP
+P0848,Dani Parejo,Villarreal,MF,6,74,74,86,80,72,25,Right,Starter,ESP
+P0849,Santi Comesaña,Villarreal,MF,7,76,70,78,76,78,25,Right,Starter,ESP
+P0850,Pape Gueye,Villarreal,MF,8,78,70,78,76,80,25,Right,Starter,SEN
+P0851,Thomas Partey,Villarreal,MF,9,78,74,80,78,82,25,Right,Starter,GHA
+P0852,Ayoze Pérez,Villarreal,FW,10,82,84,76,84,45,18,Right,Starter,ESP
+P0853,Gerard Moreno,Villarreal,FW,11,80,84,78,84,45,18,Right,Starter,ESP
+P0854,Diego Conde,Villarreal,GK,12,48,28,54,44,38,78,Right,Substitute,ESP
+P0855,Kiko Femenía,Villarreal,DF,13,80,60,70,74,78,28,Right,Substitute,ESP
+P0856,Pau Navarro,Villarreal,DF,14,78,52,66,64,79,30,Right,Substitute,ESP
+P0857,Alberto Moleiro,Villarreal,MF,15,82,76,78,84,58,20,Right,Substitute,ESP
+P0858,Tajon Buchanan,Villarreal,MF,16,86,76,74,82,60,20,Right,Substitute,CAN
+P0859,Tani Oluwaseyi,Villarreal,FW,17,84,78,66,76,46,15,Right,Substitute,CAN
+P0860,Nicolas Pépé,Villarreal,FW,18,86,80,74,86,45,18,Left,Substitute,CIV
+P0901,Marco Carnesecchi,Atalanta,GK,1,50,30,60,50,58,86,Right,Starter,ITA
+P0902,Berat Djimsiti,Atalanta,DF,2,74,58,70,68,82,20,Right,Starter,ALB
+P0903,Sead Kolasinac,Atalanta,DF,3,78,64,72,72,82,20,Left,Starter,BIH
+P0904,Odilon Kossounou,Atalanta,DF,4,82,55,68,70,82,20,Right,Starter,CIV
+P0905,Davide Zappacosta,Atalanta,DF,5,82,68,76,76,78,18,Right,Starter,ITA
+P0906,Marten de Roon,Atalanta,MF,6,72,68,80,76,82,20,Right,Starter,NED
+P0907,Ederson,Atalanta,MF,7,82,76,82,82,80,20,Right,Starter,BRA
+P0908,Charles De Ketelaere,Atalanta,MF,8,80,78,80,84,58,15,Left,Starter,BEL
+P0909,Ademola Lookman,Atalanta,MF,9,90,84,78,88,52,15,Right,Starter,NGA
+P0910,Gianluca Scamacca,Atalanta,FW,10,76,84,72,78,50,15,Right,Starter,ITA
+P0911,Nikola Krstovic,Atalanta,FW,11,82,82,68,76,48,15,Right,Starter,MNE
+P0912,Francesco Rossi,Atalanta,GK,12,48,28,54,46,52,78,Right,Substitute,ITA
+P0913,Isak Hien,Atalanta,DF,13,80,55,66,68,80,20,Right,Substitute,SWE
+P0914,Giorgio Scalvini,Atalanta,DF,14,76,60,72,72,80,20,Right,Substitute,ITA
+P0915,Mario Pasalic,Atalanta,MF,15,76,78,78,78,72,20,Right,Substitute,CRO
+P0916,Lazar Samardzic,Atalanta,MF,16,78,78,80,82,60,15,Left,Substitute,SRB
+P0917,Daniel Maldini,Atalanta,FW,17,80,78,74,80,48,15,Right,Substitute,ITA
+P0918,Kamaldeen Sulemana,Atalanta,FW,18,90,76,70,82,42,15,Right,Substitute,GHA
+P0919,Lukasz Skorupski,Bologna,GK,1,50,30,58,50,56,84,Right,Starter,POL
+P0920,Emil Holm,Bologna,DF,2,84,62,72,74,78,18,Right,Starter,SWE
+P0921,Jhon Lucumi,Bologna,DF,3,80,55,68,70,82,20,Left,Starter,COL
+P0922,Sam Beukema,Bologna,DF,4,78,58,70,70,82,20,Right,Starter,NED
+P0923,Juan Miranda,Bologna,DF,5,80,64,76,76,78,18,Left,Starter,ESP
+P0924,Remo Freuler,Bologna,MF,6,74,70,82,78,80,20,Right,Starter,SUI
+P0925,Lewis Ferguson,Bologna,MF,7,78,78,80,80,76,20,Right,Starter,SCO
+P0926,Giovanni Fabbian,Bologna,MF,8,76,74,78,78,74,20,Right,Starter,ITA
+P0927,Tommaso Pobega,Bologna,MF,9,78,74,78,76,76,20,Right,Starter,ITA
+P0928,Riccardo Orsolini,Bologna,FW,10,84,84,76,84,52,15,Left,Starter,ITA
+P0929,Santiago Castro,Bologna,FW,11,80,82,70,78,48,15,Right,Starter,ARG
+P0930,Federico Ravaglia,Bologna,GK,12,48,28,54,46,52,78,Right,Substitute,ITA
+P0931,Martin Vitik,Bologna,DF,13,78,56,68,68,78,20,Right,Substitute,CZE
+P0932,Nicolo Casale,Bologna,DF,14,78,58,68,68,78,20,Right,Substitute,ITA
+P0933,Nikola Moro,Bologna,MF,15,76,70,78,76,76,20,Right,Substitute,CRO
+P0934,Michel Aebischer,Bologna,MF,16,76,70,78,76,74,20,Right,Substitute,SUI
+P0935,Thijs Dallinga,Bologna,FW,17,82,78,68,76,46,15,Right,Substitute,NED
+P0936,Jens Odgaard,Bologna,FW,18,82,76,72,78,50,15,Right,Substitute,DEN
+P0937,Elia Caprile,Cagliari,GK,1,50,30,58,50,56,82,Right,Starter,ITA
+P0938,Gabriele Zappa,Cagliari,DF,2,80,64,72,74,76,18,Right,Starter,ITA
+P0939,Yerry Mina,Cagliari,DF,3,72,62,68,66,80,20,Right,Starter,COL
+P0940,Sebastiano Luperto,Cagliari,DF,4,74,58,70,68,80,20,Left,Starter,ITA
+P0941,Adam Obert,Cagliari,DF,5,78,58,68,68,78,18,Left,Starter,SVK
+P0942,Antoine Makoumbou,Cagliari,MF,6,76,66,76,74,78,20,Right,Starter,CGO
+P0943,Alessandro Deiola,Cagliari,MF,7,74,68,76,74,76,20,Right,Starter,ITA
+P0944,Mattia Felici,Cagliari,MF,8,82,70,74,78,62,15,Right,Starter,ITA
+P0945,Gianluca Gaetano,Cagliari,MF,9,74,76,78,78,64,15,Right,Starter,ITA
+P0946,Roberto Piccoli,Cagliari,FW,10,80,80,70,76,48,15,Right,Starter,ITA
+P0947,Semih Kilicsoy,Cagliari,FW,11,84,78,70,80,44,15,Right,Starter,TUR
+P0948,Alen Sherri,Cagliari,GK,12,48,28,52,46,52,76,Right,Substitute,ALB
+P0949,Paulo Azzi,Cagliari,DF,13,80,62,70,72,74,18,Right,Substitute,BRA
+P0950,Marco Palestra,Cagliari,DF,14,82,60,70,72,74,18,Right,Substitute,ITA
+P0951,Matteo Prati,Cagliari,MF,15,74,68,76,74,76,20,Right,Substitute,ITA
+P0952,Michel Adopo,Cagliari,MF,16,78,68,74,74,76,20,Right,Substitute,FRA
+P0953,Zito Luvumbo,Cagliari,FW,17,86,74,70,78,44,15,Right,Substitute,ANG
+P0954,Gennaro Borrelli,Cagliari,FW,18,76,76,66,72,48,15,Right,Substitute,ITA
+P0955,Jean Butez,Como,GK,1,50,30,60,50,56,82,Right,Starter,FRA
+P0956,Ivan Smolcic,Como,DF,2,80,60,70,72,78,18,Right,Starter,CRO
+P0957,Jacobo Ramon,Como,DF,3,76,56,70,68,78,20,Right,Starter,ESP
+P0958,Marc-Oliver Kempf,Como,DF,4,76,58,70,68,80,20,Left,Starter,GER
+P0959,Alex Valle,Como,DF,5,82,62,74,76,76,18,Left,Starter,ESP
+P0960,Maximo Perrone,Como,MF,6,76,70,80,78,78,20,Right,Starter,ARG
+P0961,Nico Paz,Como,MF,7,82,82,84,86,58,15,Left,Starter,ARG
+P0962,Lucas Da Cunha,Como,MF,8,80,76,78,80,62,15,Right,Starter,FRA
+P0963,Sergi Roberto,Como,MF,9,76,70,80,78,72,20,Right,Starter,ESP
+P0964,Alvaro Morata,Como,FW,10,78,82,76,80,50,15,Right,Starter,ESP
+P0965,Anastasios Douvikas,Como,FW,11,80,80,70,76,48,15,Right,Starter,GRE
+P0966,Nikola Cavlina,Como,GK,12,48,28,54,46,52,76,Right,Substitute,CRO
+P0967,Edoardo Goldaniga,Como,DF,13,74,58,68,66,78,20,Right,Substitute,ITA
+P0968,Fellipe Jack,Como,DF,14,80,56,68,70,76,18,Right,Substitute,BRA
+P0969,Dele Alli,Como,MF,15,78,76,78,80,58,15,Right,Substitute,ENG
+P0970,Martin Baturina,Como,MF,16,80,76,80,82,60,15,Right,Substitute,CRO
+P0971,Assane Diao,Como,FW,17,88,78,72,80,46,15,Right,Substitute,ESP
+P0972,Jesus Rodriguez,Como,FW,18,86,78,72,82,46,15,Right,Substitute,ESP
+P0973,Emil Audero,Cremonese,GK,1,50,30,58,50,56,80,Right,Starter,ITA
+P0974,Federico Baschirotto,Cremonese,DF,2,76,62,68,68,80,20,Right,Starter,ITA
+P0975,Matteo Bianchetti,Cremonese,DF,3,72,58,68,66,78,20,Right,Starter,ITA
+P0976,Filippo Terracciano,Cremonese,DF,4,78,62,72,72,76,18,Right,Starter,ITA
+P0977,Leonardo Sernicola,Cremonese,DF,5,78,60,70,70,76,18,Left,Starter,ITA
+P0978,Michele Collocolo,Cremonese,MF,6,76,70,76,74,76,20,Right,Starter,ITA
+P0979,Jari Vandeputte,Cremonese,MF,7,82,72,76,78,62,15,Right,Starter,BEL
+P0980,Warren Bondo,Cremonese,MF,8,78,68,76,76,76,20,Right,Starter,FRA
+P0981,Alessio Zerbin,Cremonese,MF,9,80,72,74,78,60,15,Right,Starter,ITA
+P0982,Jamie Vardy,Cremonese,FW,10,84,82,70,78,50,15,Right,Starter,ENG
+P0983,Federico Bonazzoli,Cremonese,FW,11,78,78,70,74,48,15,Right,Starter,ITA
+P0984,Marco Silvestri,Cremonese,GK,12,48,28,54,46,52,76,Right,Substitute,ITA
+P0985,Valentin Antov,Cremonese,DF,13,76,58,68,68,78,20,Right,Substitute,BUL
+P0986,Romano Floriani Mussolini,Cremonese,DF,14,78,60,70,70,74,18,Right,Substitute,ITA
+P0987,Alberto Grassi,Cremonese,MF,15,74,68,76,74,76,20,Right,Substitute,ITA
+P0988,Giuseppe Pezzella,Cremonese,MF,16,78,66,74,74,74,18,Left,Substitute,ITA
+P0989,Franco Vazquez,Cremonese,FW,17,72,76,78,78,50,15,Left,Substitute,ARG
+P0990,Antonio Sanabria,Cremonese,FW,18,78,76,70,74,48,15,Right,Substitute,PAR
+P0991,David de Gea,Fiorentina,GK,1,52,30,62,52,58,88,Right,Starter,ESP
+P0992,Dodo,Fiorentina,DF,2,84,64,74,76,78,18,Right,Starter,BRA
+P0993,Pietro Comuzzo,Fiorentina,DF,3,78,58,70,70,82,20,Right,Starter,ITA
+P0994,Luca Ranieri,Fiorentina,DF,4,76,62,72,70,80,20,Left,Starter,ITA
+P0995,Robin Gosens,Fiorentina,DF,5,82,72,76,78,78,18,Left,Starter,GER
+P0996,Rolando Mandragora,Fiorentina,MF,6,76,76,80,78,78,20,Left,Starter,ITA
+P0997,Nicolo Fagioli,Fiorentina,MF,7,76,74,82,80,74,20,Right,Starter,ITA
+P0998,Jacopo Fazzini,Fiorentina,MF,8,78,74,78,80,68,15,Right,Starter,ITA
+P0999,Albert Gudmundsson,Fiorentina,MF,9,82,80,78,84,56,15,Right,Starter,ISL
+P1000,Moise Kean,Fiorentina,FW,10,86,86,72,82,52,15,Right,Starter,ITA
+P1001,Edin Dzeko,Fiorentina,FW,11,72,84,74,78,52,15,Right,Starter,BIH
+P1002,Tommaso Martinelli,Fiorentina,GK,12,48,28,54,46,52,76,Right,Substitute,ITA
+P1003,Marin Pongracic,Fiorentina,DF,13,78,56,68,68,80,20,Right,Substitute,CRO
+P1004,Mattia Viti,Fiorentina,DF,14,76,58,70,68,78,20,Left,Substitute,ITA
+P1005,Hans Nicolussi Caviglia,Fiorentina,MF,15,76,72,78,76,76,20,Right,Substitute,ITA
+P1006,Cher Ndour,Fiorentina,MF,16,80,74,76,80,68,18,Left,Substitute,ITA
+P1007,Christian Kouame,Fiorentina,FW,17,84,76,70,78,48,15,Right,Substitute,CIV
+P1008,Maat Daniel Caprini,Fiorentina,FW,18,76,72,66,74,44,15,Right,Substitute,ITA
+P1009,Nicola Leali,Genoa,GK,1,50,30,58,50,56,80,Right,Starter,ITA
+P1010,Stefano Sabelli,Genoa,DF,2,78,60,70,70,76,18,Right,Starter,ITA
+P1011,Koni De Winter,Genoa,DF,3,80,58,70,70,80,20,Right,Starter,BEL
+P1012,Johan Vasquez,Genoa,DF,4,78,60,70,68,80,20,Left,Starter,MEX
+P1013,Aaron Martin,Genoa,DF,5,80,64,74,74,76,18,Left,Starter,ESP
+P1014,Morten Frendrup,Genoa,MF,6,78,70,78,76,80,20,Right,Starter,DEN
+P1015,Ruslan Malinovskyi,Genoa,MF,7,76,80,82,80,70,20,Left,Starter,UKR
+P1016,Patrizio Masini,Genoa,MF,8,76,70,76,74,76,20,Right,Starter,ITA
+P1017,Nicolae Stanciu,Genoa,MF,9,76,76,82,80,64,15,Right,Starter,ROU
+P1018,Lorenzo Colombo,Genoa,FW,10,80,80,70,78,48,15,Right,Starter,ITA
+P1019,Maxwell Cornet,Genoa,FW,11,86,78,70,80,48,15,Right,Starter,CIV
+P1020,Daniele Sommariva,Genoa,GK,12,48,28,52,46,52,76,Right,Substitute,ITA
+P1021,Alessandro Zanoli,Genoa,DF,13,80,62,70,72,74,18,Right,Substitute,ITA
+P1022,Leo Ostigard,Genoa,DF,14,78,56,68,68,78,20,Right,Substitute,NOR
+P1023,Junior Messias,Genoa,MF,15,82,74,74,78,58,15,Left,Substitute,BRA
+P1024,Brooke Norton-Cuffy,Genoa,MF,16,84,64,72,76,70,18,Right,Substitute,ENG
+P1025,Caleb Ekuban,Genoa,FW,17,82,76,68,76,48,15,Right,Substitute,GHA
+P1026,Jeff Ekhator,Genoa,FW,18,80,74,68,76,46,15,Right,Substitute,ITA
+P1027,Lorenzo Montipo,Hellas Verona,GK,1,50,30,58,50,56,80,Right,Starter,ITA
+P1028,Daniele Ghilardi,Hellas Verona,DF,2,76,58,68,68,78,20,Right,Starter,ITA
+P1029,Unai Nunez,Hellas Verona,DF,3,76,58,70,68,80,20,Right,Starter,ESP
+P1030,Martin Frese,Hellas Verona,DF,4,80,62,72,72,76,18,Left,Starter,DEN
+P1031,Daniel Oyegoke,Hellas Verona,DF,5,82,60,70,72,74,18,Right,Starter,DEN
+P1032,Suat Serdar,Hellas Verona,MF,6,76,72,78,76,78,20,Right,Starter,GER
+P1033,Antoine Bernede,Hellas Verona,MF,7,76,70,78,76,76,20,Left,Starter,FRA
+P1034,Abdou Harroui,Hellas Verona,MF,8,78,72,76,78,72,20,Right,Starter,NED
+P1035,Tomas Suslov,Hellas Verona,MF,9,80,74,78,80,60,15,Left,Starter,SVK
+P1036,Gift Orban,Hellas Verona,FW,10,86,80,68,80,44,15,Right,Starter,NGA
+P1037,Amin Sarr,Hellas Verona,FW,11,82,76,68,76,46,15,Right,Starter,SWE
+P1038,Simone Perilli,Hellas Verona,GK,12,48,28,52,46,52,74,Right,Substitute,ITA
+P1039,Victor Nelsson,Hellas Verona,DF,13,78,56,68,68,80,20,Right,Substitute,DEN
+P1040,Rafik Belghali,Hellas Verona,DF,14,82,62,70,72,74,18,Right,Substitute,ALG
+P1041,Grigoris Kastanos,Hellas Verona,MF,15,76,70,76,76,70,20,Right,Substitute,CYP
+P1042,Roberto Gagliardini,Hellas Verona,MF,16,74,70,78,74,78,20,Right,Substitute,ITA
+P1043,Giovane,Hellas Verona,FW,17,84,76,70,78,44,15,Right,Substitute,BRA
+P1044,Daniel Mosquera,Hellas Verona,FW,18,80,76,68,74,46,15,Right,Substitute,COL
+P1045,Yann Sommer,Inter,GK,1,52,30,64,54,58,88,Right,Starter,SUI
+P1046,Denzel Dumfries,Inter,DF,2,88,74,76,80,82,18,Right,Starter,NED
+P1047,Alessandro Bastoni,Inter,DF,3,80,62,78,76,86,20,Left,Starter,ITA
+P1048,Francesco Acerbi,Inter,DF,4,74,58,70,68,86,20,Right,Starter,ITA
+P1049,Federico Dimarco,Inter,DF,5,84,76,84,82,78,18,Left,Starter,ITA
+P1050,Nicolo Barella,Inter,MF,6,84,82,86,86,80,20,Right,Starter,ITA
+P1051,Hakan Calhanoglu,Inter,MF,7,78,84,90,84,80,20,Right,Starter,TUR
+P1052,Henrikh Mkhitaryan,Inter,MF,8,80,80,84,84,66,15,Right,Starter,ARM
+P1053,Petar Sucic,Inter,MF,9,80,76,82,80,78,20,Right,Starter,CRO
+P1054,Lautaro Martinez,Inter,FW,10,86,90,80,88,55,15,Right,Starter,ARG
+P1055,Marcus Thuram,Inter,FW,11,90,86,76,86,52,15,Right,Starter,FRA
+P1056,Josep Martinez,Inter,GK,12,50,30,58,50,54,82,Right,Substitute,ESP
+P1057,Benjamin Pavard,Inter,DF,13,80,60,72,72,84,20,Right,Substitute,FRA
+P1058,Stefan de Vrij,Inter,DF,14,76,58,72,70,84,20,Right,Substitute,NED
+P1059,Piotr Zielinski,Inter,MF,15,78,78,82,82,72,20,Right,Substitute,POL
+P1060,Davide Frattesi,Inter,MF,16,82,80,78,80,76,20,Right,Substitute,ITA
+P1061,Ange-Yoan Bonny,Inter,FW,17,84,80,72,80,48,15,Right,Substitute,FRA
+P1062,Francesco Pio Esposito,Inter,FW,18,80,80,70,78,48,15,Right,Substitute,ITA
+P1063,Michele Di Gregorio,Juventus,GK,1,50,30,60,50,56,86,Right,Starter,ITA
+P1064,Pierre Kalulu,Juventus,DF,2,82,58,70,72,82,20,Right,Starter,FRA
+P1065,Gleison Bremer,Juventus,DF,3,80,60,72,70,88,20,Right,Starter,BRA
+P1066,Federico Gatti,Juventus,DF,4,78,62,70,68,84,20,Right,Starter,ITA
+P1067,Andrea Cambiaso,Juventus,DF,5,84,70,78,80,80,18,Right,Starter,ITA
+P1068,Manuel Locatelli,Juventus,MF,6,76,74,84,80,82,20,Right,Starter,ITA
+P1069,Khephren Thuram,Juventus,MF,7,82,76,80,80,80,20,Left,Starter,FRA
+P1070,Teun Koopmeiners,Juventus,MF,8,78,80,82,82,76,20,Left,Starter,NED
+P1071,Kenan Yildiz,Juventus,MF,9,86,84,80,88,58,15,Right,Starter,TUR
+P1072,Dusan Vlahovic,Juventus,FW,10,80,88,72,80,52,15,Left,Starter,SRB
+P1073,Jonathan David,Juventus,FW,11,86,86,74,82,50,15,Right,Starter,CAN
+P1074,Mattia Perin,Juventus,GK,12,50,30,58,50,54,82,Right,Substitute,ITA
+P1075,Lloyd Kelly,Juventus,DF,13,80,58,70,70,80,20,Left,Substitute,ENG
+P1076,Nicolo Savona,Juventus,DF,14,78,60,70,70,78,20,Right,Substitute,ITA
+P1077,Weston McKennie,Juventus,MF,15,82,76,78,78,76,20,Right,Substitute,USA
+P1078,Vasilije Adzic,Juventus,MF,16,80,76,78,80,62,15,Right,Substitute,MNE
+P1079,Francisco Conceicao,Juventus,FW,17,90,80,76,86,48,15,Left,Substitute,POR
+P1080,Lois Openda,Juventus,FW,18,92,84,72,82,48,15,Right,Substitute,BEL
+P1081,Ivan Provedel,Lazio,GK,1,50,30,58,50,56,84,Right,Starter,ITA
+P1082,Adam Marusic,Lazio,DF,2,80,66,72,74,80,18,Right,Starter,MNE
+P1083,Alessio Romagnoli,Lazio,DF,3,76,60,72,70,84,20,Left,Starter,ITA
+P1084,Mario Gila,Lazio,DF,4,78,58,70,70,82,20,Right,Starter,ESP
+P1085,Nuno Tavares,Lazio,DF,5,88,68,76,80,76,18,Left,Starter,POR
+P1086,Nicolo Rovella,Lazio,MF,6,76,70,84,80,80,20,Right,Starter,ITA
+P1087,Matteo Guendouzi,Lazio,MF,7,80,74,82,80,80,20,Right,Starter,FRA
+P1088,Mattia Zaccagni,Lazio,MF,8,82,80,80,84,58,15,Right,Starter,ITA
+P1089,Fisayo Dele-Bashiru,Lazio,MF,9,82,76,76,78,72,20,Right,Starter,NGA
+P1090,Boulaye Dia,Lazio,FW,10,86,82,72,80,48,15,Right,Starter,SEN
+P1091,Valentin Castellanos,Lazio,FW,11,82,84,74,80,50,15,Right,Starter,ARG
+P1092,Christos Mandas,Lazio,GK,12,50,30,56,50,54,80,Right,Substitute,GRE
+P1093,Luca Pellegrini,Lazio,DF,13,80,62,74,74,76,18,Left,Substitute,ITA
+P1094,Samuel Gigot,Lazio,DF,14,78,58,68,68,80,20,Right,Substitute,FRA
+P1095,Reda Belahyane,Lazio,MF,15,78,70,78,76,76,20,Right,Substitute,MAR
+P1096,Toma Basic,Lazio,MF,16,76,70,78,76,76,20,Right,Substitute,CRO
+P1097,Tijjani Noslin,Lazio,FW,17,86,78,70,78,46,15,Right,Substitute,NED
+P1098,Gustav Isaksen,Lazio,FW,18,88,78,74,82,48,15,Left,Substitute,DEN
+P1099,Wladimiro Falcone,Lecce,GK,1,50,30,58,50,56,80,Right,Starter,ITA
+P1100,Frederic Guilbert,Lecce,DF,2,78,62,70,70,78,18,Right,Starter,FRA
+P1101,Kialonda Gaspar,Lecce,DF,3,78,58,68,68,80,20,Right,Starter,ANG
+P1102,Tiago Gabriel,Lecce,DF,4,76,58,68,68,78,20,Right,Starter,POR
+P1103,Antonino Gallo,Lecce,DF,5,80,62,72,72,76,18,Left,Starter,ITA
+P1104,Ylber Ramadani,Lecce,MF,6,76,68,76,74,78,20,Right,Starter,ALB
+P1105,Lassana Coulibaly,Lecce,MF,7,78,70,76,74,78,20,Right,Starter,MLI
+P1106,Medon Berisha,Lecce,MF,8,76,70,76,76,72,20,Right,Starter,ALB
+P1107,Tete Morente,Lecce,MF,9,82,74,76,80,58,15,Right,Starter,ESP
+P1108,Francesco Camarda,Lecce,FW,10,80,78,70,78,46,15,Right,Starter,ITA
+P1109,Lameck Banda,Lecce,FW,11,88,74,70,80,46,15,Right,Starter,ZAM
+P1110,Jasper Samooja,Lecce,GK,12,48,28,54,46,52,76,Right,Substitute,FIN
+P1111,Danilo Veiga,Lecce,DF,13,80,60,70,72,74,18,Right,Substitute,POR
+P1112,Gaby Jean,Lecce,DF,14,78,56,68,68,76,20,Left,Substitute,FRA
+P1113,Hamza Rafia,Lecce,MF,15,78,72,76,78,66,15,Right,Substitute,TUN
+P1114,Balthazar Pierret,Lecce,MF,16,76,68,76,74,76,20,Right,Substitute,FRA
+P1115,Riccardo Sottil,Lecce,FW,17,82,76,74,80,48,15,Right,Substitute,ITA
+P1116,Santiago Pierotti,Lecce,FW,18,82,76,72,78,48,15,Right,Substitute,ARG
+P1117,Mike Maignan,Milan,GK,1,52,30,64,54,58,88,Right,Starter,FRA
+P1118,Fikayo Tomori,Milan,DF,2,86,60,72,74,84,20,Right,Starter,ENG
+P1119,Strahinja Pavlovic,Milan,DF,3,80,60,70,70,84,20,Left,Starter,SRB
+P1120,Matteo Gabbia,Milan,DF,4,76,60,72,70,82,20,Right,Starter,ITA
+P1121,Pervis Estupinan,Milan,DF,5,84,66,76,78,78,18,Left,Starter,ECU
+P1122,Youssouf Fofana,Milan,MF,6,82,74,80,80,80,20,Right,Starter,FRA
+P1123,Ruben Loftus-Cheek,Milan,MF,7,80,80,78,80,76,20,Right,Starter,ENG
+P1124,Luka Modric,Milan,MF,8,76,80,90,88,72,20,Right,Starter,CRO
+P1125,Adrien Rabiot,Milan,MF,9,80,78,80,80,78,20,Left,Starter,FRA
+P1126,Rafael Leao,Milan,FW,10,92,86,78,88,50,15,Right,Starter,POR
+P1127,Christian Pulisic,Milan,FW,11,88,84,80,88,52,15,Right,Starter,USA
+P1128,Pietro Terracciano,Milan,GK,12,48,28,54,46,52,78,Right,Substitute,ITA
+P1129,Zachary Athekame,Milan,DF,13,84,60,70,74,74,18,Right,Substitute,SUI
+P1130,Davide Bartesaghi,Milan,DF,14,78,62,72,72,76,18,Left,Substitute,ITA
+P1131,Samuele Ricci,Milan,MF,15,76,70,80,78,78,20,Right,Substitute,ITA
+P1132,Ardon Jashari,Milan,MF,16,78,72,80,78,76,20,Right,Substitute,SUI
+P1133,Santiago Gimenez,Milan,FW,17,82,84,72,80,50,15,Right,Substitute,MEX
+P1134,Christopher Nkunku,Milan,FW,18,86,84,78,86,50,15,Right,Substitute,FRA
+P1135,Alex Meret,Napoli,GK,1,50,30,60,50,56,86,Right,Starter,ITA
+P1136,Giovanni Di Lorenzo,Napoli,DF,2,82,68,76,76,82,18,Right,Starter,ITA
+P1137,Amir Rrahmani,Napoli,DF,3,78,60,70,70,84,20,Right,Starter,KOS
+P1138,Alessandro Buongiorno,Napoli,DF,4,80,60,72,70,86,20,Left,Starter,ITA
+P1139,Leonardo Spinazzola,Napoli,DF,5,82,70,78,80,78,18,Right,Starter,ITA
+P1140,Stanislav Lobotka,Napoli,MF,6,76,70,86,82,80,20,Right,Starter,SVK
+P1141,Scott McTominay,Napoli,MF,7,80,82,80,80,80,20,Right,Starter,SCO
+P1142,Frank Anguissa,Napoli,MF,8,82,78,80,82,82,20,Right,Starter,CMR
+P1143,Kevin De Bruyne,Napoli,MF,9,80,86,92,88,66,15,Right,Starter,BEL
+P1144,Romelu Lukaku,Napoli,FW,10,80,88,74,80,55,15,Left,Starter,BEL
+P1145,Matteo Politano,Napoli,FW,11,84,82,80,84,55,15,Left,Starter,ITA
+P1146,Vanja Milinkovic-Savic,Napoli,GK,12,52,30,58,50,56,84,Right,Substitute,SRB
+P1147,Mathias Olivera,Napoli,DF,13,80,64,74,74,78,18,Left,Substitute,URU
+P1148,Luca Marianucci,Napoli,DF,14,76,58,68,68,78,20,Right,Substitute,ITA
+P1149,Billy Gilmour,Napoli,MF,15,74,70,82,78,76,20,Left,Substitute,SCO
+P1150,Eljif Elmas,Napoli,MF,16,80,76,78,80,68,15,Right,Substitute,MKD
+P1151,Noa Lang,Napoli,FW,17,88,80,76,84,48,15,Right,Substitute,NED
+P1152,Lorenzo Lucca,Napoli,FW,18,78,80,68,74,50,15,Right,Substitute,ITA
+P1153,Zion Suzuki,Parma,GK,1,52,30,60,52,56,82,Right,Starter,JPN
+P1154,Enrico Del Prato,Parma,DF,2,78,64,72,72,80,20,Right,Starter,ITA
+P1155,Alessandro Circati,Parma,DF,3,78,58,70,70,80,20,Right,Starter,AUS
+P1156,Lautaro Valenti,Parma,DF,4,76,60,70,68,80,20,Left,Starter,ARG
+P1157,Emanuele Valeri,Parma,DF,5,80,62,74,74,76,18,Left,Starter,ITA
+P1158,Adrian Bernabe,Parma,MF,6,78,76,80,80,68,15,Left,Starter,ESP
+P1159,Nahuel Estevez,Parma,MF,7,76,70,78,76,78,20,Right,Starter,ARG
+P1160,Mandela Keita,Parma,MF,8,78,68,78,76,78,20,Right,Starter,BEL
+P1161,Simon Sohm,Parma,MF,9,78,72,78,78,74,20,Right,Starter,SUI
+P1162,Mateo Pellegrino,Parma,FW,10,80,80,70,76,50,15,Right,Starter,ARG
+P1163,Patrick Cutrone,Parma,FW,11,78,80,70,76,50,15,Right,Starter,ITA
+P1164,Edoardo Corvi,Parma,GK,12,48,28,54,46,52,76,Right,Substitute,ITA
+P1165,Woyo Coulibaly,Parma,DF,13,80,60,70,72,74,18,Right,Substitute,FRA
+P1166,Alessandro Vogliacco,Parma,DF,14,76,58,68,68,76,20,Right,Substitute,ITA
+P1167,Hernani,Parma,MF,15,74,70,76,74,76,20,Right,Substitute,BRA
+P1168,Oliver Sorensen,Parma,MF,16,78,72,78,78,72,20,Right,Substitute,DEN
+P1169,Jacob Ondrejka,Parma,FW,17,84,76,70,78,46,15,Right,Substitute,SWE
+P1170,Gaetano Oristanio,Parma,FW,18,80,76,74,80,48,15,Left,Substitute,ITA
+P1171,Adrian Semper,Pisa,GK,1,50,30,58,50,56,80,Right,Starter,CRO
+P1172,Simone Canestrelli,Pisa,DF,2,76,58,68,68,78,20,Right,Starter,ITA
+P1173,Antonio Caracciolo,Pisa,DF,3,74,60,68,66,80,20,Right,Starter,ITA
+P1174,Arturo Calabresi,Pisa,DF,4,76,58,70,68,78,20,Right,Starter,ITA
+P1175,Samuele Angori,Pisa,DF,5,80,62,72,72,76,18,Left,Starter,ITA
+P1176,Marius Marin,Pisa,MF,6,76,70,78,76,78,20,Right,Starter,ROU
+P1177,Idrissa Toure,Pisa,MF,7,78,70,76,76,76,20,Right,Starter,GER
+P1178,Mehdi Leris,Pisa,MF,8,80,72,76,78,66,15,Right,Starter,ALG
+P1179,Ebenezer Akinsanmiro,Pisa,MF,9,78,70,78,78,70,20,Right,Starter,NGA
+P1180,Henrik Meister,Pisa,FW,10,80,78,68,74,48,15,Right,Starter,DEN
+P1181,Alexander Lind,Pisa,FW,11,80,78,68,76,46,15,Right,Starter,DEN
+P1182,Nicolas Andrade,Pisa,GK,12,48,28,54,46,52,76,Right,Substitute,BRA
+P1183,Adrian Rus,Pisa,DF,13,76,58,68,68,78,20,Right,Substitute,ROU
+P1184,Mateus Lusuardi,Pisa,DF,14,78,60,70,70,74,18,Right,Substitute,BRA
+P1185,Malthe Hojholt,Pisa,MF,15,76,68,76,74,76,20,Right,Substitute,DEN
+P1186,Isak Vural,Pisa,MF,16,78,70,76,78,68,18,Right,Substitute,SWE
+P1187,Mattia Tramoni,Pisa,FW,17,82,76,72,80,46,15,Right,Substitute,FRA
+P1188,Lorran,Pisa,FW,18,84,74,70,78,44,15,Right,Substitute,BRA
+P1189,Mile Svilar,Roma,GK,1,52,30,60,52,58,88,Right,Starter,SRB
+P1190,Evan Ndicka,Roma,DF,2,80,60,72,72,84,20,Left,Starter,CIV
+P1191,Gianluca Mancini,Roma,DF,3,78,64,72,70,84,20,Right,Starter,ITA
+P1192,Zeki Celik,Roma,DF,4,80,62,72,72,78,18,Right,Starter,TUR
+P1193,Angelino,Roma,DF,5,82,68,78,78,76,18,Left,Starter,ESP
+P1194,Bryan Cristante,Roma,MF,6,76,74,80,78,80,20,Right,Starter,ITA
+P1195,Manu Kone,Roma,MF,7,82,76,80,82,80,20,Right,Starter,FRA
+P1196,Lorenzo Pellegrini,Roma,MF,8,78,80,82,82,66,15,Right,Starter,ITA
+P1197,Paulo Dybala,Roma,MF,9,82,86,84,88,52,15,Left,Starter,ARG
+P1198,Artem Dovbyk,Roma,FW,10,80,86,72,78,52,15,Left,Starter,UKR
+P1199,Matias Soule,Roma,FW,11,84,82,76,86,48,15,Left,Starter,ARG
+P1200,Pierluigi Gollini,Roma,GK,12,48,28,54,46,52,80,Right,Substitute,ITA
+P1201,Mario Hermoso,Roma,DF,13,76,60,72,70,80,20,Left,Substitute,ESP
+P1202,Devyne Rensch,Roma,DF,14,80,62,72,72,78,18,Right,Substitute,NED
+P1203,Niccolo Pisilli,Roma,MF,15,78,74,78,78,74,20,Right,Substitute,ITA
+P1204,Neil El Aynaoui,Roma,MF,16,78,72,78,76,76,20,Right,Substitute,MAR
+P1205,Evan Ferguson,Roma,FW,17,82,80,70,78,48,15,Right,Substitute,IRL
+P1206,Leon Bailey,Roma,FW,18,88,80,74,84,48,15,Right,Substitute,JAM
+P1207,Stefano Turati,Sassuolo,GK,1,50,30,58,50,56,80,Right,Starter,ITA
+P1208,Filippo Missori,Sassuolo,DF,2,78,46,64,66,78,16,Right,Starter,ITA
+P1209,Filippo Romagna,Sassuolo,DF,3,76,58,70,68,80,20,Right,Starter,ITA
+P1210,Jay Idzes,Sassuolo,DF,4,78,58,70,70,80,20,Right,Starter,IDN
+P1211,Josh Doig,Sassuolo,DF,5,82,64,74,74,78,18,Left,Starter,SCO
+P1212,Ismael Kone,Sassuolo,MF,6,80,72,78,78,74,20,Right,Starter,CAN
+P1213,Kristian Thorstvedt,Sassuolo,MF,7,78,76,78,78,74,20,Right,Starter,NOR
+P1214,Daniel Boloca,Sassuolo,MF,8,76,70,78,76,78,20,Right,Starter,ITA
+P1215,Nemanja Matic,Sassuolo,MF,9,72,70,82,78,80,20,Right,Starter,SRB
+P1216,Domenico Berardi,Sassuolo,FW,10,84,86,82,86,55,15,Left,Starter,ITA
+P1217,Andrea Pinamonti,Sassuolo,FW,11,80,82,70,76,50,15,Right,Starter,ITA
+P1218,Arijanet Muric,Sassuolo,GK,12,50,30,56,50,54,80,Right,Substitute,KOS
+P1219,Sebastian Walukiewicz,Sassuolo,DF,13,78,58,68,68,78,20,Right,Substitute,POL
+P1220,Tarik Muharemovic,Sassuolo,DF,14,76,56,68,68,78,20,Left,Substitute,BIH
+P1221,Luca Lipani,Sassuolo,MF,15,76,70,76,76,74,20,Right,Substitute,ITA
+P1222,Edoardo Iannoni,Sassuolo,MF,16,74,68,76,74,76,20,Right,Substitute,ITA
+P1223,Armand Lauriente,Sassuolo,FW,17,86,80,74,82,46,15,Right,Substitute,FRA
+P1224,Nicholas Pierini,Sassuolo,FW,18,80,76,72,78,48,15,Right,Substitute,ITA
+P1225,Franco Israel,Torino,GK,1,50,30,58,50,56,80,Right,Starter,URU
+P1226,Valentino Lazaro,Torino,DF,2,82,66,74,76,76,18,Right,Starter,AUT
+P1227,Saul Coco,Torino,DF,3,78,60,70,70,80,20,Right,Starter,EQG
+P1228,Guillermo Maripan,Torino,DF,4,76,60,70,68,82,20,Right,Starter,CHI
+P1229,Cristiano Biraghi,Torino,DF,5,78,66,76,74,78,18,Left,Starter,ITA
+P1230,Gvidas Gineitis,Torino,MF,6,78,72,78,78,76,20,Right,Starter,LTU
+P1231,Cesare Casadei,Torino,MF,7,78,74,78,78,78,20,Right,Starter,ITA
+P1232,Nikola Vlasic,Torino,MF,8,80,78,80,82,66,15,Right,Starter,CRO
+P1233,Ivan Ilic,Torino,MF,9,78,74,80,78,76,20,Left,Starter,SRB
+P1234,Che Adams,Torino,FW,10,84,80,72,78,50,15,Right,Starter,SCO
+P1235,Duvan Zapata,Torino,FW,11,80,84,70,78,52,15,Right,Starter,COL
+P1236,Alberto Paleari,Torino,GK,12,48,28,54,46,52,76,Right,Substitute,ITA
+P1237,Adam Masina,Torino,DF,13,78,62,70,70,78,18,Left,Substitute,MAR
+P1238,Marcus Holmgren Pedersen,Torino,DF,14,82,62,72,74,76,18,Right,Substitute,NOR
+P1239,Emirhan Ilkhan,Torino,MF,15,78,70,76,76,72,20,Right,Substitute,TUR
+P1240,Kristjan Asllani,Torino,MF,16,76,72,80,78,76,20,Right,Substitute,ALB
+P1241,Cyril Ngonge,Torino,FW,17,86,78,72,80,46,15,Left,Substitute,BEL
+P1242,Alieu Njie,Torino,FW,18,84,76,70,78,44,15,Right,Substitute,SWE
+P1243,Maduka Okoye,Udinese,GK,1,52,30,58,50,56,82,Right,Starter,NGA
+P1244,Kingsley Ehizibue,Udinese,DF,2,84,64,72,74,76,18,Right,Starter,NED
+P1245,Oumar Solet,Udinese,DF,3,80,60,70,70,82,20,Right,Starter,FRA
+P1246,Thomas Kristensen,Udinese,DF,4,78,58,68,68,80,20,Right,Starter,DEN
+P1247,Jordan Zemura,Udinese,DF,5,82,64,74,76,76,18,Left,Starter,ZIM
+P1248,Jesper Karlstrom,Udinese,MF,6,76,70,80,76,80,20,Right,Starter,SWE
+P1249,Sandi Lovric,Udinese,MF,7,78,74,80,80,74,20,Right,Starter,SVN
+P1250,Arthur Atta,Udinese,MF,8,80,72,78,78,74,20,Right,Starter,FRA
+P1251,Jurgen Ekkelenkamp,Udinese,MF,9,78,76,78,80,66,15,Right,Starter,NED
+P1252,Keinan Davis,Udinese,FW,10,84,80,70,78,50,15,Right,Starter,ENG
+P1253,Iker Bravo,Udinese,FW,11,80,78,70,78,46,15,Right,Starter,ESP
+P1254,Razvan Sava,Udinese,GK,12,50,30,56,50,54,78,Right,Substitute,ROU
+P1255,Hassane Kamara,Udinese,DF,13,82,68,74,76,72,18,Left,Substitute,CIV
+P1256,James Abankwah,Udinese,DF,14,78,58,68,70,76,18,Right,Substitute,IRL
+P1257,Jakub Piotrowski,Udinese,MF,15,78,72,78,76,76,20,Right,Substitute,POL
+P1258,Nicolo Zaniolo,Udinese,MF,16,82,78,76,82,60,15,Left,Substitute,ITA
+P1259,Vakoun Bayo,Udinese,FW,17,82,78,70,76,48,15,Right,Substitute,CIV
+P1260,Rui Modesto,Udinese,FW,18,80,74,70,76,46,15,Right,Substitute,POR
+P1301,Finn Dahmen,Augsburg,GK,1,48,30,55,45,52,82,Right,Starter,GER
+P1302,Kristijan Jakić,Augsburg,DF,2,72,62,70,68,78,25,Right,Starter,CRO
+P1303,Jeffrey Gouweleeuw,Augsburg,DF,3,66,55,68,62,80,20,Right,Starter,NED
+P1304,Chrislain Matsima,Augsburg,DF,4,78,50,62,64,78,20,Right,Starter,FRA
+P1305,Dimitris Giannoulis,Augsburg,DF,5,80,58,70,72,74,18,Left,Starter,GRE
+P1306,Elvis Rexhbecaj,Augsburg,MF,6,76,68,76,76,72,20,Right,Starter,KOS
+P1307,Anton Kade,Augsburg,MF,7,78,70,76,78,72,18,Right,Starter,GER
+P1308,Robin Fellhauer,Augsburg,MF,8,74,62,72,70,70,20,Right,Starter,GER
+P1309,Marius Wolf,Augsburg,MF,9,84,70,72,76,66,18,Right,Starter,GER
+P1310,Phillip Tietz,Augsburg,FW,10,72,76,64,70,48,15,Right,Starter,GER
+P1311,Alexis Claude-Maurice,Augsburg,FW,11,80,76,74,80,50,15,Right,Starter,FRA
+P1312,Nediljko Labrović,Augsburg,GK,12,45,28,52,42,50,78,Right,Substitute,CRO
+P1313,Mads Pedersen,Augsburg,DF,13,78,55,68,68,72,18,Left,Substitute,DEN
+P1314,Keven Schlotterbeck,Augsburg,DF,14,70,58,64,62,76,20,Left,Substitute,GER
+P1315,Arne Maier,Augsburg,MF,15,72,66,76,74,68,20,Right,Substitute,GER
+P1316,Mert Kömür,Augsburg,MF,16,76,70,72,76,60,18,Right,Substitute,GER
+P1317,Steve Mounié,Augsburg,FW,17,70,74,60,66,52,15,Right,Substitute,BEN
+P1318,Samuel Essende,Augsburg,FW,18,82,74,58,70,45,15,Right,Substitute,COD
+P1319,Mark Flekken,Bayer Leverkusen,GK,1,50,30,58,48,55,84,Right,Starter,NED
+P1320,Piero Hincapié,Bayer Leverkusen,DF,2,80,58,70,72,82,20,Left,Starter,ECU
+P1321,Edmond Tapsoba,Bayer Leverkusen,DF,3,78,55,72,70,82,20,Right,Starter,BFA
+P1322,Jarell Quansah,Bayer Leverkusen,DF,4,76,52,68,68,80,20,Right,Starter,ENG
+P1323,Álex Grimaldo,Bayer Leverkusen,DF,5,82,72,84,80,76,18,Left,Starter,ESP
+P1324,Claudio Echeverri,Bayer Leverkusen,MF,6,84,74,80,86,58,15,Right,Starter,ARG
+P1325,Robert Andrich,Bayer Leverkusen,MF,7,72,72,78,72,80,20,Right,Starter,GER
+P1326,Exequiel Palacios,Bayer Leverkusen,MF,8,76,74,82,80,76,20,Right,Starter,ARG
+P1327,Aleix García,Bayer Leverkusen,MF,9,74,72,84,78,70,20,Right,Starter,ESP
+P1328,Patrik Schick,Bayer Leverkusen,FW,10,78,88,72,78,48,15,Left,Starter,CZE
+P1329,Malik Tillman,Bayer Leverkusen,FW,11,84,82,78,84,52,15,Right,Starter,USA
+P1330,Janis Blaswich,Bayer Leverkusen,GK,12,46,28,54,44,52,78,Right,Substitute,GER
+P1331,Loïc Badé,Bayer Leverkusen,DF,13,78,54,66,66,80,20,Right,Substitute,FRA
+P1332,Arthur,Bayer Leverkusen,DF,14,82,58,70,74,74,18,Right,Substitute,BRA
+P1333,Ibrahim Maza,Bayer Leverkusen,MF,15,82,74,76,82,58,18,Right,Substitute,ALG
+P1334,Jonas Hofmann,Bayer Leverkusen,MF,16,80,76,78,80,62,18,Right,Substitute,GER
+P1335,Ernest Poku,Bayer Leverkusen,FW,17,88,76,68,80,42,15,Right,Substitute,NED
+P1336,Christian Kofane,Bayer Leverkusen,FW,18,84,76,62,74,44,15,Right,Substitute,CMR
+P1337,Manuel Neuer,Bayern Munich,GK,1,52,32,62,55,60,88,Right,Starter,GER
+P1338,Alphonso Davies,Bayern Munich,DF,2,95,72,78,86,80,18,Left,Starter,CAN
+P1339,Dayot Upamecano,Bayern Munich,DF,3,84,58,70,72,86,20,Right,Starter,FRA
+P1340,Jonathan Tah,Bayern Munich,DF,4,80,55,72,68,86,20,Right,Starter,GER
+P1341,Joshua Kimmich,Bayern Munich,DF,5,78,76,90,84,84,20,Right,Starter,GER
+P1342,Leon Goretzka,Bayern Munich,MF,6,80,80,80,80,80,20,Right,Starter,GER
+P1343,Aleksandar Pavlović,Bayern Munich,MF,7,76,72,84,80,78,20,Right,Starter,GER
+P1344,Jamal Musiala,Bayern Munich,MF,8,90,86,86,92,60,15,Right,Starter,GER
+P1345,Michael Olise,Bayern Munich,MF,9,88,84,86,90,58,15,Left,Starter,FRA
+P1346,Harry Kane,Bayern Munich,FW,10,76,93,84,84,55,15,Right,Starter,ENG
+P1347,Luis Díaz,Bayern Munich,FW,11,92,86,80,90,55,15,Right,Starter,COL
+P1348,Jonas Urbig,Bayern Munich,GK,12,50,30,56,48,54,80,Right,Substitute,GER
+P1349,Kim Min-jae,Bayern Munich,DF,13,82,55,70,70,85,20,Right,Substitute,KOR
+P1350,Josip Stanišić,Bayern Munich,DF,14,78,62,74,72,80,20,Right,Substitute,CRO
+P1351,Konrad Laimer,Bayern Munich,MF,15,82,72,78,80,78,18,Right,Substitute,AUT
+P1352,Tom Bischof,Bayern Munich,MF,16,80,72,78,80,68,18,Right,Substitute,GER
+P1353,Nicolas Jackson,Bayern Munich,FW,17,90,82,70,82,45,15,Right,Substitute,SEN
+P1354,Lennart Karl,Bayern Munich,FW,18,84,78,74,84,48,15,Left,Substitute,GER
+P1355,Gregor Kobel,Borussia Dortmund,GK,1,52,30,58,50,56,88,Right,Starter,SUI
+P1356,Nico Schlotterbeck,Borussia Dortmund,DF,2,80,62,76,74,86,20,Left,Starter,GER
+P1357,Waldemar Anton,Borussia Dortmund,DF,3,76,58,72,70,84,20,Right,Starter,GER
+P1358,Niklas Süle,Borussia Dortmund,DF,4,72,60,68,66,82,20,Right,Starter,GER
+P1359,Julian Ryerson,Borussia Dortmund,DF,5,84,66,74,76,80,18,Right,Starter,NOR
+P1360,Emre Can,Borussia Dortmund,MF,6,74,72,78,74,82,20,Right,Starter,GER
+P1361,Pascal Groß,Borussia Dortmund,MF,7,72,74,86,78,76,20,Right,Starter,GER
+P1362,Felix Nmecha,Borussia Dortmund,MF,8,80,76,78,80,72,20,Right,Starter,GER
+P1363,Julian Brandt,Borussia Dortmund,MF,9,82,80,86,86,64,15,Right,Starter,GER
+P1364,Serhou Guirassy,Borussia Dortmund,FW,10,84,90,74,82,50,15,Right,Starter,GUI
+P1365,Karim Adeyemi,Borussia Dortmund,FW,11,94,80,72,86,48,15,Right,Starter,GER
+P1366,Alexander Meyer,Borussia Dortmund,GK,12,48,28,54,46,52,80,Right,Substitute,GER
+P1367,Ramy Bensebaini,Borussia Dortmund,DF,13,78,66,72,72,80,18,Left,Substitute,ALG
+P1368,Yan Couto,Borussia Dortmund,DF,14,86,62,74,78,72,18,Right,Substitute,BRA
+P1369,Jobe Bellingham,Borussia Dortmund,MF,15,82,76,78,80,72,18,Right,Substitute,ENG
+P1370,Marcel Sabitzer,Borussia Dortmund,MF,16,78,78,80,78,74,20,Right,Substitute,AUT
+P1371,Maximilian Beier,Borussia Dortmund,FW,17,88,80,70,80,48,15,Right,Substitute,GER
+P1372,Fábio Silva,Borussia Dortmund,FW,18,84,78,70,78,45,15,Right,Substitute,POR
+P1373,Moritz Nicolas,Borussia Mönchengladbach,GK,1,50,30,56,48,54,82,Right,Starter,GER
+P1374,Nico Elvedi,Borussia Mönchengladbach,DF,2,78,58,70,70,82,20,Right,Starter,SUI
+P1375,Joe Scally,Borussia Mönchengladbach,DF,3,82,60,72,72,78,18,Right,Starter,USA
+P1376,Fabio Chiarodia,Borussia Mönchengladbach,DF,4,76,52,66,66,78,20,Left,Starter,ITA
+P1377,Luca Netz,Borussia Mönchengladbach,DF,5,82,64,74,76,74,18,Left,Starter,GER
+P1378,Julian Weigl,Borussia Mönchengladbach,MF,6,72,68,82,78,78,20,Right,Starter,GER
+P1379,Rocco Reitz,Borussia Mönchengladbach,MF,7,78,74,78,78,74,20,Right,Starter,GER
+P1380,Kevin Stöger,Borussia Mönchengladbach,MF,8,76,76,82,80,62,15,Left,Starter,AUT
+P1381,Robin Hack,Borussia Mönchengladbach,MF,9,86,78,76,82,58,15,Right,Starter,GER
+P1382,Tim Kleindienst,Borussia Mönchengladbach,FW,10,76,82,68,74,52,15,Right,Starter,GER
+P1383,Franck Honorat,Borussia Mönchengladbach,FW,11,88,78,74,82,50,15,Right,Starter,FRA
+P1384,Jonas Omlin,Borussia Mönchengladbach,GK,12,48,28,54,46,52,80,Right,Substitute,SUI
+P1385,Stefan Lainer,Borussia Mönchengladbach,DF,13,80,62,70,70,76,18,Right,Substitute,AUT
+P1386,Lukas Ullrich,Borussia Mönchengladbach,DF,14,80,58,70,72,74,18,Left,Substitute,GER
+P1387,Philipp Sander,Borussia Mönchengladbach,MF,15,74,68,76,74,74,20,Right,Substitute,GER
+P1388,Nathan Ngoumou,Borussia Mönchengladbach,MF,16,86,74,72,80,55,15,Right,Substitute,FRA
+P1389,Shio Fukuda,Borussia Mönchengladbach,FW,17,82,74,66,76,45,15,Right,Substitute,JPN
+P1390,Haris Tabaković,Borussia Mönchengladbach,FW,18,74,78,62,70,50,15,Right,Substitute,BIH
+P1391,Michael Zetterer,Eintracht Frankfurt,GK,1,50,30,58,50,55,82,Right,Starter,GER
+P1392,Robin Koch,Eintracht Frankfurt,DF,2,76,60,72,68,84,20,Right,Starter,GER
+P1393,Tuta,Eintracht Frankfurt,DF,3,80,58,68,68,82,20,Right,Starter,BRA
+P1394,Arthur Theate,Eintracht Frankfurt,DF,4,80,62,72,72,82,20,Left,Starter,BEL
+P1395,Nathaniel Brown,Eintracht Frankfurt,DF,5,86,64,72,76,76,18,Left,Starter,GER
+P1396,Hugo Larsson,Eintracht Frankfurt,MF,6,80,74,80,80,78,20,Right,Starter,SWE
+P1397,Ellyes Skhiri,Eintracht Frankfurt,MF,7,76,70,78,76,80,20,Right,Starter,TUN
+P1398,Mario Götze,Eintracht Frankfurt,MF,8,76,78,84,84,62,15,Right,Starter,GER
+P1399,Fares Chaïbi,Eintracht Frankfurt,MF,9,82,76,78,80,60,15,Right,Starter,ALG
+P1400,Jonathan Burkardt,Eintracht Frankfurt,FW,10,84,84,72,80,50,15,Right,Starter,GER
+P1401,Ritsu Dōan,Eintracht Frankfurt,FW,11,86,82,78,86,55,15,Left,Starter,JPN
+P1402,Kauã Santos,Eintracht Frankfurt,GK,12,48,28,54,46,52,78,Right,Substitute,BRA
+P1403,Aurèle Amenda,Eintracht Frankfurt,DF,13,78,54,66,66,78,20,Right,Substitute,SUI
+P1404,Nnamdi Collins,Eintracht Frankfurt,DF,14,80,56,68,70,78,20,Right,Substitute,GER
+P1405,Can Uzun,Eintracht Frankfurt,MF,15,80,78,76,80,58,15,Right,Substitute,TUR
+P1406,Mahmoud Dahoud,Eintracht Frankfurt,MF,16,74,72,80,78,72,20,Right,Substitute,GER
+P1407,Ansgar Knauff,Eintracht Frankfurt,FW,17,88,76,72,80,52,15,Right,Substitute,GER
+P1408,Elye Wahi,Eintracht Frankfurt,FW,18,86,80,68,78,45,15,Right,Substitute,FRA
+P1409,Noah Atubolu,Freiburg,GK,1,52,30,60,52,56,84,Right,Starter,GER
+P1410,Matthias Ginter,Freiburg,DF,2,74,62,74,70,84,20,Right,Starter,GER
+P1411,Philipp Lienhart,Freiburg,DF,3,74,60,72,68,82,20,Right,Starter,AUT
+P1412,Christian Günter,Freiburg,DF,4,78,66,78,76,80,18,Left,Starter,GER
+P1413,Lukas Kübler,Freiburg,DF,5,80,64,70,72,78,18,Right,Starter,GER
+P1414,Maximilian Eggestein,Freiburg,MF,6,76,74,80,78,78,20,Right,Starter,GER
+P1415,Patrick Osterhage,Freiburg,MF,7,78,70,78,76,78,20,Right,Starter,GER
+P1416,Vincenzo Grifo,Freiburg,MF,8,78,80,82,84,60,15,Right,Starter,ITA
+P1417,Johan Manzambi,Freiburg,MF,9,82,74,76,80,62,15,Right,Starter,SUI
+P1418,Lucas Höler,Freiburg,FW,10,78,78,70,76,55,15,Right,Starter,GER
+P1419,Junior Adamu,Freiburg,FW,11,84,78,68,76,48,15,Right,Starter,AUT
+P1420,Florian Müller,Freiburg,GK,12,48,28,54,46,52,78,Right,Substitute,GER
+P1421,Jordy Makengo,Freiburg,DF,13,82,58,68,70,76,18,Left,Substitute,FRA
+P1422,Max Rosenfelder,Freiburg,DF,14,78,56,68,68,78,20,Right,Substitute,GER
+P1423,Nicolas Höfler,Freiburg,MF,15,72,68,78,74,76,20,Right,Substitute,GER
+P1424,Derry Scherhant,Freiburg,MF,16,84,74,72,78,55,15,Right,Substitute,GER
+P1425,Igor Matanović,Freiburg,FW,17,80,76,66,74,48,15,Right,Substitute,CRO
+P1426,Eren Dinkçi,Freiburg,FW,18,86,76,70,78,48,15,Right,Substitute,GER
+P1427,Daniel Heuer Fernandes,Hamburger SV,GK,1,50,30,56,48,54,82,Right,Starter,POR
+P1428,Sebastian Schonlau,Hamburger SV,DF,2,74,58,70,68,80,20,Right,Starter,GER
+P1429,Jordan Torunarigha,Hamburger SV,DF,3,80,56,68,70,80,20,Left,Starter,GER
+P1430,Miro Muheim,Hamburger SV,DF,4,80,64,74,76,76,18,Left,Starter,SUI
+P1431,William Mikelbrencis,Hamburger SV,DF,5,84,60,70,74,74,18,Right,Starter,FRA
+P1432,Nicolai Remberg,Hamburger SV,MF,6,78,68,76,76,78,20,Right,Starter,GER
+P1433,Jonas Meffert,Hamburger SV,MF,7,74,66,78,74,78,20,Right,Starter,GER
+P1434,Fábio Vieira,Hamburger SV,MF,8,78,76,84,84,60,15,Left,Starter,POR
+P1435,Giorgi Gocholeishvili,Hamburger SV,MF,9,84,70,74,78,70,18,Right,Starter,GEO
+P1436,Davie Selke,Hamburger SV,FW,10,76,80,66,72,55,15,Right,Starter,GER
+P1437,Ransford Königsdörffer,Hamburger SV,FW,11,86,78,70,80,50,15,Right,Starter,GHA
+P1438,Matheo Raab,Hamburger SV,GK,12,48,28,52,46,52,78,Right,Substitute,GER
+P1439,Daniel Elfadli,Hamburger SV,DF,13,76,60,70,70,78,20,Right,Substitute,GER
+P1440,Luka Vušković,Hamburger SV,DF,14,78,58,68,70,80,20,Right,Substitute,CRO
+P1441,Ludovit Reis,Hamburger SV,MF,15,78,70,76,76,74,20,Right,Substitute,NED
+P1442,Bakery Jatta,Hamburger SV,MF,16,86,72,70,78,58,15,Right,Substitute,GAM
+P1443,Robert Glatzel,Hamburger SV,FW,17,74,78,64,70,52,15,Right,Substitute,GER
+P1444,Rayan Philippe,Hamburger SV,FW,18,84,78,68,78,48,15,Left,Substitute,FRA
+P1445,Kevin Müller,Heidenheim,GK,1,48,28,54,46,52,80,Right,Starter,GER
+P1446,Patrick Mainka,Heidenheim,DF,2,72,58,66,64,80,20,Right,Starter,GER
+P1447,Benedikt Gimber,Heidenheim,DF,3,72,56,68,66,78,20,Left,Starter,GER
+P1448,Jonas Föhrenbach,Heidenheim,DF,4,76,58,70,70,76,18,Left,Starter,GER
+P1449,Marnon Busch,Heidenheim,DF,5,80,62,70,72,76,18,Right,Starter,GER
+P1450,Niklas Dorsch,Heidenheim,MF,6,74,70,78,76,76,20,Right,Starter,GER
+P1451,Jan Schöppner,Heidenheim,MF,7,74,68,76,74,76,20,Right,Starter,GER
+P1452,Mathias Honsak,Heidenheim,MF,8,82,72,74,78,62,15,Right,Starter,AUT
+P1453,Adrian Beck,Heidenheim,MF,9,78,74,76,78,64,15,Right,Starter,GER
+P1454,Marvin Pieringer,Heidenheim,FW,10,78,78,66,74,52,15,Right,Starter,GER
+P1455,Budu Zivzivadze,Heidenheim,FW,11,80,80,66,76,48,15,Right,Starter,GEO
+P1456,Diant Ramaj,Heidenheim,GK,12,48,28,54,46,52,78,Right,Substitute,GER
+P1457,Tim Siersleben,Heidenheim,DF,13,74,54,66,66,76,20,Right,Substitute,GER
+P1458,Julian Niehues,Heidenheim,DF,14,72,56,68,66,76,20,Right,Substitute,GER
+P1459,Luca Kerber,Heidenheim,MF,15,74,68,74,74,72,20,Right,Substitute,GER
+P1460,Léo Scienza,Heidenheim,MF,16,84,76,72,80,55,15,Right,Substitute,BRA
+P1461,Stefan Schimmer,Heidenheim,FW,17,76,74,64,70,50,15,Right,Substitute,GER
+P1462,Arijon Ibrahimović,Heidenheim,FW,18,82,76,72,80,48,15,Right,Substitute,GER
+P1463,Oliver Baumann,Hoffenheim,GK,1,50,30,58,50,56,84,Right,Starter,GER
+P1464,Ozan Kabak,Hoffenheim,DF,2,76,58,70,68,80,20,Right,Starter,TUR
+P1465,Kevin Akpoguma,Hoffenheim,DF,3,80,56,68,68,80,20,Right,Starter,NGA
+P1466,Arthur Chaves,Hoffenheim,DF,4,78,54,66,68,78,20,Left,Starter,BRA
+P1467,Alexander Prass,Hoffenheim,DF,5,80,66,74,76,74,18,Left,Starter,AUT
+P1468,Finn Becker,Hoffenheim,MF,6,76,68,78,76,74,18,Right,Starter,GER
+P1469,Grischa Prömel,Hoffenheim,MF,7,76,72,78,76,78,20,Right,Starter,GER
+P1470,Andrej Kramarić,Hoffenheim,MF,8,78,82,82,84,62,15,Right,Starter,CRO
+P1471,Leon Avdullahu,Hoffenheim,MF,9,78,70,78,78,72,18,Right,Starter,SUI
+P1472,Fisnik Asllani,Hoffenheim,FW,10,80,80,70,78,50,15,Right,Starter,KOS
+P1473,Tim Lemperle,Hoffenheim,FW,11,84,80,70,78,50,15,Right,Starter,GER
+P1474,Luca Philipp,Hoffenheim,GK,12,48,28,52,46,52,76,Right,Substitute,GER
+P1475,Pavel Kadeřábek,Hoffenheim,DF,13,80,66,72,74,76,18,Right,Substitute,CZE
+P1476,Valentin Gendrey,Hoffenheim,DF,14,82,60,70,72,76,18,Right,Substitute,FRA
+P1477,Wouter Burger,Hoffenheim,MF,15,76,70,76,76,76,20,Right,Substitute,NED
+P1478,Umut Tohumcu,Hoffenheim,MF,16,76,70,76,76,70,18,Right,Substitute,GER
+P1479,Bazoumana Touré,Hoffenheim,FW,17,88,76,70,80,45,15,Right,Substitute,CIV
+P1480,Adam Hložek,Hoffenheim,FW,18,84,80,72,80,48,15,Right,Substitute,CZE
+P1481,Marvin Schwäbe,Köln,GK,1,50,30,56,48,54,82,Right,Starter,GER
+P1482,Timo Hübers,Köln,DF,2,76,58,68,66,80,20,Right,Starter,GER
+P1483,Dominique Heintz,Köln,DF,3,72,56,68,66,80,20,Left,Starter,GER
+P1484,Joël Schmied,Köln,DF,4,78,56,68,68,78,20,Right,Starter,SUI
+P1485,Kristoffer Lund,Köln,DF,5,80,60,70,72,74,18,Left,Starter,DEN
+P1486,Eric Martel,Köln,MF,6,76,68,76,74,78,20,Right,Starter,GER
+P1487,Denis Huseinbašić,Köln,MF,7,76,72,76,76,74,20,Right,Starter,GER
+P1488,Linton Maina,Köln,MF,8,86,74,76,80,58,15,Right,Starter,GER
+P1489,Florian Kainz,Köln,MF,9,78,76,80,80,64,15,Right,Starter,AUT
+P1490,Marius Bülter,Köln,FW,10,82,78,70,76,52,15,Right,Starter,GER
+P1491,Said El Mala,Köln,FW,11,86,78,72,82,50,15,Right,Starter,GER
+P1492,Ron-Robert Zieler,Köln,GK,12,48,28,54,46,52,78,Right,Substitute,GER
+P1493,Julian Pauli,Köln,DF,13,76,54,66,66,78,20,Right,Substitute,GER
+P1494,Neo Telle,Köln,DF,14,78,56,68,68,76,18,Left,Substitute,GER
+P1495,Jan Thielmann,Köln,MF,15,84,72,74,78,64,15,Right,Substitute,GER
+P1496,Ísak Bergmann Jóhannesson,Köln,MF,16,78,72,78,78,68,18,Right,Substitute,ISL
+P1497,Ragnar Ache,Köln,FW,17,80,78,64,72,50,15,Right,Substitute,GER
+P1498,Luca Waldschmidt,Köln,FW,18,78,76,70,76,50,15,Right,Substitute,GER
+P1499,Péter Gulácsi,RB Leipzig,GK,1,50,30,58,50,56,86,Right,Starter,HUN
+P1500,Willi Orbán,RB Leipzig,DF,2,76,62,72,68,85,20,Right,Starter,HUN
+P1501,Castello Lukeba,RB Leipzig,DF,3,82,56,70,72,84,20,Left,Starter,FRA
+P1502,El Chadaille Bitshiabu,RB Leipzig,DF,4,78,54,68,68,82,20,Left,Starter,FRA
+P1503,David Raum,RB Leipzig,DF,5,84,70,82,80,78,18,Left,Starter,GER
+P1504,Xaver Schlager,RB Leipzig,MF,6,78,72,80,78,80,20,Right,Starter,AUT
+P1505,Nicolas Seiwald,RB Leipzig,MF,7,78,70,78,76,78,20,Right,Starter,AUT
+P1506,Assan Ouédraogo,RB Leipzig,MF,8,80,76,78,80,70,18,Right,Starter,GER
+P1507,Antonio Nusa,RB Leipzig,MF,9,88,78,78,86,55,15,Right,Starter,NOR
+P1508,Conrad Harder,RB Leipzig,FW,10,82,80,68,78,48,15,Right,Starter,DEN
+P1509,Romulo,RB Leipzig,FW,11,84,82,68,78,48,15,Right,Starter,BRA
+P1510,Maarten Vandevoordt,RB Leipzig,GK,12,48,28,54,46,52,78,Right,Substitute,BEL
+P1511,Lutsharel Geertruida,RB Leipzig,DF,13,80,64,74,74,80,20,Right,Substitute,NED
+P1512,Kosta Nedeljković,RB Leipzig,DF,14,82,60,70,72,76,18,Right,Substitute,SRB
+P1513,Christoph Baumgartner,RB Leipzig,MF,15,82,78,78,80,66,15,Right,Substitute,AUT
+P1514,Amadou Haidara,RB Leipzig,MF,16,82,74,76,78,76,20,Right,Substitute,MLI
+P1515,Yan Diomande,RB Leipzig,FW,17,88,80,72,82,48,15,Right,Substitute,CIV
+P1516,Johan Bakayoko,RB Leipzig,FW,18,86,80,74,82,50,15,Left,Substitute,BEL
+P1517,Robin Zentner,Mainz 05,GK,1,50,30,56,48,54,82,Right,Starter,GER
+P1518,Stefan Bell,Mainz 05,DF,2,72,58,68,66,80,20,Right,Starter,GER
+P1519,Dominik Kohr,Mainz 05,DF,3,74,62,70,68,80,20,Right,Starter,GER
+P1520,Danny da Costa,Mainz 05,DF,4,80,62,72,72,78,18,Right,Starter,GER
+P1521,Anthony Caci,Mainz 05,DF,5,82,66,74,76,76,18,Right,Starter,FRA
+P1522,Nadiem Amiri,Mainz 05,MF,6,78,78,84,82,70,15,Right,Starter,GER
+P1523,Kaishū Sano,Mainz 05,MF,7,78,70,78,76,78,20,Right,Starter,JPN
+P1524,Paul Nebel,Mainz 05,MF,8,82,76,78,82,62,15,Right,Starter,GER
+P1525,Jae-sung Lee,Mainz 05,MF,9,80,78,78,80,66,15,Right,Starter,KOR
+P1526,Nelson Weiper,Mainz 05,FW,10,80,80,68,76,50,15,Right,Starter,GER
+P1527,Armindo Sieb,Mainz 05,FW,11,84,78,70,80,48,15,Right,Starter,GER
+P1528,Lasse Rieß,Mainz 05,GK,12,46,28,52,44,50,76,Right,Substitute,GER
+P1529,Andreas Hanche-Olsen,Mainz 05,DF,13,76,56,68,68,78,20,Right,Substitute,NOR
+P1530,Phillipp Mwene,Mainz 05,DF,14,80,64,72,74,76,18,Left,Substitute,AUT
+P1531,Lennard Maloney,Mainz 05,MF,15,76,68,76,74,76,20,Right,Substitute,USA
+P1532,Hong Hyun-seok,Mainz 05,MF,16,78,74,78,78,66,15,Right,Substitute,KOR
+P1533,Benedict Hollerbach,Mainz 05,FW,17,82,78,68,76,50,15,Right,Substitute,GER
+P1534,William Bøving,Mainz 05,FW,18,84,76,70,78,48,15,Right,Substitute,DEN
+P1535,Nikola Vasilj,St. Pauli,GK,1,50,30,56,48,54,82,Right,Starter,BIH
+P1536,Hauke Wahl,St. Pauli,DF,2,76,56,68,66,80,20,Right,Starter,GER
+P1537,Eric Smith,St. Pauli,DF,3,76,60,72,70,80,20,Right,Starter,SWE
+P1538,David Nemeth,St. Pauli,DF,4,74,56,68,66,78,20,Right,Starter,AUT
+P1539,Philipp Treu,St. Pauli,DF,5,82,62,72,74,76,18,Left,Starter,GER
+P1540,Jackson Irvine,St. Pauli,MF,6,76,72,78,76,78,20,Right,Starter,AUS
+P1541,James Sands,St. Pauli,MF,7,76,66,76,74,78,20,Right,Starter,USA
+P1542,Connor Metcalfe,St. Pauli,MF,8,78,72,76,78,70,18,Right,Starter,AUS
+P1543,Danel Sinani,St. Pauli,MF,9,80,74,76,80,60,15,Right,Starter,LUX
+P1544,Morgan Guilavogui,St. Pauli,FW,10,84,78,70,78,50,15,Right,Starter,GUI
+P1545,Andréas Hountondji,St. Pauli,FW,11,82,78,66,76,50,15,Right,Starter,BEN
+P1546,Ben Voll,St. Pauli,GK,12,48,28,52,46,52,76,Right,Substitute,GER
+P1547,Siebe Van der Heyden,St. Pauli,DF,13,76,56,68,68,78,20,Left,Substitute,BEL
+P1548,Lars Ritzka,St. Pauli,DF,14,78,60,70,72,74,18,Left,Substitute,GER
+P1549,Robert Wagner,St. Pauli,MF,15,76,70,76,74,74,20,Right,Substitute,GER
+P1550,Joel Chima Fujita,St. Pauli,MF,16,78,70,76,76,74,18,Right,Substitute,JPN
+P1551,Mathias Pereira Lage,St. Pauli,FW,17,82,76,74,80,52,15,Right,Substitute,POR
+P1552,Abdoulie Ceesay,St. Pauli,FW,18,84,76,68,78,48,15,Right,Substitute,GAM
+P1553,Alexander Nübel,Stuttgart,GK,1,52,30,60,52,56,86,Right,Starter,GER
+P1554,Josha Vagnoman,Stuttgart,DF,2,84,66,74,76,78,18,Right,Starter,GER
+P1555,Jeff Chabot,Stuttgart,DF,3,76,58,70,68,84,20,Left,Starter,GER
+P1556,Finn Jeltsch,Stuttgart,DF,4,78,56,70,70,82,20,Right,Starter,GER
+P1557,Maximilian Mittelstädt,Stuttgart,DF,5,82,68,78,78,78,18,Left,Starter,GER
+P1558,Angelo Stiller,Stuttgart,MF,6,76,74,86,80,78,20,Left,Starter,GER
+P1559,Atakan Karazor,Stuttgart,MF,7,76,70,78,76,80,20,Right,Starter,GER
+P1560,Chris Führich,Stuttgart,MF,8,86,78,78,84,60,15,Right,Starter,GER
+P1561,Jamie Leweling,Stuttgart,MF,9,88,78,76,84,58,15,Right,Starter,GER
+P1562,Deniz Undav,Stuttgart,FW,10,82,86,76,82,50,15,Right,Starter,GER
+P1563,Ermedin Demirović,Stuttgart,FW,11,80,84,72,78,52,15,Right,Starter,BIH
+P1564,Fabian Bredlow,Stuttgart,GK,12,48,28,54,46,52,78,Right,Substitute,GER
+P1565,Leonidas Stergiou,Stuttgart,DF,13,80,60,70,72,78,20,Right,Substitute,SUI
+P1566,Ramon Hendriks,Stuttgart,DF,14,78,58,68,68,78,20,Left,Substitute,NED
+P1567,Chema Andrés,Stuttgart,MF,15,76,70,78,76,74,20,Right,Substitute,ESP
+P1568,Nikolas Nartey,Stuttgart,MF,16,78,72,76,78,68,18,Right,Substitute,DEN
+P1569,Tiago Tomás,Stuttgart,FW,17,84,78,70,80,48,15,Right,Substitute,POR
+P1570,Badredine Bouanani,Stuttgart,FW,18,86,78,74,82,50,15,Left,Substitute,ALG
+P1571,Frederik Rønnow,Union Berlin,GK,1,50,30,56,48,54,84,Right,Starter,DEN
+P1572,Danilho Doekhi,Union Berlin,DF,2,76,62,70,68,82,20,Right,Starter,NED
+P1573,Leopold Querfeld,Union Berlin,DF,3,78,58,70,68,80,20,Right,Starter,AUT
+P1574,Diogo Leite,Union Berlin,DF,4,76,56,70,68,82,20,Left,Starter,POR
+P1575,Christopher Trimmel,Union Berlin,DF,5,76,66,76,74,78,18,Right,Starter,AUT
+P1576,Rani Khedira,Union Berlin,MF,6,74,68,78,74,80,20,Right,Starter,GER
+P1577,Lucas Tousart,Union Berlin,MF,7,76,70,78,74,78,20,Right,Starter,FRA
+P1578,Janik Haberer,Union Berlin,MF,8,78,72,76,76,72,18,Right,Starter,GER
+P1579,László Bénes,Union Berlin,MF,9,78,76,80,80,64,15,Right,Starter,SVK
+P1580,Andrej Ilić,Union Berlin,FW,10,78,78,66,74,50,15,Right,Starter,SRB
+P1581,Woo-yeong Jeong,Union Berlin,FW,11,84,78,74,82,50,15,Left,Starter,KOR
+P1582,Carl Klaus,Union Berlin,GK,12,48,28,52,46,52,76,Right,Substitute,GER
+P1583,Tom Rothe,Union Berlin,DF,13,80,66,72,74,76,18,Left,Substitute,GER
+P1584,Kevin Vogt,Union Berlin,DF,14,74,58,70,68,80,20,Right,Substitute,GER
+P1585,Aljoscha Kemlein,Union Berlin,MF,15,76,68,76,74,76,20,Right,Substitute,GER
+P1586,András Schäfer,Union Berlin,MF,16,78,72,76,76,74,20,Right,Substitute,HUN
+P1587,Ivan Prtajin,Union Berlin,FW,17,76,76,64,72,50,15,Right,Substitute,CRO
+P1588,Marin Ljubičić,Union Berlin,FW,18,80,78,66,76,48,15,Right,Substitute,CRO
+P1589,Mio Backhaus,Werder Bremen,GK,1,50,30,56,48,54,80,Right,Starter,GER
+P1590,Niklas Stark,Werder Bremen,DF,2,76,60,70,68,82,20,Right,Starter,GER
+P1591,Marco Friedl,Werder Bremen,DF,3,76,60,72,70,80,20,Left,Starter,AUT
+P1592,Amos Pieper,Werder Bremen,DF,4,74,56,68,66,80,20,Right,Starter,GER
+P1593,Felix Agu,Werder Bremen,DF,5,82,64,72,74,76,18,Right,Starter,GER
+P1594,Senne Lynen,Werder Bremen,MF,6,76,68,78,76,80,20,Right,Starter,BEL
+P1595,Jens Stage,Werder Bremen,MF,7,78,74,78,76,78,20,Right,Starter,DEN
+P1596,Romano Schmid,Werder Bremen,MF,8,80,76,82,82,66,15,Right,Starter,AUT
+P1597,Leonardo Bittencourt,Werder Bremen,MF,9,76,74,80,78,68,15,Right,Starter,GER
+P1598,Marvin Ducksch,Werder Bremen,FW,10,78,82,76,78,50,15,Right,Starter,GER
+P1599,Justin Njinmah,Werder Bremen,FW,11,86,78,70,80,48,15,Right,Starter,GER
+P1600,Karl Hein,Werder Bremen,GK,12,48,28,54,46,52,78,Right,Substitute,EST
+P1601,Julián Malatini,Werder Bremen,DF,13,78,58,68,68,78,20,Right,Substitute,ARG
+P1602,Olivier Deman,Werder Bremen,DF,14,80,64,72,74,74,18,Left,Substitute,BEL
+P1603,Skelly Alvero,Werder Bremen,MF,15,78,70,76,76,74,20,Right,Substitute,FRA
+P1604,Patrice Čović,Werder Bremen,MF,16,78,72,76,78,62,15,Right,Substitute,GER
+P1605,Keke Topp,Werder Bremen,FW,17,80,78,66,76,50,15,Right,Substitute,GER
+P1606,Marco Grüll,Werder Bremen,FW,18,82,78,72,80,50,15,Right,Substitute,AUT
+P1607,Kamil Grabara,Wolfsburg,GK,1,52,30,58,50,56,84,Right,Starter,POL
+P1608,Kilian Fischer,Wolfsburg,DF,2,80,60,70,72,78,18,Right,Starter,GER
+P1609,Konstantinos Koulierakis,Wolfsburg,DF,3,78,58,70,68,82,20,Left,Starter,GRE
+P1610,Denis Vavro,Wolfsburg,DF,4,76,60,70,68,82,20,Right,Starter,SVK
+P1611,Joakim Mæhle,Wolfsburg,DF,5,82,66,74,76,78,18,Right,Starter,DEN
+P1612,Maximilian Arnold,Wolfsburg,MF,6,74,76,84,78,78,20,Left,Starter,GER
+P1613,Bence Dárdai,Wolfsburg,MF,7,78,72,78,80,70,18,Right,Starter,GER
+P1614,Lovro Majer,Wolfsburg,MF,8,82,78,82,84,64,15,Right,Starter,CRO
+P1615,Patrick Wimmer,Wolfsburg,MF,9,86,76,76,82,60,15,Right,Starter,AUT
+P1616,Mohamed Amoura,Wolfsburg,FW,10,88,84,74,84,50,15,Right,Starter,ALG
+P1617,Jonas Wind,Wolfsburg,FW,11,80,82,72,78,52,15,Right,Starter,DEN
+P1618,Marius Müller,Wolfsburg,GK,12,48,28,52,46,52,78,Right,Substitute,GER
+P1619,Aaron Zehnter,Wolfsburg,DF,13,78,50,68,70,76,16,Left,Substitute,GER
+P1620,David Odogu,Wolfsburg,DF,14,78,56,66,68,78,20,Right,Substitute,GER
+P1621,Mattias Svanberg,Wolfsburg,MF,15,80,74,78,78,74,20,Right,Substitute,SWE
+P1622,Vinícius Souza,Wolfsburg,MF,16,76,68,76,74,78,20,Right,Substitute,BRA
+P1623,Dženan Pejčinović,Wolfsburg,FW,17,82,78,68,78,48,15,Right,Substitute,GER
+P1624,Christian Eriksen,Wolfsburg,FW,18,76,80,84,84,58,15,Right,Substitute,DEN
+P1701,Yahia Fofana,Angers,GK,1,48,28,56,46,52,82,Right,Starter,CIV
+P1702,Jordan Lefort,Angers,DF,2,76,52,68,66,78,18,Left,Starter,FRA
+P1703,Abdoulaye Bamba,Angers,DF,3,78,50,64,64,76,18,Right,Starter,CIV
+P1704,Emmanuel Biumla,Angers,DF,4,80,54,66,66,78,20,Right,Starter,FRA
+P1705,Florent Hanin,Angers,DF,5,78,56,68,70,74,18,Left,Starter,FRA
+P1706,Himad Abdelli,Angers,MF,6,76,72,80,80,68,18,Right,Starter,ALG
+P1707,Haris Belkebla,Angers,MF,7,74,66,78,74,78,20,Right,Starter,ALG
+P1708,Pierrick Capelle,Angers,MF,8,72,66,74,72,72,18,Right,Starter,FRA
+P1709,Zinedine Ferhat,Angers,MF,9,84,70,76,80,58,15,Right,Starter,ALG
+P1710,Esteban Lepaul,Angers,FW,10,78,80,66,74,46,15,Right,Starter,FRA
+P1711,Sidiki Chérif,Angers,FW,11,86,76,66,78,44,15,Right,Starter,GUI
+P1712,Melvin Zinga,Angers,GK,12,46,26,52,42,50,76,Right,Substitute,FRA
+P1713,Carlens Arcus,Angers,DF,13,82,58,66,70,72,18,Right,Substitute,HAI
+P1714,Marius Courcoul,Angers,DF,14,74,50,64,62,74,20,Right,Substitute,FRA
+P1715,Jean-Eudes Aholou,Angers,MF,15,74,64,74,72,74,18,Right,Substitute,CIV
+P1716,Yassine Belkhdim,Angers,MF,16,76,66,72,74,62,18,Right,Substitute,FRA
+P1717,Farid El Melali,Angers,FW,17,86,74,68,78,42,15,Right,Substitute,ALG
+P1718,Ibrahima Niane,Angers,FW,18,84,76,62,70,42,15,Right,Substitute,SEN
+P1719,Donovan Léon,Auxerre,GK,1,50,30,56,46,54,80,Right,Starter,FRA
+P1720,Clément Akpa,Auxerre,DF,2,80,54,66,66,76,18,Right,Starter,FRA
+P1721,Sinaly Diomandé,Auxerre,DF,3,78,52,64,64,78,20,Right,Starter,CIV
+P1722,Gabriel Osho,Auxerre,DF,4,76,54,66,66,78,20,Right,Starter,NGA
+P1723,Paul Joly,Auxerre,DF,5,80,58,68,70,74,18,Right,Starter,FRA
+P1724,Elisha Owusu,Auxerre,MF,6,76,64,76,74,78,20,Right,Starter,GHA
+P1725,Kévin Danois,Auxerre,MF,7,74,66,76,74,72,18,Right,Starter,FRA
+P1726,Han-Noah Massengo,Auxerre,MF,8,78,66,76,76,72,18,Right,Starter,FRA
+P1727,Rayan Raveloson,Auxerre,MF,9,76,70,74,74,74,18,Right,Starter,MAD
+P1728,Lassine Sinayoko,Auxerre,FW,10,84,78,68,76,46,15,Right,Starter,MLI
+P1729,Gaëtan Perrin,Auxerre,FW,11,84,76,74,80,50,15,Left,Starter,FRA
+P1730,Théo De Percin,Auxerre,GK,12,46,26,52,42,50,76,Right,Substitute,FRA
+P1731,Gideon Mensah,Auxerre,DF,13,82,58,68,70,72,18,Left,Substitute,GHA
+P1732,Saad Agouzoul,Auxerre,DF,14,74,52,64,64,74,20,Left,Substitute,MAR
+P1733,Assane Dioussé,Auxerre,MF,15,74,62,74,72,76,18,Right,Substitute,SEN
+P1734,Eros Maddy,Auxerre,MF,16,80,66,70,76,60,15,Right,Substitute,NED
+P1735,Ado Onaiwu,Auxerre,FW,17,84,76,64,74,44,15,Right,Substitute,JPN
+P1736,Florian Ayé,Auxerre,FW,18,82,74,64,72,44,15,Right,Substitute,FRA
+P1737,Noah Jauny,Brest,GK,1,48,26,52,44,48,75,Right,Starter,IRL
+P1738,Kenny Lala,Brest,DF,2,82,64,72,72,76,18,Right,Starter,FRA
+P1739,Brendan Chardonnet,Brest,DF,3,74,56,68,66,80,20,Right,Starter,FRA
+P1740,Julien Le Cardinal,Brest,DF,4,78,56,68,68,78,20,Right,Starter,FRA
+P1741,Bradley Locko,Brest,DF,5,84,60,70,72,76,18,Left,Starter,FRA
+P1742,Pierre Lees-Melou,Brest,MF,6,76,76,80,78,76,20,Right,Starter,FRA
+P1743,Hugo Magnetti,Brest,MF,7,74,68,78,74,76,20,Right,Starter,FRA
+P1744,Mahdi Camara,Brest,MF,8,78,72,76,76,72,18,Right,Starter,FRA
+P1745,Kamory Doumbia,Brest,MF,9,82,72,74,80,62,15,Right,Starter,MLI
+P1746,Ludovic Ajorque,Brest,FW,10,74,80,66,72,50,15,Right,Starter,FRA
+P1747,Romain Del Castillo,Brest,FW,11,84,78,78,82,52,15,Left,Starter,FRA
+P1748,Grégoire Coudert,Brest,GK,12,46,26,52,42,50,76,Right,Substitute,FRA
+P1749,Massadio Haïdara,Brest,DF,13,82,58,68,70,74,18,Left,Substitute,MLI
+P1750,Luc Zogbé,Brest,DF,14,80,54,66,66,74,18,Right,Substitute,CIV
+P1751,Jonas Martin,Brest,MF,15,72,68,76,74,72,18,Right,Substitute,FRA
+P1752,Edimilson Fernandes,Brest,MF,16,76,70,76,76,70,18,Right,Substitute,SUI
+P1753,Mama Baldé,Brest,FW,17,86,76,66,76,44,15,Right,Substitute,GNB
+P1754,Ibrahim Salah,Brest,FW,18,84,74,68,78,44,15,Right,Substitute,MAR
+P1755,Robin Risser,Lens,GK,1,50,28,56,48,52,79,Right,Starter,FRA
+P1756,Jonathan Gradit,Lens,DF,2,76,54,68,66,80,20,Right,Starter,FRA
+P1757,Facundo Medina,Lens,DF,3,78,58,70,70,82,20,Left,Starter,ARG
+P1758,Samson Baidoo,Lens,DF,4,78,48,66,68,80,16,Right,Starter,AUT
+P1759,Jhoanner Chávez,Lens,DF,5,84,62,70,72,76,18,Left,Starter,ECU
+P1760,Mamadou Sangaré,Lens,MF,6,78,70,76,78,76,18,Right,Starter,MLI
+P1761,Adrien Thomasson,Lens,MF,7,76,72,80,78,70,18,Right,Starter,FRA
+P1762,Andy Diouf,Lens,MF,8,82,72,76,80,72,18,Right,Starter,FRA
+P1763,Angelo Fulgini,Lens,MF,9,80,74,78,80,64,15,Right,Starter,FRA
+P1764,Florian Sotoca,Lens,FW,10,78,78,72,76,52,15,Right,Starter,FRA
+P1765,Wesley Saïd,Lens,FW,11,88,78,68,78,46,15,Right,Starter,FRA
+P1766,Hervé Koffi,Lens,GK,12,48,28,54,44,52,78,Right,Substitute,BFA
+P1767,Malang Sarr,Lens,DF,13,78,54,68,68,78,20,Left,Substitute,FRA
+P1768,Ruben Aguilar,Lens,DF,14,80,60,70,70,76,18,Right,Substitute,FRA
+P1769,Nampalys Mendy,Lens,MF,15,76,64,76,74,78,18,Right,Substitute,SEN
+P1770,Hamzat Ojediran,Lens,MF,16,78,66,72,74,74,18,Right,Substitute,NGA
+P1771,M'Bala Nzola,Lens,FW,17,80,78,66,74,46,15,Right,Substitute,ANG
+P1772,Martín Satriano,Lens,FW,18,80,78,68,74,48,15,Right,Substitute,URU
+P1773,Arthur Desmas,Le Havre,GK,1,50,28,56,46,54,80,Right,Starter,FRA
+P1774,Arouna Sangante,Le Havre,DF,2,80,54,66,66,78,20,Right,Starter,SEN
+P1775,Étienne Youté Kinkoué,Le Havre,DF,3,78,56,68,68,78,20,Right,Starter,FRA
+P1776,Gautier Lloris,Le Havre,DF,4,76,54,68,66,78,20,Right,Starter,FRA
+P1777,Christopher Opéri,Le Havre,DF,5,84,62,70,72,74,18,Left,Starter,CIV
+P1778,Abdoulaye Touré,Le Havre,MF,6,76,68,76,74,78,20,Right,Starter,GUI
+P1779,Daler Kuzyayev,Le Havre,MF,7,76,70,78,76,74,18,Right,Starter,RUS
+P1780,Yassine Kechta,Le Havre,MF,8,78,70,76,78,70,18,Right,Starter,MAR
+P1781,Rassoul Ndiaye,Le Havre,MF,9,76,68,74,74,72,18,Right,Starter,SEN
+P1782,Josué Casimir,Le Havre,FW,10,84,76,70,78,48,15,Right,Starter,FRA
+P1783,Issa Soumaré,Le Havre,FW,11,82,76,66,74,46,15,Right,Starter,SEN
+P1784,Mathieu Gorgelin,Le Havre,GK,12,48,28,54,44,52,78,Right,Substitute,FRA
+P1785,Loïc Nego,Le Havre,DF,13,80,62,70,70,74,18,Right,Substitute,HUN
+P1786,Yanis Zouaoui,Le Havre,DF,14,82,58,68,70,72,18,Left,Substitute,FRA
+P1787,Simon Ebonog,Le Havre,MF,15,76,64,74,74,74,18,Right,Substitute,CMR
+P1788,André Ayew,Le Havre,MF,16,80,78,72,78,50,15,Left,Substitute,GHA
+P1789,Ahmed Hassan,Le Havre,FW,17,78,78,64,72,46,15,Right,Substitute,EGY
+P1790,Antoine Joujou,Le Havre,FW,18,84,74,68,76,44,15,Right,Substitute,FRA
+P1791,Lucas Chevalier,Lille,GK,1,52,30,60,50,56,86,Right,Starter,FRA
+P1792,Thomas Meunier,Lille,DF,2,80,62,74,72,78,18,Right,Starter,BEL
+P1793,Nathan Ngoy,Lille,DF,3,78,46,66,68,80,16,Right,Starter,BEL
+P1794,Alexsandro,Lille,DF,4,78,56,70,68,82,20,Right,Starter,BRA
+P1795,Romain Perraud,Lille,DF,5,80,52,70,72,78,16,Left,Starter,FRA
+P1796,Benjamin André,Lille,MF,6,76,70,78,74,80,20,Right,Starter,FRA
+P1797,Angel Gomes,Lille,MF,7,80,72,82,84,68,15,Right,Starter,ENG
+P1798,Ngal'ayel Mukau,Lille,MF,8,80,72,76,78,74,18,Right,Starter,COD
+P1799,Hákon Haraldsson,Lille,MF,9,84,78,78,82,60,15,Right,Starter,ISL
+P1800,Olivier Giroud,Lille,FW,10,72,84,70,74,52,15,Right,Starter,FRA
+P1801,Matias Fernandez-Pardo,Lille,FW,11,86,80,72,80,48,15,Right,Starter,BEL
+P1802,Vito Mannone,Lille,GK,12,48,28,54,46,52,78,Right,Substitute,ITA
+P1803,Mitchel Bakker,Lille,DF,13,84,64,72,74,76,18,Left,Substitute,NED
+P1804,Aïssa Mandi,Lille,DF,14,76,54,68,66,78,20,Right,Substitute,ALG
+P1805,Ayyoub Bouaddi,Lille,MF,15,78,68,78,78,72,18,Right,Substitute,FRA
+P1806,Ethan Mbappé,Lille,MF,16,80,70,74,78,62,15,Right,Substitute,FRA
+P1807,Osame Sahraoui,Lille,FW,17,88,78,72,82,46,15,Right,Substitute,MAR
+P1808,Chuba Akpom,Lille,FW,18,84,78,68,76,48,15,Right,Substitute,ENG
+P1809,Yvon Mvogo,Lorient,GK,1,50,30,58,48,54,82,Right,Starter,SUI
+P1810,Montassar Talbi,Lorient,DF,2,78,56,68,68,80,20,Right,Starter,TUN
+P1811,Nathaniel Adjei,Lorient,DF,3,80,54,66,66,78,20,Right,Starter,GHA
+P1812,Isaak Touré,Lorient,DF,4,80,56,66,66,78,20,Left,Starter,FRA
+P1813,Formose Mendy,Lorient,DF,5,82,58,68,70,76,18,Right,Starter,SEN
+P1814,Laurent Abergel,Lorient,MF,6,74,66,78,74,78,20,Right,Starter,FRA
+P1815,Arthur Avom,Lorient,MF,7,78,70,76,76,72,18,Right,Starter,CMR
+P1816,Jean-Victor Makengo,Lorient,MF,8,78,68,76,76,72,18,Right,Starter,FRA
+P1817,Théo Le Bris,Lorient,MF,9,80,70,74,76,68,15,Right,Starter,FRA
+P1818,Mohamed Bamba,Lorient,FW,10,86,80,68,78,46,15,Right,Starter,CIV
+P1819,Eli Junior Kroupi,Lorient,FW,11,84,80,70,78,46,15,Right,Starter,FRA
+P1820,Dominique Youfeigane,Lorient,GK,12,46,26,52,42,50,76,Right,Substitute,FRA
+P1821,Igor Silva,Lorient,DF,13,82,60,68,70,74,18,Right,Substitute,BRA
+P1822,Bamo Meïté,Lorient,DF,14,78,54,66,66,76,20,Right,Substitute,CIV
+P1823,Julien Ponceau,Lorient,MF,15,76,70,76,76,68,18,Right,Substitute,FRA
+P1824,Joel Mvuka,Lorient,MF,16,86,72,72,78,58,15,Right,Substitute,NOR
+P1825,Pablo Pagis,Lorient,FW,17,82,76,70,76,46,15,Right,Substitute,FRA
+P1826,Aiyegun Tosin,Lorient,FW,18,86,76,66,76,44,15,Right,Substitute,BEN
+P1827,Mathieu Patouillet,Lyon,GK,1,48,26,54,44,48,76,Right,Starter,FRA
+P1828,Clinton Mata,Lyon,DF,2,80,60,70,70,80,18,Right,Starter,ANG
+P1829,Moussa Niakhaté,Lyon,DF,3,80,56,70,68,82,20,Left,Starter,SEN
+P1830,Nicolás Tagliafico,Lyon,DF,4,80,64,76,76,80,18,Left,Starter,ARG
+P1831,Ainsley Maitland-Niles,Lyon,DF,5,82,66,76,76,78,18,Right,Starter,ENG
+P1832,Tyler Morton,Lyon,MF,6,76,68,80,78,76,18,Right,Starter,ENG
+P1833,Corentin Tolisso,Lyon,MF,7,76,76,82,80,76,20,Right,Starter,FRA
+P1834,Jordan Veretout,Lyon,MF,8,76,74,82,78,76,20,Right,Starter,FRA
+P1835,Tanner Tessmann,Lyon,MF,9,78,72,78,76,74,18,Right,Starter,USA
+P1836,Alexandre Lacazette,Lyon,FW,10,82,88,76,82,52,15,Right,Starter,FRA
+P1837,Malick Fofana,Lyon,FW,11,90,82,74,84,48,15,Right,Starter,BEL
+P1838,Rémy Descamps,Lyon,GK,12,48,28,54,46,52,78,Right,Substitute,FRA
+P1839,Saël Kumbedi,Lyon,DF,13,82,58,68,70,76,18,Right,Substitute,FRA
+P1840,Duje Ćaleta-Car,Lyon,DF,14,78,56,68,66,80,20,Right,Substitute,CRO
+P1841,Mahamadou Diawara,Lyon,MF,15,78,70,76,76,70,18,Right,Substitute,FRA
+P1842,Paul Akouokou,Lyon,MF,16,76,66,74,74,76,18,Right,Substitute,CIV
+P1843,Georges Mikautadze,Lyon,FW,17,82,82,70,78,48,15,Right,Substitute,GEO
+P1844,Enzo Molebe,Lyon,FW,18,84,74,66,76,44,15,Right,Substitute,FRA
+P1845,Gerónimo Rulli,Marseille,GK,1,52,30,60,50,56,84,Right,Starter,ARG
+P1846,Amir Murillo,Marseille,DF,2,84,64,72,72,78,18,Right,Starter,PAN
+P1847,Leonardo Balerdi,Marseille,DF,3,80,56,70,68,82,20,Right,Starter,ARG
+P1848,Derek Cornelius,Marseille,DF,4,78,54,68,66,80,20,Left,Starter,CAN
+P1849,Ulisses Garcia,Marseille,DF,5,82,62,72,72,76,18,Left,Starter,SUI
+P1850,Pierre-Emile Højbjerg,Marseille,MF,6,76,72,82,78,82,20,Right,Starter,DEN
+P1851,Arthur Vermeeren,Marseille,MF,7,78,72,80,80,76,18,Right,Starter,BEL
+P1852,Geoffrey Kondogbia,Marseille,MF,8,78,70,78,76,80,20,Right,Starter,FRA
+P1853,Ismaël Bennacer,Marseille,MF,9,78,72,82,82,76,18,Left,Starter,ALG
+P1854,Mason Greenwood,Marseille,FW,10,88,88,76,86,50,15,Left,Starter,ENG
+P1855,Amine Gouiri,Marseille,FW,11,86,84,74,82,48,15,Right,Starter,ALG
+P1856,Jeffrey de Lange,Marseille,GK,12,48,28,54,46,52,78,Right,Substitute,NED
+P1857,Pol Lirola,Marseille,DF,13,80,64,72,72,76,18,Right,Substitute,ESP
+P1858,Quentin Merlin,Marseille,DF,14,82,64,74,74,74,18,Left,Substitute,FRA
+P1859,Valentin Rongier,Marseille,MF,15,76,70,80,76,78,20,Right,Substitute,FRA
+P1860,Bilal Nadir,Marseille,MF,16,78,70,76,78,68,15,Right,Substitute,MAR
+P1861,Neal Maupay,Marseille,FW,17,80,80,70,76,50,15,Right,Substitute,FRA
+P1862,Faris Moumbagna,Marseille,FW,18,82,78,66,74,48,15,Right,Substitute,CMR
+P1863,Alexandre Oukidja,Metz,GK,1,50,30,56,46,54,80,Right,Starter,ALG
+P1864,Matthieu Udol,Metz,DF,2,80,62,70,70,76,18,Left,Starter,FRA
+P1865,Ismaël Traoré,Metz,DF,3,76,56,68,66,80,20,Right,Starter,CIV
+P1866,Sadibou Sané,Metz,DF,4,78,54,66,66,78,20,Right,Starter,SEN
+P1867,Koffi Kouao,Metz,DF,5,82,58,68,70,76,18,Right,Starter,CIV
+P1868,Benjamin Stambouli,Metz,MF,6,74,66,76,74,78,20,Right,Starter,FRA
+P1869,Danley Jean Jacques,Metz,MF,7,76,68,76,74,76,18,Right,Starter,HAI
+P1870,Kevin Van Den Kerkhof,Metz,MF,8,80,68,74,74,72,18,Right,Starter,ALG
+P1871,Joseph N'Duquidi,Metz,MF,9,76,66,74,74,72,18,Right,Starter,FRA
+P1872,Cheikh Sabaly,Metz,FW,10,84,78,68,76,46,15,Right,Starter,SEN
+P1873,Joel Asoro,Metz,FW,11,86,76,68,78,44,15,Right,Starter,SWE
+P1874,Guillaume Dietsch,Metz,GK,12,46,26,52,42,50,76,Right,Substitute,FRA
+P1875,Fali Candé,Metz,DF,13,80,56,68,68,76,18,Left,Substitute,GNB
+P1876,Maxime Colin,Metz,DF,14,78,60,70,70,74,18,Right,Substitute,FRA
+P1877,Alpha Touré,Metz,MF,15,76,66,74,74,74,18,Right,Substitute,SEN
+P1878,Ablie Jallow,Metz,MF,16,80,70,72,76,62,15,Right,Substitute,GAM
+P1879,Papa Amadou Diallo,Metz,FW,17,84,76,66,76,44,15,Right,Substitute,SEN
+P1880,Simon Elisor,Metz,FW,18,78,76,66,70,48,15,Right,Substitute,FRA
+P1881,Philipp Köhn,Monaco,GK,1,52,30,60,50,56,82,Right,Starter,SUI
+P1882,Vanderson,Monaco,DF,2,86,66,74,76,80,18,Right,Starter,BRA
+P1883,Thilo Kehrer,Monaco,DF,3,80,58,70,68,84,20,Right,Starter,GER
+P1884,Wilfried Singo,Monaco,DF,4,84,60,68,70,82,20,Right,Starter,CIV
+P1885,Caio Henrique,Monaco,DF,5,82,64,78,76,78,18,Left,Starter,BRA
+P1886,Denis Zakaria,Monaco,MF,6,78,74,80,78,82,20,Right,Starter,SUI
+P1887,Lamine Camara,Monaco,MF,7,80,72,78,78,78,20,Right,Starter,SEN
+P1888,Maghnes Akliouche,Monaco,MF,8,86,82,82,86,60,15,Left,Starter,FRA
+P1889,Aleksandr Golovin,Monaco,MF,9,84,80,84,86,64,15,Right,Starter,RUS
+P1890,Folarin Balogun,Monaco,FW,10,88,86,72,82,48,15,Right,Starter,USA
+P1891,Breel Embolo,Monaco,FW,11,86,84,72,80,52,15,Right,Starter,SUI
+P1892,Radosław Majecki,Monaco,GK,12,50,28,56,46,52,80,Right,Substitute,POL
+P1893,Christian Mawissa,Monaco,DF,13,80,56,68,68,78,20,Left,Substitute,FRA
+P1894,Jordan Teze,Monaco,DF,14,80,60,70,70,78,18,Right,Substitute,NED
+P1895,Takumi Minamino,Monaco,MF,15,84,78,76,82,58,15,Left,Substitute,JPN
+P1896,Soungoutou Magassa,Monaco,MF,16,78,68,76,76,76,18,Right,Substitute,FRA
+P1897,George Ilenikhena,Monaco,FW,17,86,80,68,78,46,15,Right,Substitute,FRA
+P1898,Mika Biereth,Monaco,FW,18,84,82,68,76,48,15,Right,Substitute,DEN
+P1899,Anthony Lopes,Nantes,GK,1,52,30,60,50,56,82,Right,Starter,POR
+P1900,Nicolas Pallois,Nantes,DF,2,74,56,68,66,80,20,Right,Starter,FRA
+P1901,Jean-Charles Castelletto,Nantes,DF,3,78,56,68,66,80,20,Right,Starter,CMR
+P1902,Kelvin Amian,Nantes,DF,4,80,60,70,70,78,18,Right,Starter,FRA
+P1903,Fabien Centonze,Nantes,DF,5,80,62,70,70,76,18,Right,Starter,FRA
+P1904,Douglas Augusto,Nantes,MF,6,76,70,78,76,78,20,Right,Starter,BRA
+P1905,Pedro Chirivella,Nantes,MF,7,74,66,80,76,76,20,Right,Starter,ESP
+P1906,Johann Lepenant,Nantes,MF,8,76,68,78,76,76,20,Right,Starter,FRA
+P1907,Florent Mollet,Nantes,MF,9,76,72,80,78,64,15,Right,Starter,FRA
+P1908,Matthis Abline,Nantes,FW,10,84,80,70,78,48,15,Right,Starter,FRA
+P1909,Mostafa Mohamed,Nantes,FW,11,80,80,68,74,50,15,Right,Starter,EGY
+P1910,Alban Lafont,Nantes,GK,12,50,28,56,46,54,80,Right,Substitute,FRA
+P1911,Nicolas Cozza,Nantes,DF,13,78,60,70,70,76,18,Left,Substitute,FRA
+P1912,Marcus Coco,Nantes,DF,14,82,64,70,72,72,18,Right,Substitute,FRA
+P1913,Louis Leroux,Nantes,MF,15,76,68,76,76,68,18,Right,Substitute,FRA
+P1914,Sorba Thomas,Nantes,MF,16,82,72,78,78,60,15,Right,Substitute,WAL
+P1915,Tino Kadewere,Nantes,FW,17,82,76,68,76,46,15,Right,Substitute,ZIM
+P1916,Ignatius Ganago,Nantes,FW,18,84,76,66,74,46,15,Right,Substitute,CMR
+P1917,Marcin Bułka,Nice,GK,1,52,30,60,50,56,84,Right,Starter,POL
+P1918,Jonathan Clauss,Nice,DF,2,84,70,78,78,76,18,Right,Starter,FRA
+P1919,Dante,Nice,DF,3,72,56,70,68,82,20,Left,Starter,BRA
+P1920,Youssouf Ndayishimiye,Nice,DF,4,78,58,68,68,80,20,Right,Starter,BDI
+P1921,Melvin Bard,Nice,DF,5,84,64,74,74,76,18,Left,Starter,FRA
+P1922,Pablo Rosario,Nice,MF,6,76,70,78,76,78,20,Right,Starter,NED
+P1923,Hicham Boudaoui,Nice,MF,7,78,72,78,78,74,18,Right,Starter,ALG
+P1924,Tom Louchet,Nice,MF,8,76,70,76,76,72,18,Right,Starter,FRA
+P1925,Sofiane Diop,Nice,MF,9,84,78,78,82,60,15,Right,Starter,FRA
+P1926,Gaëtan Laborde,Nice,FW,10,80,82,72,76,52,15,Right,Starter,FRA
+P1927,Evann Guessand,Nice,FW,11,86,82,72,80,48,15,Right,Starter,CIV
+P1928,Maxime Dupé,Nice,GK,12,48,28,54,46,52,78,Right,Substitute,FRA
+P1929,Antoine Mendy,Nice,DF,13,80,58,68,68,76,18,Right,Substitute,FRA
+P1930,Moïse Bombito,Nice,DF,14,82,56,68,68,80,20,Right,Substitute,CAN
+P1931,Tanguy Ndombele,Nice,MF,15,76,72,78,80,70,18,Right,Substitute,FRA
+P1932,Charles Vanhoutte,Nice,MF,16,76,68,78,76,74,18,Right,Substitute,BEL
+P1933,Jérémie Boga,Nice,FW,17,88,80,74,84,46,15,Right,Substitute,CIV
+P1934,Mohamed-Ali Cho,Nice,FW,18,86,76,68,80,46,15,Right,Substitute,FRA
+P1935,Kevin Trapp,Paris FC,GK,1,52,30,62,50,56,84,Right,Starter,GER
+P1936,Samir Chergui,Paris FC,DF,2,76,54,66,66,78,20,Right,Starter,FRA
+P1937,Timothée Kolodziejczak,Paris FC,DF,3,76,56,68,66,78,20,Left,Starter,FRA
+P1938,Moustapha Mbow,Paris FC,DF,4,80,54,66,66,78,20,Right,Starter,SEN
+P1939,Tuomas Ollila,Paris FC,DF,5,82,60,70,70,74,18,Left,Starter,FIN
+P1940,Ilan Kebbal,Paris FC,MF,6,82,76,80,82,60,15,Left,Starter,ALG
+P1941,Vincent Marchetti,Paris FC,MF,7,76,70,78,76,74,20,Right,Starter,FRA
+P1942,Maxime Lopez,Paris FC,MF,8,76,70,80,78,70,18,Right,Starter,FRA
+P1943,Adama Camara,Paris FC,MF,9,78,70,76,76,72,18,Right,Starter,FRA
+P1944,Jean-Philippe Krasso,Paris FC,FW,10,82,80,70,76,48,15,Right,Starter,CIV
+P1945,Moses Simon,Paris FC,FW,11,88,80,72,82,48,15,Right,Starter,NGA
+P1946,Obed Nkambadio,Paris FC,GK,12,48,28,54,46,52,78,Right,Substitute,FRA
+P1947,Sofiane Alakouch,Paris FC,DF,13,80,60,68,70,74,18,Right,Substitute,MAR
+P1948,Nhoa Sangui,Paris FC,DF,14,82,58,68,70,74,18,Left,Substitute,FRA
+P1949,Lohann Doucet,Paris FC,MF,15,76,68,76,74,72,18,Right,Substitute,FRA
+P1950,Julien Lopez,Paris FC,MF,16,76,70,76,76,66,18,Right,Substitute,FRA
+P1951,Alimami Gory,Paris FC,FW,17,84,76,68,78,44,15,Right,Substitute,FRA
+P1952,Willem Geubbels,Paris FC,FW,18,84,78,68,76,46,15,Right,Substitute,FRA
+P1953,Renato Marin,Paris Saint-Germain,GK,1,50,26,56,46,50,78,Right,Starter,ITA
+P1954,Achraf Hakimi,Paris Saint-Germain,DF,2,94,76,80,84,82,18,Right,Starter,MAR
+P1955,Marquinhos,Paris Saint-Germain,DF,3,80,60,74,72,88,20,Right,Starter,BRA
+P1956,Willian Pacho,Paris Saint-Germain,DF,4,82,56,70,70,86,20,Left,Starter,ECU
+P1957,Nuno Mendes,Paris Saint-Germain,DF,5,92,70,78,84,82,18,Left,Starter,POR
+P1958,Vitinha,Paris Saint-Germain,MF,6,82,78,90,88,76,20,Right,Starter,POR
+P1959,João Neves,Paris Saint-Germain,MF,7,82,76,86,84,80,20,Right,Starter,POR
+P1960,Fabián Ruiz,Paris Saint-Germain,MF,8,78,80,88,84,76,20,Left,Starter,ESP
+P1961,Warren Zaïre-Emery,Paris Saint-Germain,MF,9,84,78,84,84,80,20,Right,Starter,FRA
+P1962,Ousmane Dembélé,Paris Saint-Germain,FW,10,92,88,84,90,52,15,Right,Starter,FRA
+P1963,Khvicha Kvaratskhelia,Paris Saint-Germain,FW,11,90,86,82,90,50,15,Right,Starter,GEO
+P1964,Matvey Safonov,Paris Saint-Germain,GK,12,50,28,56,46,54,80,Right,Substitute,RUS
+P1965,Lucas Beraldo,Paris Saint-Germain,DF,13,80,56,70,70,82,20,Left,Substitute,BRA
+P1966,Lucas Hernandez,Paris Saint-Germain,DF,14,82,62,74,72,80,20,Left,Substitute,FRA
+P1967,Lee Kang-in,Paris Saint-Germain,MF,15,84,78,82,86,62,15,Left,Substitute,KOR
+P1968,Senny Mayulu,Paris Saint-Germain,MF,16,80,74,78,80,68,18,Right,Substitute,FRA
+P1969,Désiré Doué,Paris Saint-Germain,FW,17,90,84,80,88,48,15,Right,Substitute,FRA
+P1970,Bradley Barcola,Paris Saint-Germain,FW,18,92,84,76,86,46,15,Right,Substitute,FRA
+P1971,Brice Samba,Rennes,GK,1,52,30,60,50,56,84,Right,Starter,FRA
+P1972,Hans Hateboer,Rennes,DF,2,82,64,72,72,78,18,Right,Starter,NED
+P1973,Lilian Brassier,Rennes,DF,3,80,56,68,68,82,20,Left,Starter,FRA
+P1974,Alidu Seidu,Rennes,DF,4,84,56,68,68,80,20,Right,Starter,GHA
+P1975,Anthony Rouault,Rennes,DF,5,76,48,66,66,80,16,Right,Starter,FRA
+P1976,Baptiste Santamaria,Rennes,MF,6,76,70,78,74,80,20,Right,Starter,FRA
+P1977,Azor Matusiwa,Rennes,MF,7,76,68,78,76,80,20,Right,Starter,NED
+P1978,Ludovic Blas,Rennes,MF,8,82,78,78,82,62,15,Left,Starter,FRA
+P1979,Seko Fofana,Rennes,MF,9,80,78,78,80,74,18,Right,Starter,CIV
+P1980,Arnaud Kalimuendo,Rennes,FW,10,86,84,72,80,48,15,Right,Starter,FRA
+P1981,Musa Al-Taamari,Rennes,FW,11,88,80,74,82,48,15,Left,Starter,JOR
+P1982,Steve Mandanda,Rennes,GK,12,50,30,58,48,54,80,Right,Substitute,FRA
+P1983,Przemysław Frankowski,Rennes,DF,13,82,62,74,76,76,18,Right,Substitute,POL
+P1984,Lorenz Assignon,Rennes,DF,14,82,62,70,72,76,18,Right,Substitute,FRA
+P1985,Glen Kamara,Rennes,MF,15,76,68,78,76,76,20,Right,Substitute,FIN
+P1986,Djaoui Cissé,Rennes,MF,16,78,70,76,78,70,18,Right,Substitute,FRA
+P1987,Carlos Andrés Gómez,Rennes,FW,17,88,78,70,80,44,15,Right,Substitute,COL
+P1988,Mohamed Kader Meïté,Rennes,FW,18,80,76,66,76,46,15,Right,Substitute,FRA
+P1989,Mike Penders,Strasbourg,GK,1,50,26,58,48,52,80,Right,Starter,BEL
+P1990,Guéla Doué,Strasbourg,DF,2,84,62,72,72,78,18,Right,Starter,CIV
+P1991,Ismaël Doukouré,Strasbourg,DF,3,78,56,68,68,80,20,Right,Starter,FRA
+P1992,Mamadou Sarr,Strasbourg,DF,4,80,56,68,68,80,20,Right,Starter,SEN
+P1993,Andrew Omobamidele,Strasbourg,DF,5,80,54,66,66,80,20,Right,Starter,IRL
+P1994,Kendry Páez,Strasbourg,MF,6,82,72,78,84,60,15,Right,Starter,ECU
+P1995,Valentin Barco,Strasbourg,MF,7,82,70,78,80,72,18,Left,Starter,ARG
+P1996,Félix Lemaréchal,Strasbourg,MF,8,76,72,78,78,70,18,Right,Starter,FRA
+P1997,Sebastian Nanasi,Strasbourg,MF,9,84,76,78,82,62,15,Right,Starter,SWE
+P1998,Emanuel Emegha,Strasbourg,FW,10,86,82,70,78,48,15,Right,Starter,NED
+P1999,Dilane Bakwa,Strasbourg,FW,11,88,80,72,82,48,15,Left,Starter,FRA
+P2000,Karl-Johan Johnsson,Strasbourg,GK,12,48,28,54,46,52,78,Right,Substitute,SWE
+P2001,Saïdou Sow,Strasbourg,DF,13,78,54,66,66,78,20,Right,Substitute,GUI
+P2002,Abakar Sylla,Strasbourg,DF,14,80,56,66,66,78,20,Left,Substitute,CIV
+P2003,Sam Amo-Ameyaw,Strasbourg,MF,15,82,72,74,80,60,15,Right,Substitute,ENG
+P2004,Jessy Deminguet,Strasbourg,MF,16,76,68,76,74,72,18,Right,Substitute,FRA
+P2005,Joaquin Panichelli,Strasbourg,FW,17,82,80,68,76,48,15,Right,Substitute,ARG
+P2006,Diego Moreira,Strasbourg,FW,18,86,76,70,80,46,15,Right,Substitute,POR
+P2007,Guillaume Restes,Toulouse,GK,1,52,30,60,50,56,82,Right,Starter,FRA
+P2008,Gabriel Suazo,Toulouse,DF,2,82,62,72,72,76,18,Left,Starter,CHI
+P2009,Rasmus Nicolaisen,Toulouse,DF,3,78,56,68,68,80,20,Right,Starter,DEN
+P2010,Mark McKenzie,Toulouse,DF,4,80,56,68,68,80,20,Right,Starter,USA
+P2011,Charlie Cresswell,Toulouse,DF,5,78,56,68,66,80,20,Right,Starter,ENG
+P2012,Vincent Sierro,Toulouse,MF,6,76,74,80,78,76,20,Right,Starter,SUI
+P2013,Cristian Cásseres Jr,Toulouse,MF,7,78,70,78,76,76,18,Right,Starter,VEN
+P2014,Abu Francis,Toulouse,MF,8,80,70,76,76,74,18,Right,Starter,GHA
+P2015,Aron Dønnum,Toulouse,MF,9,84,74,76,80,62,15,Right,Starter,NOR
+P2016,Zakaria Aboukhlal,Toulouse,FW,10,86,80,70,80,46,15,Left,Starter,MAR
+P2017,Frank Magri,Toulouse,FW,11,82,80,68,74,50,15,Right,Starter,CMR
+P2018,Kjetil Haug,Toulouse,GK,12,48,28,54,46,52,78,Right,Substitute,NOR
+P2019,Djibril Sidibé,Toulouse,DF,13,80,62,70,70,76,18,Right,Substitute,FRA
+P2020,Warren Kamanzi,Toulouse,DF,14,78,48,66,68,76,16,Right,Substitute,NOR
+P2021,Mario Sauer,Toulouse,MF,15,78,70,76,78,66,18,Right,Substitute,SVK
+P2022,Noah Edjouma,Toulouse,MF,16,76,68,74,76,68,18,Right,Substitute,FRA
+P2023,Yan Gboho,Toulouse,FW,17,84,76,70,78,46,15,Right,Substitute,FRA
+P2024,Joshua King,Toulouse,FW,18,80,80,72,76,50,15,Right,Substitute,NOR
+P2101,Aymeric Laporte,Athletic Club,DF,3,78,48,68,68,84,22,Right,Starter,ESP
+P2102,Nicolás Otamendi,Benfica,DF,4,78,48,68,68,84,22,Right,Starter,ARG
+P2103,Rodrigo De Paul,Inter Miami,MF,6,80,72,84,82,68,18,Right,Starter,ARG
+P2104,Lionel Messi,Inter Miami,FW,10,86,86,72,84,42,14,Left,Starter,ARG
+P2105,Gonzalo Montiel,River Plate,DF,13,72,42,62,62,78,20,Right,Substitute,ARG
+P2106,Leandro Paredes,Boca Juniors,MF,15,74,62,76,74,64,16,Right,Substitute,ARG
+P2107,Ángel Correa,Tigres UANL,FW,18,80,78,66,78,38,12,Right,Substitute,ARG
+P2108,Theo Hernandez,Al-Hilal,DF,5,78,48,68,68,84,22,Left,Starter,FRA
+P2109,Marcus Rashford,Barcelona,FW,18,86,86,72,84,42,14,Right,Substitute,ENG
+P2110,Carlos Augusto,Inter,DF,5,72,42,62,62,78,20,Left,Starter,BRA
+P2111,Gerson,Zenit Saint Petersburg,MF,9,74,62,76,74,64,16,Right,Starter,BRA
+P2112,Ederson Moraes,Fenerbahçe,GK,12,48,25,58,48,58,88,Right,Substitute,BRA
+P2113,Endrick,Lyon,FW,18,80,78,66,78,38,12,Left,Substitute,BRA
+P2114,Diogo Costa,Porto,GK,1,48,25,58,48,58,88,Right,Starter,POR
+P2115,Diogo Dalot,Manchester United,DF,2,72,42,62,62,78,20,Right,Starter,POR
+P2116,Gonçalo Inácio,Sporting CP,DF,4,72,42,62,62,78,20,Left,Starter,POR
+P2117,Cristiano Ronaldo,Al-Nassr,FW,10,86,86,72,84,42,14,Right,Starter,POR
+P2118,João Cancelo,Al-Hilal,DF,13,78,48,68,68,84,22,Right,Substitute,POR
+P2119,António Silva,Benfica,DF,14,72,42,62,62,78,20,Right,Substitute,POR
+P2120,Rúben Neves,Al-Hilal,MF,16,74,62,76,74,64,16,Right,Substitute,POR
+P2121,João Félix,Al-Nassr,FW,17,80,78,66,78,38,12,Right,Substitute,POR
+P2122,Gonçalo Ramos,Paris Saint-Germain,FW,18,80,78,66,78,38,12,Right,Substitute,POR
+P2123,Memphis Depay,Corinthians,FW,11,86,86,72,84,42,14,Right,Starter,NED
+P2124,Quinten Timber,Feyenoord,MF,16,74,62,76,74,64,16,Right,Substitute,NED
+P2125,Wout Faes,Monaco,DF,3,72,42,62,62,78,20,Right,Starter,BEL
+P2126,Zeno Debast,Sporting CP,DF,4,72,42,62,62,78,20,Right,Starter,BEL
+P2127,Hans Vanaken,Club Brugge,MF,9,74,62,76,74,64,16,Right,Starter,BEL
+P2128,Koen Casteels,Al-Qadsiah,GK,12,45,22,52,44,52,78,Right,Substitute,BEL
+P2129,Orel Mangala,Lyon,MF,16,74,62,76,74,64,16,Right,Substitute,BEL
+P2130,Marc-André ter Stegen,Barcelona,GK,1,48,25,58,48,58,88,Right,Starter,GER
+P2131,İlkay Gündoğan,Galatasaray,MF,9,80,72,84,82,68,18,Right,Starter,GER
+P2132,Leroy Sané,Galatasaray,FW,11,86,86,72,84,42,14,Right,Starter,GER
+P2133,Serge Gnabry,Bayern Munich,FW,17,80,78,66,78,38,12,Right,Substitute,GER
+P2134,Kai Havertz,Arsenal,FW,18,80,78,66,78,38,12,Left,Substitute,GER
+P2135,Dominik Livaković,Girona,GK,1,45,22,52,44,52,78,Right,Starter,CRO
+P2136,Josip Šutalo,Ajax,DF,3,72,42,62,62,78,20,Right,Starter,CRO
+P2137,Borna Sosa,Crystal Palace,DF,5,72,42,62,62,78,20,Left,Starter,CRO
+P2138,Mateo Kovačić,Manchester City,MF,7,74,62,76,74,64,16,Right,Starter,CRO
+P2139,Ivan Perišić,PSV Eindhoven,FW,11,86,86,72,84,42,14,Right,Starter,CRO
+P2140,Dominik Kotarski,FC Copenhagen,GK,12,45,22,52,44,52,78,Right,Substitute,CRO
+P2141,Martin Erlić,FC Midtjylland,DF,14,72,42,62,62,78,20,Right,Substitute,CRO
+P2142,Bruno Petković,Dinamo Zagreb,FW,18,80,78,66,78,38,12,Right,Substitute,CRO
+P2143,Yassine Bounou,Al-Hilal,GK,1,48,25,58,48,58,88,Right,Starter,MAR
+P2144,Sofyan Amrabat,Real Betis,MF,6,74,62,76,74,64,16,Right,Starter,MAR
+P2145,Azzedine Ounahi,Girona,MF,7,74,62,76,74,64,16,Right,Starter,MAR
+P2146,Bilal El Khannouss,VfB Stuttgart,MF,8,74,62,76,74,64,16,Right,Starter,MAR
+P2147,Ismael Saibari,PSV Eindhoven,MF,9,74,62,76,74,64,16,Right,Starter,MAR
+P2148,Youssef En-Nesyri,Fenerbahçe,FW,11,86,86,72,84,42,14,Right,Starter,MAR
+P2149,Munir Mohamedi,RS Berkane,GK,12,45,22,52,44,52,78,Right,Substitute,MAR
+P2150,Romain Saïss,Al-Sadd,DF,13,72,42,62,62,78,20,Right,Substitute,MAR
+P2151,Jawad El Yamiq,Al-Wehda,DF,14,72,42,62,62,78,20,Right,Substitute,MAR
+P2152,Eliesse Ben Seghir,Bayer Leverkusen,MF,15,74,62,76,74,64,16,Right,Substitute,MAR
+P2153,Selim Amallah,Valencia,MF,16,74,62,76,74,64,16,Right,Substitute,MAR
+P2154,Soufiane Rahimi,Al Ain,FW,17,80,78,66,78,38,12,Right,Substitute,MAR
+P2155,Federico Chiesa,Liverpool,FW,10,80,78,66,78,38,12,Right,Starter,ITA
+P2156,Mateo Retegui,Al-Qadsiah,FW,11,80,78,66,78,38,12,Right,Starter,ITA
+P2157,Giacomo Raspadori,Atlético Madrid,FW,17,80,78,66,78,38,12,Right,Substitute,ITA
+P2158,Camilo Vargas,Atlas,GK,1,45,22,52,44,52,78,Right,Starter,COL
+P2159,Davinson Sánchez,Galatasaray,DF,3,72,42,62,62,78,20,Right,Starter,COL
+P2160,Richard Ríos,Benfica,MF,7,74,62,76,74,64,16,Right,Starter,COL
+P2161,James Rodríguez,León,MF,8,80,72,84,82,68,18,Right,Starter,COL
+P2162,Jorge Carrascal,Flamengo,MF,9,74,62,76,74,64,16,Right,Starter,COL
+P2163,Jhon Durán,Fenerbahçe,FW,11,80,78,66,78,38,12,Right,Starter,COL
+P2164,Álvaro Montero,Millonarios,GK,12,45,22,52,44,52,78,Right,Substitute,COL
+P2165,Santiago Arias,Bahia,DF,13,72,42,62,62,78,20,Right,Substitute,COL
+P2166,Kevin Castaño,River Plate,MF,15,74,62,76,74,64,16,Right,Substitute,COL
+P2167,Gustavo Puerta,Hull City,MF,16,74,62,76,74,64,16,Right,Substitute,COL
+P2168,Rafael Santos Borré,Internacional,FW,17,80,78,66,78,38,12,Right,Substitute,COL
+P2169,Luis Javier Suárez,Sporting CP,FW,18,80,78,66,78,38,12,Right,Substitute,COL
+P2170,Matt Turner,Lyon,GK,1,45,22,52,44,52,78,Right,Starter,USA
+P2171,Sergiño Dest,PSV Eindhoven,DF,2,72,42,62,62,78,20,Right,Starter,USA
+P2172,Tim Ream,Charlotte FC,DF,4,72,42,62,62,78,20,Right,Starter,USA
+P2173,Yunus Musah,Atalanta,MF,8,74,62,76,74,64,16,Right,Starter,USA
+P2174,Gio Reyna,Borussia Mönchengladbach,MF,9,74,62,76,74,64,16,Right,Starter,USA
+P2175,Zack Steffen,Colorado Rapids,GK,12,45,22,52,44,52,78,Right,Substitute,USA
+P2176,Miles Robinson,FC Cincinnati,DF,14,72,42,62,62,78,20,Right,Substitute,USA
+P2177,Ricardo Pepi,PSV Eindhoven,FW,17,80,78,66,78,38,12,Right,Substitute,USA
+P2178,Timothy Weah,Marseille,FW,18,80,78,66,78,38,12,Right,Substitute,USA
+P2179,Luis Malagón,Club América,GK,1,45,22,52,44,52,78,Right,Starter,MEX
+P2180,Jorge Sánchez,Cruz Azul,DF,2,72,42,62,62,78,20,Right,Starter,MEX
+P2181,César Montes,Lokomotiv Moscow,DF,3,72,42,62,62,78,20,Right,Starter,MEX
+P2182,Jesús Gallardo,Toluca,DF,5,72,42,62,62,78,20,Left,Starter,MEX
+P2183,Edson Álvarez,Fenerbahçe,MF,6,74,62,76,74,64,16,Right,Starter,MEX
+P2184,Luis Chávez,Dynamo Moscow,MF,7,74,62,76,74,64,16,Left,Starter,MEX
+P2185,Orbelín Pineda,AEK Athens,MF,8,74,62,76,74,64,16,Right,Starter,MEX
+P2186,Erick Sánchez,Club América,MF,9,74,62,76,74,64,16,Right,Starter,MEX
+P2187,Hirving Lozano,San Diego FC,FW,10,80,78,66,78,38,12,Right,Starter,MEX
+P2188,Guillermo Ochoa,AEL Limassol,GK,12,48,25,58,48,58,88,Right,Substitute,MEX
+P2189,Julián Araujo,Celtic,DF,13,72,42,62,62,78,20,Right,Substitute,MEX
+P2190,Israel Reyes,Club América,DF,14,72,42,62,62,78,20,Right,Substitute,MEX
+P2191,Marcel Ruiz,Toluca,MF,15,74,62,76,74,64,16,Right,Substitute,MEX
+P2192,Carlos Rodríguez,Cruz Azul,MF,16,74,62,76,74,64,16,Right,Substitute,MEX
+P2193,César Huerta,Anderlecht,FW,18,80,78,66,78,38,12,Right,Substitute,MEX
+P2194,Sergio Rochet,Internacional,GK,1,45,22,52,44,52,78,Right,Starter,URU
+P2195,Guillermo Varela,Flamengo,DF,2,72,42,62,62,78,20,Right,Starter,URU
+P2196,Giorgian de Arrascaeta,Flamengo,MF,9,74,62,76,74,64,16,Right,Starter,URU
+P2197,Darwin Núñez,Al-Hilal,FW,10,86,86,72,84,42,14,Right,Starter,URU
+P2198,Luis Suárez,Inter Miami,FW,11,86,86,72,84,42,14,Right,Starter,URU
+P2199,Santiago Mele,Monterrey,GK,12,45,22,52,44,52,78,Right,Substitute,URU
+P2200,Sebastián Cáceres,Club América,DF,13,72,42,62,62,78,20,Right,Substitute,URU
+P2201,Nicolás Marichal,Dynamo Moscow,DF,14,72,42,62,62,78,20,Right,Substitute,URU
+P2202,Nahitan Nández,Al-Qadsiah,MF,15,74,62,76,74,64,16,Right,Substitute,URU
+P2203,Facundo Pellistri,Panathinaikos,MF,16,74,62,76,74,64,16,Right,Substitute,URU
+P2204,Facundo Torres,Palmeiras,FW,17,80,78,66,78,38,12,Right,Substitute,URU
+P2205,Cristian Olivera,Grêmio,FW,18,80,78,66,78,38,12,Right,Substitute,URU
+P2206,Manuel Akanji,Inter,DF,2,72,42,62,62,78,20,Right,Starter,SUI
+P2207,Silvan Widmer,Mainz 05,DF,5,72,42,62,62,78,20,Right,Starter,SUI
+P2208,Fabian Rieder,Augsburg,MF,9,74,62,76,74,64,16,Right,Starter,SUI
+P2209,Cédric Zesiger,Augsburg,DF,14,72,42,62,62,78,20,Right,Substitute,SUI
+P2210,Xherdan Shaqiri,FC Basel,MF,16,80,72,84,82,68,18,Right,Substitute,SUI
+P2211,Zeki Amdouni,Benfica,FW,17,80,78,66,78,38,12,Right,Substitute,SUI
+P2212,Koki Machida,Union Saint-Gilloise,DF,2,72,42,62,62,78,20,Right,Starter,JPN
+P2213,Ko Itakura,Ajax,DF,3,72,42,62,62,78,20,Right,Starter,JPN
+P2214,Yuto Nagatomo,FC Tokyo,DF,4,72,42,62,62,78,20,Left,Starter,JPN
+P2215,Hiroki Ito,Bayern Munich,DF,5,72,42,62,62,78,20,Left,Starter,JPN
+P2216,Hidemasa Morita,Sporting CP,MF,7,74,62,76,74,64,16,Right,Starter,JPN
+P2217,Takefusa Kubo,Real Sociedad,MF,9,80,72,84,82,68,18,Left,Starter,JPN
+P2218,Ayase Ueda,Feyenoord,FW,11,80,78,66,78,38,12,Right,Starter,JPN
+P2219,Keisuke Osako,Sanfrecce Hiroshima,GK,12,45,22,52,44,52,78,Right,Substitute,JPN
+P2220,Yukinari Sugawara,Werder Bremen,DF,13,72,42,62,62,78,20,Right,Substitute,JPN
+P2221,Shogo Taniguchi,Sint-Truiden,DF,14,72,42,62,62,78,20,Right,Substitute,JPN
+P2222,Kyogo Furuhashi,Birmingham City,FW,17,80,78,66,78,38,12,Right,Substitute,JPN
+P2223,Édouard Mendy,Al-Ahli,GK,1,48,25,58,48,58,88,Right,Starter,SEN
+P2224,Kalidou Koulibaly,Al-Hilal,DF,2,78,48,68,68,84,22,Right,Starter,SEN
+P2225,Abdoulaye Seck,Maccabi Haifa,DF,4,72,42,62,62,78,20,Right,Starter,SEN
+P2226,Ismail Jakobs,Galatasaray,DF,5,72,42,62,62,78,20,Left,Starter,SEN
+P2227,Sadio Mané,Al-Nassr,FW,10,86,86,72,84,42,14,Right,Starter,SEN
+P2228,Mory Diaw,Le Havre,GK,12,45,22,52,44,52,78,Right,Substitute,SEN
+P2229,Abdou Diallo,Al-Arabi,DF,14,72,42,62,62,78,20,Left,Substitute,SEN
+P2230,Alireza Beiranvand,Tractor SC,GK,1,45,22,52,44,52,78,Right,Starter,IRN
+P2231,Milad Mohammadi,Persepolis,DF,2,72,42,62,62,78,20,Left,Starter,IRN
+P2232,Shojae Khalilzadeh,Tractor SC,DF,3,72,42,62,62,78,20,Right,Starter,IRN
+P2233,Hossein Kanaanizadegan,Persepolis,DF,4,72,42,62,62,78,20,Right,Starter,IRN
+P2234,Saleh Hardani,Esteghlal,DF,5,72,42,62,62,78,20,Right,Starter,IRN
+P2235,Saeid Ezatolahi,Shabab Al Ahli,MF,6,74,62,76,74,64,16,Right,Starter,IRN
+P2236,Ali Karimi,Kayserispor,MF,7,74,62,76,74,64,16,Right,Starter,IRN
+P2237,Omid Ebrahimi,Al-Shamal,MF,8,74,62,76,74,64,16,Right,Starter,IRN
+P2238,Mehdi Torabi,Tractor SC,MF,9,74,62,76,74,64,16,Right,Starter,IRN
+P2239,Mehdi Taremi,Olympiacos,FW,10,86,86,72,84,42,14,Right,Starter,IRN
+P2240,Sardar Azmoun,Shabab Al Ahli,FW,11,86,86,72,84,42,14,Right,Starter,IRN
+P2241,Hossein Hosseini,Esteghlal,GK,12,45,22,52,44,52,78,Right,Substitute,IRN
+P2242,Aria Yousefi,Sepahan,DF,13,72,42,62,62,78,20,Right,Substitute,IRN
+P2243,Ramin Rezaeian,Esteghlal,DF,14,72,42,62,62,78,20,Right,Substitute,IRN
+P2244,Alireza Jahanbakhsh,Heerenveen,MF,15,74,62,76,74,64,16,Right,Substitute,IRN
+P2245,Mohammad Mohebi,FC Rostov,MF,16,74,62,76,74,64,16,Right,Substitute,IRN
+P2246,Amirhossein Hosseinzadeh,Tractor SC,FW,17,80,78,66,78,38,12,Right,Substitute,IRN
+P2247,Shahriar Moghanlou,Al-Ittihad Kalba,FW,18,80,78,66,78,38,12,Right,Substitute,IRN
+P2248,Kim Seung-gyu,FC Tokyo,GK,1,45,22,52,44,52,78,Right,Starter,KOR
+P2249,Kim Young-gwon,Ulsan HD,DF,3,72,42,62,62,78,20,Left,Starter,KOR
+P2250,Kim Jin-su,FC Seoul,DF,4,72,42,62,62,78,20,Left,Starter,KOR
+P2251,Seol Young-woo,Red Star Belgrade,DF,5,72,42,62,62,78,20,Right,Starter,KOR
+P2252,Hwang In-beom,Feyenoord,MF,6,74,62,76,74,64,16,Right,Starter,KOR
+P2253,Son Heung-min,Los Angeles FC,FW,10,86,86,72,84,42,14,Right,Starter,KOR
+P2254,Oh Hyeon-gyu,Genk,FW,11,80,78,66,78,38,12,Right,Starter,KOR
+P2255,Jo Hyeon-woo,Ulsan HD,GK,12,45,22,52,44,52,78,Right,Substitute,KOR
+P2256,Kim Moon-hwan,Daejeon Hana Citizen,DF,13,72,42,62,62,78,20,Right,Substitute,KOR
+P2257,Kwon Kyung-won,Khor Fakkan,DF,14,72,42,62,62,78,20,Right,Substitute,KOR
+P2258,Paik Seung-ho,Birmingham City,MF,15,74,62,76,74,64,16,Right,Substitute,KOR
+P2259,Jung Woo-young,Ulsan HD,MF,16,74,62,76,74,64,16,Right,Substitute,KOR
+P2260,Hwang Ui-jo,Alanyaspor,FW,17,80,78,66,78,38,12,Right,Substitute,KOR
+P2261,Cho Gue-sung,FC Midtjylland,FW,18,80,78,66,78,38,12,Right,Substitute,KOR
+P2262,Hernán Galíndez,Huracán,GK,1,45,22,52,44,52,78,Right,Starter,ECU
+P2263,Ángelo Preciado,Sparta Prague,DF,2,72,42,62,62,78,20,Right,Starter,ECU
+P2264,Alan Franco,Atlético Mineiro,MF,7,74,62,76,74,64,16,Right,Starter,ECU
+P2265,John Yeboah,Venezia,MF,9,74,62,76,74,64,16,Right,Starter,ECU
+P2266,Enner Valencia,Internacional,FW,10,86,86,72,84,42,14,Right,Starter,ECU
+P2267,Kevin Rodríguez,Union Saint-Gilloise,FW,11,80,78,66,78,38,12,Right,Starter,ECU
+P2268,Gonzalo Valle,LDU Quito,GK,12,45,22,52,44,52,78,Right,Substitute,ECU
+P2269,Félix Torres,Corinthians,DF,13,72,42,62,62,78,20,Right,Substitute,ECU
+P2270,Joel Ordóñez,Club Brugge,DF,14,72,42,62,62,78,20,Right,Substitute,ECU
+P2271,Carlos Gruezo,San Jose Earthquakes,MF,15,74,62,76,74,64,16,Right,Substitute,ECU
+P2272,Pedro Vite,Pumas UNAM,MF,16,74,62,76,74,64,16,Right,Substitute,ECU
+P2273,Leonardo Campana,New England Revolution,FW,17,80,78,66,78,38,12,Right,Substitute,ECU
+P2274,Nilson Angulo,Anderlecht,FW,18,80,78,66,78,38,12,Right,Substitute,ECU
+P2275,Patrick Pentz,Brøndby,GK,1,45,22,52,44,52,78,Right,Starter,AUT
+P2276,Stefan Posch,Hoffenheim,DF,2,72,42,62,62,78,20,Right,Starter,AUT
+P2277,David Alaba,Real Madrid,DF,5,78,48,68,68,84,22,Left,Starter,AUT
+P2278,Marko Arnautović,Red Star Belgrade,FW,10,86,86,72,84,42,14,Right,Starter,AUT
+P2279,Michael Gregoritsch,Brøndby,FW,11,80,78,66,78,38,12,Right,Starter,AUT
+P2280,Alexander Schlager,LASK,GK,12,45,22,52,44,52,78,Right,Substitute,AUT
+P2281,Gernot Trauner,Feyenoord,DF,13,72,42,62,62,78,20,Right,Substitute,AUT
+P2282,Maximilian Wöber,Werder Bremen,DF,14,72,42,62,62,78,20,Right,Substitute,AUT
+P2283,Sasa Kalajdzic,Wolverhampton Wanderers,FW,18,80,78,66,78,38,12,Right,Substitute,AUT
+P2284,Mert Günok,Beşiktaş,GK,1,45,22,52,44,52,78,Right,Starter,TUR
+P2285,Mert Müldür,Fenerbahçe,DF,2,72,42,62,62,78,20,Right,Starter,TUR
+P2286,Merih Demiral,Al-Ahli,DF,3,72,42,62,62,78,20,Right,Starter,TUR
+P2287,Çağlar Söyüncü,Fenerbahçe,DF,4,72,42,62,62,78,20,Right,Starter,TUR
+P2288,Eren Elmalı,Galatasaray,DF,5,72,42,62,62,78,20,Left,Starter,TUR
+P2289,İsmail Yüksek,Fenerbahçe,MF,7,74,62,76,74,64,16,Right,Starter,TUR
+P2290,Orkun Kökçü,Beşiktaş,MF,8,74,62,76,74,64,16,Right,Starter,TUR
+P2291,Kerem Aktürkoğlu,Fenerbahçe,FW,11,80,78,66,78,38,12,Right,Starter,TUR
+P2292,Samet Akaydin,Çaykur Rizespor,DF,14,72,42,62,62,78,20,Right,Substitute,TUR
+P2293,Salih Özcan,Borussia Dortmund,MF,15,74,62,76,74,64,16,Right,Substitute,TUR
+P2294,Abdülkadir Ömür,Hull City,MF,16,74,62,76,74,64,16,Right,Substitute,TUR
+P2295,Barış Alper Yılmaz,Galatasaray,FW,17,80,78,66,78,38,12,Right,Substitute,TUR
+P2296,Cenk Tosun,Fenerbahçe,FW,18,80,78,66,78,38,12,Right,Substitute,TUR
+P2297,Dayne St. Clair,Minnesota United,GK,1,45,22,52,44,52,78,Right,Starter,CAN
+P2298,Alistair Johnston,Celtic,DF,2,72,42,62,62,78,20,Right,Starter,CAN
+P2299,Stephen Eustáquio,Porto,MF,6,74,62,76,74,64,16,Right,Starter,CAN
+P2300,Jonathan Osorio,Toronto FC,MF,8,74,62,76,74,64,16,Right,Starter,CAN
+P2301,Cyle Larin,Mallorca,FW,11,80,78,66,78,38,12,Right,Starter,CAN
+P2302,Maxime Crépeau,Portland Timbers,GK,12,45,22,52,44,52,78,Right,Substitute,CAN
+P2303,Richie Laryea,Toronto FC,DF,13,72,42,62,62,78,20,Right,Substitute,CAN
+P2304,Luc de Fougerolles,Dender,DF,14,72,42,62,62,78,20,Right,Substitute,CAN
+P2305,Mathieu Choinière,Los Angeles FC,MF,15,74,62,76,74,64,16,Right,Substitute,CAN
+P2306,Ali Ahmed,Vancouver Whitecaps,MF,16,74,62,76,74,64,16,Right,Substitute,CAN
+P2307,Theo Bair,Lausanne-Sport,FW,17,80,78,66,78,38,12,Right,Substitute,CAN
+P2308,Orlando Mosquera,Alanyaspor,GK,1,45,22,52,44,52,78,Right,Starter,PAN
+P2309,Michael Amir Murillo,Marseille,DF,2,72,42,62,62,78,20,Right,Starter,PAN
+P2310,Fidel Escobar,Saprissa,DF,3,72,42,62,62,78,20,Right,Starter,PAN
+P2311,Andrés Andrade,LASK,DF,4,72,42,62,62,78,20,Right,Starter,PAN
+P2312,Jorge Gutiérrez,La Equidad,DF,5,72,42,62,62,78,20,Right,Starter,PAN
+P2313,Aníbal Godoy,San Diego FC,MF,6,74,62,76,74,64,16,Right,Starter,PAN
+P2314,Cristian Martínez,Al-Jandal,MF,7,74,62,76,74,64,16,Right,Starter,PAN
+P2315,Adalberto Carrasquilla,Pumas UNAM,MF,8,74,62,76,74,64,16,Right,Starter,PAN
+P2316,Édgar Bárcenas,Mazatlán,MF,9,74,62,76,74,64,16,Left,Starter,PAN
+P2317,José Fajardo,Universidad Católica,FW,10,80,78,66,78,38,12,Right,Starter,PAN
+P2318,Ismael Díaz,León,FW,11,80,78,66,78,38,12,Right,Starter,PAN
+P2319,César Samudio,Marathón,GK,12,45,22,52,44,52,78,Right,Substitute,PAN
+P2320,Harold Cummings,Árabe Unido,DF,13,72,42,62,62,78,20,Right,Substitute,PAN
+P2321,Iván Anderson,Monagas,DF,14,72,42,62,62,78,20,Right,Substitute,PAN
+P2322,César Yanis,Cobresal,MF,15,74,62,76,74,64,16,Right,Substitute,PAN
+P2323,Jovani Welch,Monagas,MF,16,74,62,76,74,64,16,Right,Substitute,PAN
+P2324,Cecilio Waterman,Coquimbo Unido,FW,17,80,78,66,78,38,12,Right,Substitute,PAN
+P2325,Tomás Rodríguez,Monagas,FW,18,80,78,66,78,38,12,Right,Substitute,PAN
+P2326,David Møller Wolfe,Wolverhampton Wanderers,DF,5,72,42,62,62,78,20,Left,Starter,NOR
+P2327,Morten Thorsby,Genoa,MF,8,74,62,76,74,64,16,Right,Starter,NOR
+P2328,Patrick Berg,Bodø/Glimt,MF,9,74,62,76,74,64,16,Right,Starter,NOR
+P2329,Egil Selvik,Watford,GK,12,45,22,52,44,52,78,Right,Substitute,NOR
+P2330,Stian Gregersen,Atlanta United,DF,14,72,42,62,62,78,20,Right,Substitute,NOR
+P2331,Oscar Bobb,Manchester City,MF,15,74,62,76,74,64,16,Right,Substitute,NOR
+P2332,Anatoliy Trubin,Benfica,GK,1,45,22,52,44,52,78,Right,Starter,UKR
+P2333,Illia Zabarnyi,Paris Saint-Germain,DF,2,72,42,62,62,78,20,Right,Starter,UKR
+P2334,Mykola Matviyenko,Shakhtar Donetsk,DF,3,72,42,62,62,78,20,Right,Starter,UKR
+P2335,Oleksandr Zinchenko,Nottingham Forest,DF,5,72,42,62,62,78,20,Left,Starter,UKR
+P2336,Georgiy Sudakov,Benfica,MF,6,74,62,76,74,64,16,Right,Starter,UKR
+P2337,Mykola Shaparenko,Dynamo Kyiv,MF,7,74,62,76,74,64,16,Right,Starter,UKR
+P2338,Oleksandr Zubkov,Trabzonspor,MF,9,74,62,76,74,64,16,Left,Starter,UKR
+P2339,Yukhym Konoplya,Shakhtar Donetsk,DF,13,72,42,62,62,78,20,Right,Substitute,UKR
+P2340,Oleksandr Tymchyk,Dynamo Kyiv,DF,14,72,42,62,62,78,20,Right,Substitute,UKR
+P2341,Oleksiy Hutsulyak,Polissya Zhytomyr,MF,15,74,62,76,74,64,16,Right,Substitute,UKR
+P2342,Vladyslav Vanat,Girona,FW,17,80,78,66,78,38,12,Right,Substitute,UKR
+P2343,Roman Yaremchuk,Olympiacos,FW,18,80,78,66,78,38,12,Right,Substitute,UKR
+P2344,Jan Bednarek,Porto,DF,3,72,42,62,62,78,20,Right,Starter,POL
+P2345,Jakub Kiwior,Porto,DF,4,72,42,62,62,78,20,Left,Starter,POL
+P2346,Paweł Dawidowicz,Hellas Verona,DF,5,72,42,62,62,78,20,Right,Starter,POL
+P2347,Jakub Moder,Feyenoord,MF,7,74,62,76,74,64,16,Right,Starter,POL
+P2348,Sebastian Szymański,Fenerbahçe,MF,8,74,62,76,74,64,16,Right,Starter,POL
+P2349,Nicola Zalewski,Atalanta,MF,9,74,62,76,74,64,16,Left,Starter,POL
+P2350,Krzysztof Piątek,Al-Duhail,FW,11,80,78,66,78,38,12,Right,Starter,POL
+P2351,Bartłomiej Drągowski,Panathinaikos,GK,12,45,22,52,44,52,78,Right,Substitute,POL
+P2352,Bartosz Bereszyński,Sampdoria,DF,13,72,42,62,62,78,20,Right,Substitute,POL
+P2353,Tymoteusz Puchacz,Sabah,DF,14,72,42,62,62,78,20,Right,Substitute,POL
+P2354,Kacper Urbański,Legia Warsaw,MF,15,74,62,76,74,64,16,Right,Substitute,POL
+P2355,Damian Szymański,Legia Warsaw,MF,16,74,62,76,74,64,16,Right,Substitute,POL
+P2356,Karol Świderski,Panathinaikos,FW,17,80,78,66,78,38,12,Right,Substitute,POL
+P2357,Adam Buksa,Udinese,FW,18,80,78,66,78,38,12,Right,Substitute,POL
+P2358,Kasper Schmeichel,Celtic,GK,1,48,25,58,48,58,88,Right,Starter,DEN
+P2359,Andreas Christensen,Barcelona,DF,3,72,42,62,62,78,20,Right,Starter,DEN
+P2360,Jannik Vestergaard,Leicester City,DF,4,72,42,62,62,78,20,Right,Starter,DEN
+P2361,Morten Hjulmand,Juventus,MF,8,74,62,76,74,64,16,Right,Starter,DEN
+P2362,Rasmus Højlund,Napoli,FW,10,80,78,66,78,38,12,Right,Starter,DEN
+P2363,Rasmus Kristensen,Eintracht Frankfurt,DF,14,72,42,62,62,78,20,Right,Substitute,DEN
+P2364,Andreas Skov Olsen,VfL Wolfsburg,FW,17,80,78,66,78,38,12,Left,Substitute,DEN
+P2365,Yussuf Poulsen,Hamburger SV,FW,18,80,78,66,78,38,12,Right,Substitute,DEN
+P2366,Srđan Babić,Spartak Moscow,DF,4,72,42,62,62,78,20,Right,Starter,SRB
+P2367,Sergej Milinković-Savić,Al-Hilal,MF,6,80,72,84,82,68,18,Right,Starter,SRB
+P2368,Aleksandar Mitrović,Al-Rayyan,FW,11,86,86,72,84,42,14,Right,Starter,SRB
+P2369,Filip Mladenović,Panathinaikos,DF,13,72,42,62,62,78,20,Left,Substitute,SRB
+P2370,Strahinja Eraković,Zenit Saint Petersburg,DF,14,72,42,62,62,78,20,Right,Substitute,SRB
+P2371,Andrija Živković,PAOK,MF,16,74,62,76,74,64,16,Right,Substitute,SRB
+P2372,Luka Jović,AEK Athens,FW,17,80,78,66,78,38,12,Right,Substitute,SRB
+P2373,Petar Ratkov,Red Bull Salzburg,FW,18,80,78,66,78,38,12,Right,Substitute,SRB
+P2374,Chris Mepham,West Bromwich Albion,DF,4,72,42,62,62,78,20,Right,Starter,WAL
+P2375,Jordan James,Leicester City,MF,7,74,62,76,74,64,16,Right,Starter,WAL
+P2376,Kieffer Moore,Wrexham,FW,11,80,78,66,78,38,12,Right,Starter,WAL
+P2377,Adam Davies,Sheffield United,GK,12,45,22,52,44,52,78,Right,Substitute,WAL
+P2378,Connor Roberts,Burnley,DF,13,72,42,62,62,78,20,Right,Substitute,WAL
+P2379,Jay Dasilva,Coventry City,DF,14,72,42,62,62,78,20,Left,Substitute,WAL
+P2380,Josh Sheehan,Bolton Wanderers,MF,15,74,62,76,74,64,16,Right,Substitute,WAL
+P2381,Rubin Colwill,Cardiff City,MF,16,74,62,76,74,64,16,Right,Substitute,WAL
+P2382,Daniel James,Leeds United,FW,17,80,78,66,78,38,12,Right,Substitute,WAL
+P2383,Mark Harris,Oxford United,FW,18,80,78,66,78,38,12,Right,Substitute,WAL
+P2384,Roberto Júnior Fernández,Cerro Porteño,GK,1,45,22,52,44,52,78,Right,Starter,PAR
+P2385,Gustavo Gómez,Palmeiras,DF,2,72,42,62,62,78,20,Right,Starter,PAR
+P2386,Fabián Balbuena,Grêmio,DF,4,72,42,62,62,78,20,Right,Starter,PAR
+P2387,Junior Alonso,Atlético Mineiro,DF,5,72,42,62,62,78,20,Left,Starter,PAR
+P2388,Mathías Villasanti,Grêmio,MF,6,74,62,76,74,64,16,Right,Starter,PAR
+P2389,Andrés Cubas,Vancouver Whitecaps,MF,8,74,62,76,74,64,16,Right,Starter,PAR
+P2390,Miguel Almirón,Atlanta United,MF,9,74,62,76,74,64,16,Right,Starter,PAR
+P2391,Julio Enciso,Strasbourg,FW,10,80,78,66,78,38,12,Right,Starter,PAR
+P2392,Carlos Coronel,New York Red Bulls,GK,12,45,22,52,44,52,78,Right,Substitute,PAR
+P2393,Juan Cáceres,Lanús,DF,13,72,42,62,62,78,20,Right,Substitute,PAR
+P2394,Saúl Salcedo,Olimpia,DF,14,72,42,62,62,78,20,Right,Substitute,PAR
+P2395,Richard Sánchez,Racing Club,MF,15,74,62,76,74,64,16,Right,Substitute,PAR
+P2396,Damián Bobadilla,São Paulo,MF,16,74,62,76,74,64,16,Right,Substitute,PAR
+P2397,Ramón Sosa,Palmeiras,FW,17,80,78,66,78,38,12,Right,Substitute,PAR
+P2398,Adam Bareiro,Fortaleza,FW,18,80,78,66,78,38,12,Right,Substitute,PAR
+P2399,Mohamed El Shenawy,Al Ahly,GK,1,45,22,52,44,52,78,Right,Starter,EGY
+P2400,Mohamed Abdelmonem,Nice,DF,2,72,42,62,62,78,20,Right,Starter,EGY
+P2401,Ahmed Hegazy,Neom SC,DF,3,72,42,62,62,78,20,Right,Starter,EGY
+P2402,Rami Rabia,Al Ain,DF,4,72,42,62,62,78,20,Right,Starter,EGY
+P2403,Mohamed Hamdy,Zamalek,DF,5,72,42,62,62,78,20,Left,Starter,EGY
+P2404,Mohamed Elneny,Al Jazira,MF,6,74,62,76,74,64,16,Right,Starter,EGY
+P2405,Emam Ashour,Al Ahly,MF,7,74,62,76,74,64,16,Right,Starter,EGY
+P2406,Trézéguet,Al Ahly,MF,8,74,62,76,74,64,16,Right,Starter,EGY
+P2407,Zizo,Al Ahly,MF,9,74,62,76,74,64,16,Right,Starter,EGY
+P2408,Mohamed Awad,Zamalek,GK,12,45,22,52,44,52,78,Right,Substitute,EGY
+P2409,Omar Kamal,Al Ahly,DF,13,72,42,62,62,78,20,Right,Substitute,EGY
+P2410,Yasser Ibrahim,Al Ahly,DF,14,72,42,62,62,78,20,Right,Substitute,EGY
+P2411,Hamdy Fathy,Al Ahly,MF,15,74,62,76,74,64,16,Right,Substitute,EGY
+P2412,Nabil Emad,Zamalek,MF,16,74,62,76,74,64,16,Right,Substitute,EGY
+P2413,Ahmed Hassan Kouka,Alanyaspor,FW,18,80,78,66,78,38,12,Right,Substitute,EGY
+P2414,Alexis Guendouz,MC Alger,GK,1,45,22,52,44,52,78,Right,Starter,ALG
+P2415,Mohamed Amine Tougai,Espérance de Tunis,DF,3,72,42,62,62,78,20,Right,Starter,ALG
+P2416,Mehdi Tahrat,Guingamp,DF,5,72,42,62,62,78,20,Right,Starter,ALG
+P2417,Nabil Bentaleb,Lille,MF,6,74,62,76,74,64,16,Right,Starter,ALG
+P2418,Houssem Aouar,Al-Ittihad,MF,8,74,62,76,74,64,16,Right,Starter,ALG
+P2419,Riyad Mahrez,Al-Ahli,MF,9,80,72,84,82,68,18,Right,Starter,ALG
+P2420,Baghdad Bounedjah,Al-Shamal,FW,10,86,86,72,84,42,14,Right,Starter,ALG
+P2421,Oussama Benbot,USM Alger,GK,12,45,22,52,44,52,78,Right,Substitute,ALG
+P2422,Youcef Atal,Al-Sadd,DF,13,72,42,62,62,78,20,Right,Substitute,ALG
+P2423,Ramiz Zerrouki,Twente,MF,15,74,62,76,74,64,16,Right,Substitute,ALG
+P2424,Islam Slimani,CR Belouizdad,FW,18,80,78,66,78,38,12,Right,Substitute,ALG
+P2425,Ousmane Diomande,Sporting CP,DF,2,72,42,62,62,78,20,Right,Starter,CIV
+P2426,Ghislain Konan,Burgos,DF,5,72,42,62,62,78,20,Left,Starter,CIV
+P2427,Franck Kessié,Al-Ahli,MF,6,80,72,84,82,68,18,Right,Starter,CIV
+P2428,Jean Michaël Seri,Hull City,MF,8,74,62,76,74,64,16,Right,Starter,CIV
+P2429,Sébastien Haller,Utrecht,FW,10,86,86,72,84,42,14,Right,Starter,CIV
+P2430,Badra Ali Sangaré,Sekhukhune United,GK,12,45,22,52,44,52,78,Right,Substitute,CIV
+P2431,Jean-Philippe Gbamin,Zürich,MF,15,74,62,76,74,64,16,Right,Substitute,CIV
+P2432,Hamed Traorè,Marseille,MF,16,74,62,76,74,64,16,Right,Substitute,CIV
+P2433,Aymen Dahmen,CS Sfaxien,GK,1,45,22,52,44,52,78,Right,Starter,TUN
+P2434,Dylan Bronn,Servette,DF,3,72,42,62,62,78,20,Right,Starter,TUN
+P2435,Ali Abdi,Nice,DF,4,72,42,62,62,78,20,Left,Starter,TUN
+P2436,Yassine Meriah,Espérance de Tunis,DF,5,72,42,62,62,78,20,Right,Starter,TUN
+P2437,Ferjani Sassi,Al-Gharafa,MF,8,74,62,76,74,64,16,Right,Starter,TUN
+P2438,Mohamed Ali Ben Romdhane,Al-Ahli,MF,9,74,62,76,74,64,16,Right,Starter,TUN
+P2439,Seifeddine Jaziri,Zamalek,FW,10,80,78,66,78,38,12,Right,Starter,TUN
+P2440,Elias Achouri,FC Copenhagen,FW,11,80,78,66,78,38,12,Right,Starter,TUN
+P2441,Bechir Ben Saïd,Espérance de Tunis,GK,12,45,22,52,44,52,78,Right,Substitute,TUN
+P2442,Nader Ghandri,Al-Duhail,DF,13,72,42,62,62,78,20,Right,Substitute,TUN
+P2443,Yan Valery,Sheffield Wednesday,DF,14,72,42,62,62,78,20,Right,Substitute,TUN
+P2444,Aïssa Laïdouni,Al-Arabi,MF,15,74,62,76,74,64,16,Right,Substitute,TUN
+P2445,Sayfallah Ltaief,Twente,FW,17,80,78,66,78,38,12,Right,Substitute,TUN
+P2446,Hazem Mastouri,US Monastir,FW,18,80,78,66,78,38,12,Right,Substitute,TUN
+P2447,Utkir Yusupov,Foolad,GK,1,45,22,52,44,52,78,Right,Starter,UZB
+P2448,Abdukodir Khusanov,Manchester City,DF,2,72,42,62,62,78,20,Right,Starter,UZB
+P2449,Rustam Ashurmatov,Esteghlal,DF,3,72,42,62,62,78,20,Right,Starter,UZB
+P2450,Umar Eshmurodov,Nasaf,DF,4,72,42,62,62,78,20,Right,Starter,UZB
+P2451,Farrukh Sayfiev,Navbahor,DF,5,72,42,62,62,78,20,Left,Starter,UZB
+P2452,Otabek Shukurov,Baniyas,MF,6,74,62,76,74,64,16,Right,Starter,UZB
+P2453,Odiljon Hamrobekov,Tractor SC,MF,7,74,62,76,74,64,16,Right,Starter,UZB
+P2454,Abbosbek Fayzullaev,İstanbul Başakşehir,MF,8,74,62,76,74,64,16,Right,Starter,UZB
+P2455,Khojimat Erkinov,Al-Wahda,MF,9,74,62,76,74,64,16,Right,Starter,UZB
+P2456,Eldor Shomurodov,İstanbul Başakşehir,FW,10,86,86,72,84,42,14,Right,Starter,UZB
+P2457,Igor Sergeev,Pakhtakor,FW,11,80,78,66,78,38,12,Right,Starter,UZB
+P2458,Botirali Ergashev,AGMK,GK,12,45,22,52,44,52,78,Right,Substitute,UZB
+P2459,Husniddin Aliqulov,Çaykur Rizespor,DF,13,72,42,62,62,78,20,Right,Substitute,UZB
+P2460,Sherzod Nasrullaev,Nasaf,DF,14,72,42,62,62,78,20,Left,Substitute,UZB
+P2461,Jamshid Boltaboev,Navbahor,MF,15,74,62,76,74,64,16,Right,Substitute,UZB
+P2462,Jaloliddin Masharipov,Esteghlal,MF,16,74,62,76,74,64,16,Right,Substitute,UZB
+P2463,Oston Urunov,Persepolis,FW,17,80,78,66,78,38,12,Right,Substitute,UZB
+P2464,Bobur Abdikholikov,Sumgayit,FW,18,80,78,66,78,38,12,Right,Substitute,UZB
+P2465,Meshaal Barsham,Al Sadd,GK,1,45,22,52,44,52,78,Right,Starter,QAT
+P2466,Pedro Miguel,Al Sadd,DF,2,72,42,62,62,78,20,Right,Starter,QAT
+P2467,Tarek Salman,Al Sadd,DF,3,72,42,62,62,78,20,Right,Starter,QAT
+P2468,Lucas Mendes,Al Wakrah,DF,4,72,42,62,62,78,20,Right,Starter,QAT
+P2469,Homam Ahmed,Al Gharafa,DF,5,72,42,62,62,78,20,Left,Starter,QAT
+P2470,Karim Boudiaf,Al Duhail,MF,6,74,62,76,74,64,16,Right,Starter,QAT
+P2471,Ahmed Fathy,Al Arabi,MF,7,74,62,76,74,64,16,Right,Starter,QAT
+P2472,Jassim Gaber,Al Arabi,MF,8,74,62,76,74,64,16,Right,Starter,QAT
+P2473,Edmilson Junior,Al Duhail,MF,9,74,62,76,74,64,16,Right,Starter,QAT
+P2474,Akram Afif,Al Sadd,FW,10,86,86,72,84,42,14,Right,Starter,QAT
+P2475,Almoez Ali,Al Duhail,FW,11,86,86,72,84,42,14,Right,Starter,QAT
+P2476,Saad Al Sheeb,Al Sadd,GK,12,45,22,52,44,52,78,Right,Substitute,QAT
+P2477,Bassam Al-Rawi,Al Duhail,DF,13,72,42,62,62,78,20,Right,Substitute,QAT
+P2478,Yousef Aymen,Al Duhail,DF,14,72,42,62,62,78,20,Right,Substitute,QAT
+P2479,Mostafa Mashaal,Al Sadd,MF,15,74,62,76,74,64,16,Right,Substitute,QAT
+P2480,Mohammed Waad,Al Sadd,MF,16,74,62,76,74,64,16,Right,Substitute,QAT
+P2481,Yusuf Abdurisag,Al Sadd,FW,17,80,78,66,78,38,12,Right,Substitute,QAT
+P2482,Ahmed Alaaeldin,Al Arabi,FW,18,80,78,66,78,38,12,Right,Substitute,QAT
+P2483,Kye Rowles,DC United,DF,2,72,42,62,62,78,20,Right,Starter,AUS
+P2484,Harry Souttar,Leicester City,DF,3,72,42,62,62,78,20,Right,Starter,AUS
+P2485,Aziz Behich,Melbourne City,DF,4,72,42,62,62,78,20,Left,Starter,AUS
+P2486,Lewis Miller,Blackburn Rovers,DF,5,72,42,62,62,78,20,Right,Starter,AUS
+P2487,Aiden O'Neill,New York City FC,MF,7,74,62,76,74,64,16,Right,Starter,AUS
+P2488,Riley McGree,Middlesbrough,MF,8,74,62,76,74,64,16,Right,Starter,AUS
+P2489,Ajdin Hrustic,Heracles Almelo,MF,9,74,62,76,74,64,16,Right,Starter,AUS
+P2490,Martin Boyle,Hibernian,FW,10,80,78,66,78,38,12,Right,Starter,AUS
+P2491,Adam Taggart,Perth Glory,FW,11,80,78,66,78,38,12,Right,Starter,AUS
+P2492,Joe Gauci,Port Vale,GK,12,45,22,52,44,52,78,Right,Substitute,AUS
+P2493,Cameron Burgess,Swansea City,DF,14,72,42,62,62,78,20,Right,Substitute,AUS
+P2494,Patrick Yazbek,Nashville SC,MF,16,74,62,76,74,64,16,Right,Substitute,AUS
+P2495,Kusini Yengi,Portsmouth,FW,17,80,78,66,78,38,12,Right,Substitute,AUS
+P2496,Mitchell Duke,Machida Zelvia,FW,18,80,78,66,78,38,12,Right,Substitute,AUS
+P2497,Jalal Hassan,Al-Zawraa,GK,1,45,22,52,44,52,78,Right,Starter,IRQ
+P2498,Rebin Sulaka,Erbil SC,DF,2,72,42,62,62,78,20,Right,Starter,IRQ
+P2499,Saad Natiq,Al-Quwa Al-Jawiya,DF,3,72,42,62,62,78,20,Right,Starter,IRQ
+P2500,Merchas Doski,Viktoria Plzeň,DF,4,72,42,62,62,78,20,Left,Starter,IRQ
+P2501,Ahmed Yahya,Al-Shorta,DF,5,72,42,62,62,78,20,Right,Starter,IRQ
+P2502,Amir Al-Ammari,Cracovia,MF,6,74,62,76,74,64,16,Right,Starter,IRQ
+P2503,Ibrahim Bayesh,Al-Quwa Al-Jawiya,MF,7,74,62,76,74,64,16,Right,Starter,IRQ
+P2504,Ali Jasim,Al-Najma,MF,8,74,62,76,74,64,16,Right,Starter,IRQ
+P2505,Zidane Iqbal,Utrecht,MF,9,74,62,76,74,64,16,Right,Starter,IRQ
+P2506,Aymen Hussein,Al-Wakrah,FW,10,80,78,66,78,38,12,Right,Starter,IRQ
+P2507,Mohanad Ali,Al-Shorta,FW,11,80,78,66,78,38,12,Right,Starter,IRQ
+P2508,Ahmed Basil,Al-Shorta,GK,12,45,22,52,44,52,78,Right,Substitute,IRQ
+P2509,Manaf Younis,Al-Shorta,DF,13,72,42,62,62,78,20,Right,Substitute,IRQ
+P2510,Hussein Ali,Örebro SK,DF,14,72,42,62,62,78,20,Right,Substitute,IRQ
+P2511,Osama Rashid,Erbil SC,MF,15,74,62,76,74,64,16,Right,Substitute,IRQ
+P2512,Youssef Amyn,Al-Wehdat,MF,16,74,62,76,74,64,16,Right,Substitute,IRQ
+P2513,Ali Al-Hamadi,Ipswich Town,FW,17,80,78,66,78,38,12,Right,Substitute,IRQ
+P2514,Pashang Abdulla,Dalkurd FF,FW,18,80,78,66,78,38,12,Right,Substitute,IRQ
+P2515,Viktor Johansson,Stoke City,GK,1,45,22,52,44,52,78,Right,Starter,SWE
+P2516,Victor Lindelöf,Aston Villa,DF,2,72,42,62,62,78,20,Right,Starter,SWE
+P2517,Emil Krafth,Newcastle United,DF,5,72,42,62,62,78,20,Right,Starter,SWE
+P2518,Dejan Kulusevski,Tottenham Hotspur,MF,6,74,62,76,74,64,16,Right,Starter,SWE
+P2519,Kristoffer Nordfeldt,AIK,GK,12,45,22,52,44,52,78,Right,Substitute,SWE
+P2520,Ludwig Augustinsson,Anderlecht,DF,14,72,42,62,62,78,20,Left,Substitute,SWE
+P2521,Anton Salétros,AIK,MF,15,74,62,76,74,64,16,Right,Substitute,SWE
+P2522,Jens Cajuste,Ipswich Town,MF,16,74,62,76,74,64,16,Right,Substitute,SWE
+P2523,Anthony Elanga,Newcastle United,FW,17,80,78,66,78,38,12,Right,Substitute,SWE
+P2524,Emil Forsberg,New York Red Bulls,FW,18,80,78,66,78,38,12,Right,Substitute,SWE
+P2525,Matěj Kovář,PSV Eindhoven,GK,1,45,22,52,44,52,78,Right,Starter,CZE
+P2526,Tomáš Holeš,Slavia Prague,DF,2,72,42,62,62,78,20,Right,Starter,CZE
+P2527,David Zima,Slavia Prague,DF,4,72,42,62,62,78,20,Right,Starter,CZE
+P2528,Vladimír Coufal,Hoffenheim,DF,5,72,42,62,62,78,20,Right,Starter,CZE
+P2529,Alex Král,Espanyol,MF,7,74,62,76,74,64,16,Right,Starter,CZE
+P2530,Lukáš Provod,Slavia Prague,MF,8,74,62,76,74,64,16,Right,Starter,CZE
+P2531,Pavel Šulc,Lyon,MF,9,74,62,76,74,64,16,Right,Starter,CZE
+P2532,Tomáš Chorý,Slavia Prague,FW,11,80,78,66,78,38,12,Right,Starter,CZE
+P2533,Jindřich Staněk,Slavia Prague,GK,12,45,22,52,44,52,78,Right,Substitute,CZE
+P2534,Jaroslav Zelený,Sparta Prague,DF,14,72,42,62,62,78,20,Left,Substitute,CZE
+P2535,Michal Sadílek,Slavia Prague,MF,15,74,62,76,74,64,16,Right,Substitute,CZE
+P2536,Václav Černý,Beşiktaş,MF,16,74,62,76,74,64,16,Left,Substitute,CZE
+P2537,Mojmír Chytil,Slavia Prague,FW,17,80,78,66,78,38,12,Right,Substitute,CZE
+P2538,Jan Kliment,Sigma Olomouc,FW,18,80,78,66,78,38,12,Right,Substitute,CZE
+P2539,Odysseas Vlachodimos,Sevilla,GK,1,45,22,52,44,52,78,Right,Starter,GRE
+P2540,Kostas Tsimikas,Roma,DF,2,72,42,62,62,78,20,Left,Starter,GRE
+P2541,Panagiotis Retsos,Olympiacos,DF,4,72,42,62,62,78,20,Right,Starter,GRE
+P2542,Lazaros Rota,AEK Athens,DF,5,72,42,62,62,78,20,Right,Starter,GRE
+P2543,Dimitrios Kourbelis,Al-Khaleej,MF,6,74,62,76,74,64,16,Right,Starter,GRE
+P2544,Manolis Siopis,Panathinaikos,MF,7,74,62,76,74,64,16,Right,Starter,GRE
+P2545,Christos Mouzakitis,Olympiacos,MF,8,74,62,76,74,64,16,Right,Starter,GRE
+P2546,Giorgos Masouras,Olympiacos,MF,9,74,62,76,74,64,16,Right,Starter,GRE
+P2547,Vangelis Pavlidis,Benfica,FW,10,86,86,72,84,42,14,Right,Starter,GRE
+P2548,Christos Tzolis,Club Brugge,FW,11,80,78,66,78,38,12,Right,Starter,GRE
+P2549,Konstantinos Tzolakis,Olympiacos,GK,12,45,22,52,44,52,78,Right,Substitute,GRE
+P2550,Pantelis Hatzidiakos,FC Copenhagen,DF,13,72,42,62,62,78,20,Right,Substitute,GRE
+P2551,Petros Mantalos,AEK Athens,MF,15,74,62,76,74,64,16,Right,Substitute,GRE
+P2552,Giannis Konstantelias,PAOK,MF,16,74,62,76,74,64,16,Right,Substitute,GRE
+P2553,Fotis Ioannidis,Sporting CP,FW,17,80,78,66,78,38,12,Right,Substitute,GRE
+P2554,Angus Gunn,Nottingham Forest,GK,1,45,22,52,44,52,78,Right,Starter,SCO
+P2555,Kieran Tierney,Celtic,DF,3,72,42,62,62,78,20,Left,Starter,SCO
+P2556,Grant Hanley,Hibernian,DF,4,72,42,62,62,78,20,Right,Starter,SCO
+P2557,Jack Hendry,Al-Ettifaq,DF,5,72,42,62,62,78,20,Right,Starter,SCO
+P2558,Lyndon Dykes,Birmingham City,FW,11,80,78,66,78,38,12,Right,Starter,SCO
+P2559,Liam Kelly,Rangers,GK,12,45,22,52,44,52,78,Right,Substitute,SCO
+P2560,Anthony Ralston,Celtic,DF,13,72,42,62,62,78,20,Right,Substitute,SCO
+P2561,Scott McKenna,Dinamo Zagreb,DF,14,72,42,62,62,78,20,Right,Substitute,SCO
+P2562,Kenny McLean,Norwich City,MF,15,74,62,76,74,64,16,Right,Substitute,SCO
+P2563,Lawrence Shankland,Heart of Midlothian,FW,17,80,78,66,78,38,12,Right,Substitute,SCO
+P2564,George Hirst,Ipswich Town,FW,18,80,78,66,78,38,12,Right,Substitute,SCO
+P2565,Stanley Nwabali,Chippa United,GK,1,45,22,52,44,52,78,Right,Starter,NGA
+P2566,William Troost-Ekong,Al-Kholood,DF,3,72,42,62,62,78,20,Right,Starter,NGA
+P2567,Zaidu Sanusi,Porto,DF,5,72,42,62,62,78,20,Left,Starter,NGA
+P2568,Wilfred Ndidi,Beşiktaş,MF,6,74,62,76,74,64,16,Right,Starter,NGA
+P2569,Samuel Chukwueze,Fulham,MF,9,74,62,76,74,64,16,Left,Starter,NGA
+P2570,Victor Osimhen,Galatasaray,FW,10,86,86,72,84,42,14,Right,Starter,NGA
+P2571,Semi Ajayi,Hull City,DF,13,72,42,62,62,78,20,Right,Substitute,NGA
+P2572,Bruno Onyemaechi,Olympiacos,DF,14,72,42,62,62,78,20,Left,Substitute,NGA
+P2573,Raphael Onyedika,Club Brugge,MF,15,74,62,76,74,64,16,Right,Substitute,NGA
+P2574,Attila Szalai,Kasımpaşa,DF,2,72,42,62,62,78,20,Right,Starter,HUN
+P2575,Attila Fiola,Újpest,DF,4,72,42,62,62,78,20,Right,Starter,HUN
+P2576,Callum Styles,West Bromwich Albion,MF,7,74,62,76,74,64,16,Left,Starter,HUN
+P2577,Bálint Vécsei,Ferencváros,MF,9,74,62,76,74,64,16,Right,Starter,HUN
+P2578,Roland Sallai,Galatasaray,FW,10,80,78,66,78,38,12,Right,Starter,HUN
+P2579,Barnabás Varga,Ferencváros,FW,11,80,78,66,78,38,12,Right,Starter,HUN
+P2580,Dénes Dibusz,Ferencváros,GK,12,45,22,52,44,52,78,Right,Substitute,HUN
+P2581,Bendegúz Bolla,Rapid Wien,DF,14,72,42,62,62,78,20,Right,Substitute,HUN
+P2582,Ádám Nagy,Spezia,MF,15,74,62,76,74,64,16,Right,Substitute,HUN
+P2583,Dániel Gazdag,Columbus Crew,MF,16,74,62,76,74,64,16,Right,Substitute,HUN
+P2584,Kevin Csoboth,St. Gallen,FW,17,80,78,66,78,38,12,Right,Substitute,HUN
+P2585,Zsombor Gruber,Ferencváros,FW,18,80,78,66,78,38,12,Right,Substitute,HUN
+P2586,Milan Škriniar,Fenerbahçe,DF,2,72,42,62,62,78,20,Right,Starter,SVK
+P2587,Dávid Hancko,Atlético Madrid,DF,3,72,42,62,62,78,20,Left,Starter,SVK
+P2588,Peter Pekarík,Hertha BSC,DF,4,72,42,62,62,78,20,Right,Starter,SVK
+P2589,Norbert Gyömbér,Al-Khaleej,DF,5,72,42,62,62,78,20,Right,Starter,SVK
+P2590,Ondrej Duda,Legia Warsaw,MF,7,74,62,76,74,64,16,Right,Starter,SVK
+P2591,Lukáš Haraslín,Sparta Prague,MF,9,74,62,76,74,64,16,Right,Starter,SVK
+P2592,Róbert Boženík,Stoke City,FW,10,80,78,66,78,38,12,Right,Starter,SVK
+P2593,David Strelec,Middlesbrough,FW,11,80,78,66,78,38,12,Right,Starter,SVK
+P2594,Marek Rodák,Al-Ettifaq,GK,12,45,22,52,44,52,78,Right,Substitute,SVK
+P2595,Ľubomír Šatka,Samsunspor,DF,14,72,42,62,62,78,20,Right,Substitute,SVK
+P2596,Matúš Bero,VfL Bochum,MF,15,74,62,76,74,64,16,Right,Substitute,SVK
+P2597,Leo Sauer,Feyenoord,FW,17,80,78,66,78,38,12,Right,Substitute,SVK
+P2598,Róbert Polievka,MTK Budapest,FW,18,80,78,66,78,38,12,Right,Substitute,SVK
+P2599,Yazeed Abulaila,Al-Hussein,GK,1,45,22,52,44,52,78,Right,Starter,JOR
+P2600,Mohammad Abu Hasheesh,Al-Ahed,DF,2,72,42,62,62,78,20,Left,Starter,JOR
+P2601,Yazan Al-Arab,FC Seoul,DF,3,72,42,62,62,78,20,Right,Starter,JOR
+P2602,Abdallah Nasib,Al-Hussein,DF,4,72,42,62,62,78,20,Right,Starter,JOR
+P2603,Husam Abu Dahab,Al-Faisaly,DF,5,72,42,62,62,78,20,Right,Starter,JOR
+P2604,Noor Al-Rawabdeh,Selangor,MF,6,74,62,76,74,64,16,Right,Starter,JOR
+P2605,Ibrahim Sadeh,Al-Karma,MF,7,74,62,76,74,64,16,Right,Starter,JOR
+P2606,Nizar Al-Rashdan,Al-Faisaly,MF,8,74,62,76,74,64,16,Right,Starter,JOR
+P2607,Mahmoud Al-Mardi,Al-Hussein,MF,9,74,62,76,74,64,16,Right,Starter,JOR
+P2608,Yazan Al-Naimat,Al-Arabi,FW,11,80,78,66,78,38,12,Right,Starter,JOR
+P2609,Ahmad Al-Juaidi,Al-Wehdat,GK,12,45,22,52,44,52,78,Right,Substitute,JOR
+P2610,Salem Al-Ajalin,Al-Faisaly,DF,13,72,42,62,62,78,20,Right,Substitute,JOR
+P2611,Hadi Al-Hourani,Al-Faisaly,DF,14,72,42,62,62,78,20,Right,Substitute,JOR
+P2612,Rajaei Ayed,Al-Hussein,MF,15,74,62,76,74,64,16,Right,Substitute,JOR
+P2613,Mohammad Abu Zrayq,Al-Ramtha,MF,16,74,62,76,74,64,16,Right,Substitute,JOR
+P2614,Ali Olwan,Al-Karma,FW,17,80,78,66,78,38,12,Right,Substitute,JOR
+P2615,Hamza Al-Dardour,Al-Hussein,FW,18,80,78,66,78,38,12,Right,Substitute,JOR
+P2616,Djigui Diarra,Young Africans,GK,1,45,22,52,44,52,78,Right,Starter,MLI
+P2617,Mamadou Fofana,New England Revolution,DF,3,72,42,62,62,78,20,Right,Starter,MLI
+P2618,Ousmane Coulibaly,Al-Shahaniya,DF,4,72,42,62,62,78,20,Right,Starter,MLI
+P2619,Falaye Sacko,Montpellier,DF,5,72,42,62,62,78,20,Right,Starter,MLI
+P2620,Yves Bissouma,Tottenham Hotspur,MF,7,74,62,76,74,64,16,Right,Starter,MLI
+P2621,Aliou Dieng,Al-Kholood,MF,8,74,62,76,74,64,16,Right,Starter,MLI
+P2622,Mohamed Camara,Al-Sadd,MF,9,74,62,76,74,64,16,Right,Starter,MLI
+P2623,Ismaël Diawara,IK Sirius,GK,12,45,22,52,44,52,78,Right,Substitute,MLI
+P2624,Sikou Niakaté,Braga,DF,13,72,42,62,62,78,20,Left,Substitute,MLI
+P2625,Boubakar Kouyaté,Montpellier,DF,14,72,42,62,62,78,20,Right,Substitute,MLI
+P2626,Diadie Samassékou,Mladá Boleslav,MF,15,74,62,76,74,64,16,Right,Substitute,MLI
+P2627,Adama Traoré,Ferencváros,MF,16,74,62,76,74,64,16,Right,Substitute,MLI
+P2628,El Bilal Touré,Beşiktaş,FW,17,80,78,66,78,38,12,Right,Substitute,MLI
+P2629,Dorgeles Nene,Fenerbahçe,FW,18,80,78,66,78,38,12,Right,Substitute,MLI
+P2630,Manu Sánchez,Levante,DF,5,80,55,68,72,76,30,Left,Starter,ESP
+P2631,Kike García,Espanyol,FW,10,74,78,62,70,45,20,Right,Starter,ESP
+P2632,Santiago Mouriño,Villarreal,DF,13,75,48,60,62,76,30,Right,Substitute,URU
+P2633,Jesús Owono,Andorra,GK,12,48,28,52,42,38,78,Right,Substitute,EQG
+P2634,Asier Villalibre,Racing Santander,FW,18,76,75,60,71,40,18,Left,Substitute,ESP

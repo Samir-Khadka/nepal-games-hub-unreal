@@ -24,14 +24,21 @@ open in the Unreal Editor on a Windows PC.
   18-player squads with substitutions (5 max, at stoppages/halftime),
   restarts (kickoff, throw-in, corner, goal kick), extra time and a
   proper shootout for knockout ties, match stats and an events feed,
-  camera states with dynamic zoom, and Dream-Team-style squad building.
+  VAR review, goal-line technology, league seasons, group + knockout
+  tournaments and a Legends XI mode, camera states with dynamic zoom,
+  and Dream-Team-style squad building.
   Touch controls in the eFootball Mobile shape (virtual stick + Pass /
   Through / Shoot / Sprint / Switch buttons), plus keyboard and gamepad.
   Fouls, offside and cards are deliberately NOT in this version.
 - **Teams:** four fictional Nepali street sides — Thamel Strikers, Patan
-  Kings, Boudha Boys, Lakeside Rovers. No real clubs, players or brands
-  anywhere, and no Konami/eFootball code, art or logos. Everything here is
-  original.
+  Kings, Boudha Boys, Lakeside Rovers — plus a world database of real
+  clubs, leagues, national teams and players: 96 clubs with full
+  18-man squads (top 5 leagues), 270 more clubs by name, 211 national
+  teams with top-50 squads, 2,329 players and 62 legends. The real
+  names are data, not branding — no real kits, logos or Konami/eFootball
+  code, art or logos. See `DATA_SOURCES.md` for the sourcing and
+  licensing notes; the fictional Nepali teams are the always-safe
+  default.
 
 ## Project layout
 
@@ -45,19 +52,29 @@ Source/StreetFootball/
   *.Target.cs / *.Build.cs    Game + editor targets, module dependencies
   StreetFootball.h/.cpp      Module entry point
   StreetFootballGameInstance.h/.cpp
-  TeamData.h                 DataTable row structs (teams + players)
+                             Match + competition setup (league seasons,
+                             World Cup / Champions League style
+                             tournaments, Legends XI mode)
+  TeamData.h                 DataTable row structs (teams, players,
+                             national teams + squads, clubs, leagues,
+                             competitions, legends)
   StreetFootballGameMode.h/.cpp    Match flow: halves, restarts, subs,
-                             extra time, shootout, stats, events feed
+                             extra time, shootout, stats, events feed,
+                             VAR review, goal-line checks
+  VARReview.h/.cpp           Evidence-driven VAR decisions (4 s review)
+  CompetitionManager.h/.cpp  League tables, groups, knockout rounds
   StreetFootballPlayerController.h/.cpp  Input, possession, switching,
                              hold-to-charge shooting, wide camera view
   FootballerCharacter.h/.cpp  Movement, stamina, pass/shoot/tackle
   BallActor.h/.cpp           Ball physics (UE physics, not hand-rolled)
+                             + goal-line technology
   FootballAIController.h/.cpp     Teammates, defensive line, marking,
                              set pieces, goalkeeper
   BroadcastCameraActor.h/.cpp     Elevated broadcast camera (4 states,
                              dynamic zoom, goal celebration)
   FootballHUD.h/.cpp         Score bug, clock, stamina, events feed,
-                             stats screen, subs, goal banner, shot charge
+                             stats screen, subs, goal banner, shot charge,
+                             VAR banner, goal-line check line
 tests/
   verify_logic.py            Standalone logic harness (no engine needed)
   static_checks.py           uproject / INI / C++ structure checks
@@ -69,9 +86,13 @@ Content/
   Stadium/     Pitch, goals, stands, floodlights, Kathmandu backdrop (editor)
   UI/          Menus, squad screen, league table, HUD widgets (editor)
   Audio/       Crowd, whistle, kicks, goal cheer (editor)
-  Data/        teams.csv + players.csv — importable DataTables
+  Data/        teams.csv, players.csv, national_teams.csv,
+               national_squads.csv, clubs.csv, leagues.csv,
+               competitions.csv, legends.csv — importable DataTables
 GAME_DESIGN.md   Full game design
 SETUP.md         Exact setup steps for a Windows PC
+DATA_SOURCES.md  Where the world-database data came from, what is stale,
+               and the licensing note on real club/player names
 ```
 
 ## What is still missing (editor work on a PC)
@@ -82,8 +103,9 @@ cannot be authored outside the Unreal Editor. Nobody has fabricated them
 here. The editor steps are listed per folder in the `Content/*/README.md`
 files and in `SETUP.md`. In short: create the StadiumMain map, import or
 assign a character mesh (the UE mannequin is the starting point), build the
-pitch/stadium/materials, lay out the UMG menus and HUD, import the two CSVs
-as DataTables, then compile and package for Windows.
+pitch/stadium/materials, lay out the UMG menus and HUD, import the eight
+CSVs as DataTables, wire the VAR / goal-line / competition UI, then compile
+and package for Windows.
 
 ## Checks you can run without the editor
 
@@ -92,7 +114,7 @@ python3 tests/verify_logic.py    # game logic + CSVs vs TeamData.h
 python3 tests/static_checks.py   # uproject, INI files, C++ structure, input bindings
 ```
 
-Both must pass (128 logic checks and 226 static checks at the time of
+Both must pass (1,458 logic checks and 336 static checks at the time of
 writing) and both run on every push via `.github/workflows/scaffold-check.yml`.
 They catch data, config and logic mistakes — they do **not** prove the
 project compiles. Only opening it in the Unreal Editor on a PC with UE 5.8

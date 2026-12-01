@@ -1,0 +1,53 @@
+CompetitionName,Scope,Format,NumTeams,Frequency
+FIFA World Cup,World,Groups of 4 + Knockout,48,Every 4 years
+UEFA Euro,Continental,Groups of 4 + Knockout,24,Every 4 years
+Copa América,Continental,Groups + Knockout,16,Every 4 years
+AFCON,Continental,Groups of 4 + Knockout,24,Every 2 years
+Asian Cup,Continental,Groups of 4 + Knockout,24,Every 4 years
+Gold Cup,Continental,Groups of 4 + Knockout,16,Every 2 years
+UEFA Champions League,Continental,League phase + Knockout,36,Annual
+UEFA Europa League,Continental,League phase + Knockout,36,Annual
+UEFA Conference League,Continental,League phase + Knockout,36,Annual
+Copa Libertadores,Continental,Groups of 4 + Knockout,32,Annual
+Copa Sudamericana,Continental,Groups of 4 + Knockout,32,Annual
+FIFA Club World Cup,World,Groups of 4 + Knockout,32,Every 4 years
+England Premier League,Domestic League,League,20,Annual
+Spain La Liga,Domestic League,League,20,Annual
+Italy Serie A,Domestic League,League,20,Annual
+Germany Bundesliga,Domestic League,League,18,Annual
+France Ligue 1,Domestic League,League,18,Annual
+Portugal Primeira Liga,Domestic League,League,18,Annual
+Netherlands Eredivisie,Domestic League,League,18,Annual
+Belgium Pro League,Domestic League,League,16,Annual
+Scotland Premiership,Domestic League,League,12,Annual
+Turkey Süper Lig,Domestic League,League,18,Annual
+Brazil Série A,Domestic League,League,20,Annual
+Argentina Primera División,Domestic League,League,30,Annual
+USA Major League Soccer,Domestic League,League,30,Annual
+Mexico Liga MX,Domestic League,League,18,Annual
+Japan J1 League,Domestic League,League,20,Annual
+South Korea K League 1,Domestic League,League,12,Annual
+Saudi Arabia Saudi Pro League,Domestic League,League,18,Annual
+India Indian Super League,Domestic League,League,13,Annual
+Australia A-League Men,Domestic League,League,13,Annual
+Nepal A-Division League,Domestic League,League,14,Annual
+FA Cup,Domestic Cup,Knockout,745,Annual
+Copa del Rey,Domestic Cup,Knockout,120,Annual
+Coppa Italia,Domestic Cup,Knockout,44,Annual
+DFB-Pokal,Domestic Cup,Knockout,64,Annual
+Coupe de France,Domestic Cup,Knockout,7000,Annual
+Taça de Portugal,Domestic Cup,Knockout,144,Annual
+KNVB Cup,Domestic Cup,Knockout,110,Annual
+Belgian Cup,Domestic Cup,Knockout,300,Annual
+Scottish Cup,Domestic Cup,Knockout,130,Annual
+Turkish Cup,Domestic Cup,Knockout,155,Annual
+Copa do Brasil,Domestic Cup,Knockout,92,Annual
+Copa Argentina,Domestic Cup,Knockout,64,Annual
+U.S. Open Cup,Domestic Cup,Knockout,96,Annual
+Copa MX,Domestic Cup,Knockout,27,Annual
+Emperor's Cup,Domestic Cup,Knockout,88,Annual
+Korea Cup,Domestic Cup,Knockout,58,Annual
+King Cup,Domestic Cup,Knockout,32,Annual
+Super Cup,Domestic Cup,Knockout,16,Annual
+Australia Cup,Domestic Cup,Knockout,32,Annual
+Aaha! Gold Cup,Domestic Cup,Knockout,12,Annual

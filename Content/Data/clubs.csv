@@ -1,0 +1,367 @@
+ClubName,Country,LeagueName,HasSquad
+Arsenal,England,England Premier League,Yes
+Aston Villa,England,England Premier League,Yes
+Bournemouth,England,England Premier League,Yes
+Brentford,England,England Premier League,Yes
+Brighton & Hove Albion,England,England Premier League,Yes
+Burnley,England,England Premier League,Yes
+Chelsea,England,England Premier League,Yes
+Crystal Palace,England,England Premier League,Yes
+Everton,England,England Premier League,Yes
+Fulham,England,England Premier League,Yes
+Leeds United,England,England Premier League,Yes
+Liverpool,England,England Premier League,Yes
+Manchester City,England,England Premier League,Yes
+Manchester United,England,England Premier League,Yes
+Newcastle United,England,England Premier League,Yes
+Nottingham Forest,England,England Premier League,Yes
+Sunderland,England,England Premier League,Yes
+Tottenham Hotspur,England,England Premier League,Yes
+West Ham United,England,England Premier League,Yes
+Wolverhampton Wanderers,England,England Premier League,Yes
+Alavés,Spain,Spain La Liga,Yes
+Athletic Club,Spain,Spain La Liga,Yes
+Atlético Madrid,Spain,Spain La Liga,Yes
+Barcelona,Spain,Spain La Liga,Yes
+Betis,Spain,Spain La Liga,Yes
+Celta Vigo,Spain,Spain La Liga,Yes
+Elche,Spain,Spain La Liga,Yes
+Espanyol,Spain,Spain La Liga,Yes
+Getafe,Spain,Spain La Liga,Yes
+Girona,Spain,Spain La Liga,Yes
+Levante,Spain,Spain La Liga,Yes
+Mallorca,Spain,Spain La Liga,Yes
+Osasuna,Spain,Spain La Liga,Yes
+Rayo Vallecano,Spain,Spain La Liga,Yes
+Real Madrid,Spain,Spain La Liga,Yes
+Real Oviedo,Spain,Spain La Liga,Yes
+Real Sociedad,Spain,Spain La Liga,Yes
+Sevilla,Spain,Spain La Liga,Yes
+Valencia,Spain,Spain La Liga,Yes
+Villarreal,Spain,Spain La Liga,Yes
+Atalanta,Italy,Italy Serie A,Yes
+Bologna,Italy,Italy Serie A,Yes
+Cagliari,Italy,Italy Serie A,Yes
+Como,Italy,Italy Serie A,Yes
+Cremonese,Italy,Italy Serie A,Yes
+Fiorentina,Italy,Italy Serie A,Yes
+Genoa,Italy,Italy Serie A,Yes
+Hellas Verona,Italy,Italy Serie A,Yes
+Inter,Italy,Italy Serie A,Yes
+Juventus,Italy,Italy Serie A,Yes
+Lazio,Italy,Italy Serie A,Yes
+Lecce,Italy,Italy Serie A,Yes
+Milan,Italy,Italy Serie A,Yes
+Napoli,Italy,Italy Serie A,Yes
+Parma,Italy,Italy Serie A,Yes
+Pisa,Italy,Italy Serie A,Yes
+Roma,Italy,Italy Serie A,Yes
+Sassuolo,Italy,Italy Serie A,Yes
+Torino,Italy,Italy Serie A,Yes
+Udinese,Italy,Italy Serie A,Yes
+Augsburg,Germany,Germany Bundesliga,Yes
+Bayer Leverkusen,Germany,Germany Bundesliga,Yes
+Bayern Munich,Germany,Germany Bundesliga,Yes
+Borussia Dortmund,Germany,Germany Bundesliga,Yes
+Borussia Mönchengladbach,Germany,Germany Bundesliga,Yes
+Eintracht Frankfurt,Germany,Germany Bundesliga,Yes
+Freiburg,Germany,Germany Bundesliga,Yes
+Hamburger SV,Germany,Germany Bundesliga,Yes
+Heidenheim,Germany,Germany Bundesliga,Yes
+Hoffenheim,Germany,Germany Bundesliga,Yes
+Köln,Germany,Germany Bundesliga,Yes
+RB Leipzig,Germany,Germany Bundesliga,Yes
+Mainz 05,Germany,Germany Bundesliga,Yes
+St. Pauli,Germany,Germany Bundesliga,Yes
+Stuttgart,Germany,Germany Bundesliga,Yes
+Union Berlin,Germany,Germany Bundesliga,Yes
+Werder Bremen,Germany,Germany Bundesliga,Yes
+Wolfsburg,Germany,Germany Bundesliga,Yes
+Angers,France,France Ligue 1,Yes
+Auxerre,France,France Ligue 1,Yes
+Brest,France,France Ligue 1,Yes
+Lens,France,France Ligue 1,Yes
+Le Havre,France,France Ligue 1,Yes
+Lille,France,France Ligue 1,Yes
+Lorient,France,France Ligue 1,Yes
+Lyon,France,France Ligue 1,Yes
+Marseille,France,France Ligue 1,Yes
+Metz,France,France Ligue 1,Yes
+Monaco,France,France Ligue 1,Yes
+Nantes,France,France Ligue 1,Yes
+Nice,France,France Ligue 1,Yes
+Paris FC,France,France Ligue 1,Yes
+Paris Saint-Germain,France,France Ligue 1,Yes
+Rennes,France,France Ligue 1,Yes
+Strasbourg,France,France Ligue 1,Yes
+Toulouse,France,France Ligue 1,Yes
+Alverca,Portugal,Portugal Primeira Liga,No
+Arouca,Portugal,Portugal Primeira Liga,No
+AVS,Portugal,Portugal Primeira Liga,No
+Benfica,Portugal,Portugal Primeira Liga,No
+Braga,Portugal,Portugal Primeira Liga,No
+Casa Pia,Portugal,Portugal Primeira Liga,No
+Estoril Praia,Portugal,Portugal Primeira Liga,No
+Estrela da Amadora,Portugal,Portugal Primeira Liga,No
+Famalicão,Portugal,Portugal Primeira Liga,No
+Gil Vicente,Portugal,Portugal Primeira Liga,No
+Moreirense,Portugal,Portugal Primeira Liga,No
+Nacional,Portugal,Portugal Primeira Liga,No
+Porto,Portugal,Portugal Primeira Liga,No
+Rio Ave,Portugal,Portugal Primeira Liga,No
+Santa Clara,Portugal,Portugal Primeira Liga,No
+Sporting CP,Portugal,Portugal Primeira Liga,No
+Tondela,Portugal,Portugal Primeira Liga,No
+Vitória de Guimarães,Portugal,Portugal Primeira Liga,No
+Ajax,Netherlands,Netherlands Eredivisie,No
+AZ Alkmaar,Netherlands,Netherlands Eredivisie,No
+Excelsior,Netherlands,Netherlands Eredivisie,No
+Feyenoord,Netherlands,Netherlands Eredivisie,No
+Fortuna Sittard,Netherlands,Netherlands Eredivisie,No
+Go Ahead Eagles,Netherlands,Netherlands Eredivisie,No
+Groningen,Netherlands,Netherlands Eredivisie,No
+Heerenveen,Netherlands,Netherlands Eredivisie,No
+Heracles Almelo,Netherlands,Netherlands Eredivisie,No
+NAC Breda,Netherlands,Netherlands Eredivisie,No
+NEC Nijmegen,Netherlands,Netherlands Eredivisie,No
+PEC Zwolle,Netherlands,Netherlands Eredivisie,No
+PSV Eindhoven,Netherlands,Netherlands Eredivisie,No
+Sparta Rotterdam,Netherlands,Netherlands Eredivisie,No
+Telstar,Netherlands,Netherlands Eredivisie,No
+Twente,Netherlands,Netherlands Eredivisie,No
+Utrecht,Netherlands,Netherlands Eredivisie,No
+Volendam,Netherlands,Netherlands Eredivisie,No
+Anderlecht,Belgium,Belgium Pro League,No
+Antwerp,Belgium,Belgium Pro League,No
+Cercle Brugge,Belgium,Belgium Pro League,No
+Charleroi,Belgium,Belgium Pro League,No
+Club Brugge,Belgium,Belgium Pro League,No
+Dender,Belgium,Belgium Pro League,No
+Genk,Belgium,Belgium Pro League,No
+Gent,Belgium,Belgium Pro League,No
+La Louvière,Belgium,Belgium Pro League,No
+Mechelen,Belgium,Belgium Pro League,No
+OH Leuven,Belgium,Belgium Pro League,No
+Sint-Truiden,Belgium,Belgium Pro League,No
+Standard Liège,Belgium,Belgium Pro League,No
+Union Saint-Gilloise,Belgium,Belgium Pro League,No
+Westerlo,Belgium,Belgium Pro League,No
+Zulte Waregem,Belgium,Belgium Pro League,No
+Aberdeen,Scotland,Scotland Premiership,No
+Celtic,Scotland,Scotland Premiership,No
+Dundee,Scotland,Scotland Premiership,No
+Dundee United,Scotland,Scotland Premiership,No
+Falkirk,Scotland,Scotland Premiership,No
+Heart of Midlothian,Scotland,Scotland Premiership,No
+Hibernian,Scotland,Scotland Premiership,No
+Kilmarnock,Scotland,Scotland Premiership,No
+Livingston,Scotland,Scotland Premiership,No
+Motherwell,Scotland,Scotland Premiership,No
+Rangers,Scotland,Scotland Premiership,No
+St Mirren,Scotland,Scotland Premiership,No
+Alanyaspor,Türkiye,Turkey Süper Lig,No
+Antalyaspor,Türkiye,Turkey Süper Lig,No
+Başakşehir,Türkiye,Turkey Süper Lig,No
+Beşiktaş,Türkiye,Turkey Süper Lig,No
+Çaykur Rizespor,Türkiye,Turkey Süper Lig,No
+Eyüpspor,Türkiye,Turkey Süper Lig,No
+Fatih Karagümrük,Türkiye,Turkey Süper Lig,No
+Fenerbahçe,Türkiye,Turkey Süper Lig,No
+Galatasaray,Türkiye,Turkey Süper Lig,No
+Gaziantep,Türkiye,Turkey Süper Lig,No
+Gençlerbirliği,Türkiye,Turkey Süper Lig,No
+Göztepe,Türkiye,Turkey Süper Lig,No
+Kasımpaşa,Türkiye,Turkey Süper Lig,No
+Kayserispor,Türkiye,Turkey Süper Lig,No
+Kocaelispor,Türkiye,Turkey Süper Lig,No
+Konyaspor,Türkiye,Turkey Süper Lig,No
+Samsunspor,Türkiye,Turkey Süper Lig,No
+Trabzonspor,Türkiye,Turkey Süper Lig,No
+Atlético Mineiro,Brazil,Brazil Série A,No
+Bahia,Brazil,Brazil Série A,No
+Botafogo,Brazil,Brazil Série A,No
+Ceará,Brazil,Brazil Série A,No
+Corinthians,Brazil,Brazil Série A,No
+Cruzeiro,Brazil,Brazil Série A,No
+Flamengo,Brazil,Brazil Série A,No
+Fluminense,Brazil,Brazil Série A,No
+Fortaleza,Brazil,Brazil Série A,No
+Grêmio,Brazil,Brazil Série A,No
+Internacional,Brazil,Brazil Série A,No
+Juventude,Brazil,Brazil Série A,No
+Mirassol,Brazil,Brazil Série A,No
+Palmeiras,Brazil,Brazil Série A,No
+Red Bull Bragantino,Brazil,Brazil Série A,No
+Santos,Brazil,Brazil Série A,No
+São Paulo,Brazil,Brazil Série A,No
+Sport Recife,Brazil,Brazil Série A,No
+Vasco da Gama,Brazil,Brazil Série A,No
+Vitória,Brazil,Brazil Série A,No
+Aldosivi,Argentina,Argentina Primera División,No
+Argentinos Juniors,Argentina,Argentina Primera División,No
+Atlético Tucumán,Argentina,Argentina Primera División,No
+Banfield,Argentina,Argentina Primera División,No
+Barracas Central,Argentina,Argentina Primera División,No
+Belgrano,Argentina,Argentina Primera División,No
+Boca Juniors,Argentina,Argentina Primera División,No
+Central Córdoba,Argentina,Argentina Primera División,No
+Defensa y Justicia,Argentina,Argentina Primera División,No
+Deportivo Riestra,Argentina,Argentina Primera División,No
+Estudiantes,Argentina,Argentina Primera División,No
+Gimnasia,Argentina,Argentina Primera División,No
+Godoy Cruz,Argentina,Argentina Primera División,No
+Huracán,Argentina,Argentina Primera División,No
+Independiente,Argentina,Argentina Primera División,No
+Independiente Rivadavia,Argentina,Argentina Primera División,No
+Instituto,Argentina,Argentina Primera División,No
+Lanús,Argentina,Argentina Primera División,No
+Newell's Old Boys,Argentina,Argentina Primera División,No
+Platense,Argentina,Argentina Primera División,No
+Racing Club,Argentina,Argentina Primera División,No
+River Plate,Argentina,Argentina Primera División,No
+Rosario Central,Argentina,Argentina Primera División,No
+San Lorenzo,Argentina,Argentina Primera División,No
+San Martín de San Juan,Argentina,Argentina Primera División,No
+Sarmiento,Argentina,Argentina Primera División,No
+Talleres,Argentina,Argentina Primera División,No
+Tigre,Argentina,Argentina Primera División,No
+Unión,Argentina,Argentina Primera División,No
+Vélez Sarsfield,Argentina,Argentina Primera División,No
+Atlanta United,USA,USA Major League Soccer,No
+Austin FC,USA,USA Major League Soccer,No
+Charlotte FC,USA,USA Major League Soccer,No
+Chicago Fire,USA,USA Major League Soccer,No
+FC Cincinnati,USA,USA Major League Soccer,No
+Colorado Rapids,USA,USA Major League Soccer,No
+Columbus Crew,USA,USA Major League Soccer,No
+FC Dallas,USA,USA Major League Soccer,No
+D.C. United,USA,USA Major League Soccer,No
+Houston Dynamo,USA,USA Major League Soccer,No
+Inter Miami,USA,USA Major League Soccer,No
+LA Galaxy,USA,USA Major League Soccer,No
+Los Angeles FC,USA,USA Major League Soccer,No
+Minnesota United,USA,USA Major League Soccer,No
+CF Montréal,USA,USA Major League Soccer,No
+Nashville SC,USA,USA Major League Soccer,No
+New England Revolution,USA,USA Major League Soccer,No
+New York City FC,USA,USA Major League Soccer,No
+New York Red Bulls,USA,USA Major League Soccer,No
+Orlando City,USA,USA Major League Soccer,No
+Philadelphia Union,USA,USA Major League Soccer,No
+Portland Timbers,USA,USA Major League Soccer,No
+Real Salt Lake,USA,USA Major League Soccer,No
+San Jose Earthquakes,USA,USA Major League Soccer,No
+San Diego FC,USA,USA Major League Soccer,No
+Seattle Sounders,USA,USA Major League Soccer,No
+Sporting Kansas City,USA,USA Major League Soccer,No
+St. Louis City,USA,USA Major League Soccer,No
+Toronto FC,USA,USA Major League Soccer,No
+Vancouver Whitecaps,USA,USA Major League Soccer,No
+América,Mexico,Mexico Liga MX,No
+Atlas,Mexico,Mexico Liga MX,No
+Atlético San Luis,Mexico,Mexico Liga MX,No
+Cruz Azul,Mexico,Mexico Liga MX,No
+Guadalajara,Mexico,Mexico Liga MX,No
+Juárez,Mexico,Mexico Liga MX,No
+León,Mexico,Mexico Liga MX,No
+Mazatlán,Mexico,Mexico Liga MX,No
+Monterrey,Mexico,Mexico Liga MX,No
+Necaxa,Mexico,Mexico Liga MX,No
+Pachuca,Mexico,Mexico Liga MX,No
+Puebla,Mexico,Mexico Liga MX,No
+Querétaro,Mexico,Mexico Liga MX,No
+Santos Laguna,Mexico,Mexico Liga MX,No
+Tigres UANL,Mexico,Mexico Liga MX,No
+Tijuana,Mexico,Mexico Liga MX,No
+Toluca,Mexico,Mexico Liga MX,No
+UNAM,Mexico,Mexico Liga MX,No
+Albirex Niigata,Japan,Japan J1 League,No
+Avispa Fukuoka,Japan,Japan J1 League,No
+Cerezo Osaka,Japan,Japan J1 League,No
+Fagiano Okayama,Japan,Japan J1 League,No
+FC Tokyo,Japan,Japan J1 League,No
+Gamba Osaka,Japan,Japan J1 League,No
+Kashima Antlers,Japan,Japan J1 League,No
+Kashiwa Reysol,Japan,Japan J1 League,No
+Kawasaki Frontale,Japan,Japan J1 League,No
+Kyoto Sanga,Japan,Japan J1 League,No
+Machida Zelvia,Japan,Japan J1 League,No
+Nagoya Grampus,Japan,Japan J1 League,No
+Sanfrecce Hiroshima,Japan,Japan J1 League,No
+Shimizu S-Pulse,Japan,Japan J1 League,No
+Shonan Bellmare,Japan,Japan J1 League,No
+Tokyo Verdy,Japan,Japan J1 League,No
+Urawa Red Diamonds,Japan,Japan J1 League,No
+Vissel Kobe,Japan,Japan J1 League,No
+Yokohama FC,Japan,Japan J1 League,No
+Yokohama F. Marinos,Japan,Japan J1 League,No
+Anyang FC,South Korea,South Korea K League 1,No
+Daegu FC,South Korea,South Korea K League 1,No
+Daejeon Hana Citizen,South Korea,South Korea K League 1,No
+FC Seoul,South Korea,South Korea K League 1,No
+Gangwon FC,South Korea,South Korea K League 1,No
+Gimcheon Sangmu,South Korea,South Korea K League 1,No
+Gwangju FC,South Korea,South Korea K League 1,No
+Jeju SK,South Korea,South Korea K League 1,No
+Jeonbuk Hyundai Motors,South Korea,South Korea K League 1,No
+Pohang Steelers,South Korea,South Korea K League 1,No
+Suwon FC,South Korea,South Korea K League 1,No
+Ulsan HD,South Korea,South Korea K League 1,No
+Al-Ahli,Saudi Arabia,Saudi Arabia Saudi Pro League,No
+Al-Ettifaq,Saudi Arabia,Saudi Arabia Saudi Pro League,No
+Al-Fateh,Saudi Arabia,Saudi Arabia Saudi Pro League,No
+Al-Fayha,Saudi Arabia,Saudi Arabia Saudi Pro League,No
+Al-Hazem,Saudi Arabia,Saudi Arabia Saudi Pro League,No
+Al-Hilal,Saudi Arabia,Saudi Arabia Saudi Pro League,No
+Al-Ittihad,Saudi Arabia,Saudi Arabia Saudi Pro League,No
+Al-Khaleej,Saudi Arabia,Saudi Arabia Saudi Pro League,No
+Al-Kholood,Saudi Arabia,Saudi Arabia Saudi Pro League,No
+Al-Najma,Saudi Arabia,Saudi Arabia Saudi Pro League,No
+Al-Nassr,Saudi Arabia,Saudi Arabia Saudi Pro League,No
+Al-Okhdood,Saudi Arabia,Saudi Arabia Saudi Pro League,No
+Al-Qadsiah,Saudi Arabia,Saudi Arabia Saudi Pro League,No
+Al-Riyadh,Saudi Arabia,Saudi Arabia Saudi Pro League,No
+Al-Shabab,Saudi Arabia,Saudi Arabia Saudi Pro League,No
+Al-Taawoun,Saudi Arabia,Saudi Arabia Saudi Pro League,No
+Damac,Saudi Arabia,Saudi Arabia Saudi Pro League,No
+Neom SC,Saudi Arabia,Saudi Arabia Saudi Pro League,No
+Bengaluru FC,India,India Indian Super League,No
+Chennaiyin FC,India,India Indian Super League,No
+East Bengal,India,India Indian Super League,No
+FC Goa,India,India Indian Super League,No
+Hyderabad FC,India,India Indian Super League,No
+Jamshedpur FC,India,India Indian Super League,No
+Kerala Blasters,India,India Indian Super League,No
+Mohun Bagan Super Giant,India,India Indian Super League,No
+Mohammedan SC,India,India Indian Super League,No
+Mumbai City FC,India,India Indian Super League,No
+NorthEast United,India,India Indian Super League,No
+Odisha FC,India,India Indian Super League,No
+Punjab FC,India,India Indian Super League,No
+Adelaide United,Australia,Australia A-League Men,No
+Auckland FC,Australia,Australia A-League Men,No
+Brisbane Roar,Australia,Australia A-League Men,No
+Central Coast Mariners,Australia,Australia A-League Men,No
+Macarthur FC,Australia,Australia A-League Men,No
+Melbourne City,Australia,Australia A-League Men,No
+Melbourne Victory,Australia,Australia A-League Men,No
+Newcastle Jets,Australia,Australia A-League Men,No
+Perth Glory,Australia,Australia A-League Men,No
+Sydney FC,Australia,Australia A-League Men,No
+Wellington Phoenix,Australia,Australia A-League Men,No
+Western Sydney Wanderers,Australia,Australia A-League Men,No
+Western United,Australia,Australia A-League Men,No
+Church Boys United,Nepal,Nepal A-Division League,No
+FC Khumaltar,Nepal,Nepal A-Division League,No
+Friends Club,Nepal,Nepal A-Division League,No
+Himalayan Sherpa Club,Nepal,Nepal A-Division League,No
+Jawalakhel Youth Club,Nepal,Nepal A-Division League,No
+Machhindra FC,Nepal,Nepal A-Division League,No
+Manang Marshyangdi Club,Nepal,Nepal A-Division League,No
+Nepal APF Club,Nepal,Nepal A-Division League,No
+Nepal Police Club,Nepal,Nepal A-Division League,No
+New Road Team,Nepal,Nepal A-Division League,No
+Sankata Club,Nepal,Nepal A-Division League,No
+Satdobato Youth Club,Nepal,Nepal A-Division League,No
+Three Star Club,Nepal,Nepal A-Division League,No
+Tribhuvan Army Club,Nepal,Nepal A-Division League,No

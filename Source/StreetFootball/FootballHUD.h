@@ -107,4 +107,29 @@ public:
 	// Big "GOAL!" banner with the scoring team, shown for ~3 seconds.
 	UFUNCTION(BlueprintCallable, Category = "StreetFootball|HUD")
 	void ShowGoalBanner(const FString& TeamName);
+
+	// True while a VAR review is in progress (fed by the game mode).
+	UPROPERTY(BlueprintReadOnly, Category = "StreetFootball|HUD")
+	bool bShowVARReview;
+
+	// Plain-English name of the incident under review, e.g. "Goal".
+	UPROPERTY(BlueprintReadOnly, Category = "StreetFootball|HUD")
+	FString VARReviewText;
+
+	// Goal-line check line, e.g. "Goal-line check: ball close to the
+	// line", shown briefly after a close call.
+	UPROPERTY(BlueprintReadOnly, Category = "StreetFootball|HUD")
+	FString GoalLineCheckText;
+
+	// Seconds left to show the goal-line check line.
+	UPROPERTY(BlueprintReadOnly, Category = "StreetFootball|HUD")
+	float GoalLineCheckTimerSeconds;
+
+	// Show or hide the VAR review banner, with the incident text.
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|HUD")
+	void SetVARReviewState(bool bInReviewing, const FString& InIncidentText);
+
+	// Show the goal-line check line briefly.
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|HUD")
+	void SetGoalLineCheck(const FString& InCheckText);
 };

@@ -5,6 +5,9 @@
 // Seconds the goal banner stays on screen.
 static constexpr float GoalBannerDuration = 3.0f;
 
+// Seconds the goal-line check line stays on screen.
+static constexpr float GoalLineCheckDuration = 3.0f;
+
 // Match events kept in the on-screen feed.
 static constexpr int32 MaxFeedEvents = 4;
 
@@ -29,6 +32,8 @@ AFootballHUD::AFootballHUD()
 	, SubsRemainingHome(5)
 	, SubsRemainingAway(5)
 	, GoalBannerTimerSeconds(0.0f)
+	, bShowVARReview(false)
+	, GoalLineCheckTimerSeconds(0.0f)
 {
 }
 
@@ -77,6 +82,23 @@ void AFootballHUD::DrawHUD()
 		GoalBannerTimerSeconds = FMath::Max(0.0f, GoalBannerTimerSeconds - DeltaTime);
 		DrawText(TEXT("GOAL!"), FLinearColor::Yellow, ScreenWidth * 0.5f - 60.0f, ScreenHeight * 0.3f, HUDFont, 2.5f);
 		DrawText(GoalBannerText, FLinearColor::White, ScreenWidth * 0.5f - 60.0f, ScreenHeight * 0.3f + 60.0f, HUDFont, 1.5f);
+	}
+
+	// VAR review banner: shown while a review is in progress.
+	if (bShowVARReview)
+	{
+		DrawRect(FLinearColor(0.0f, 0.0f, 0.0f, 0.7f), ScreenWidth * 0.5f - 180.0f, ScreenHeight * 0.2f, 360.0f, 70.0f);
+		DrawText(TEXT("VAR REVIEW"), FLinearColor::Yellow, ScreenWidth * 0.5f - 70.0f, ScreenHeight * 0.2f + 10.0f, HUDFont, 1.2f);
+		DrawText(VARReviewText, FLinearColor::White, ScreenWidth * 0.5f - 70.0f, ScreenHeight * 0.2f + 40.0f, HUDFont, 1.0f);
+	}
+
+	// Goal-line check line: shown briefly after a close call.
+	if (GoalLineCheckTimerSeconds > 0.0f)
+	{
+		// DrawHUD runs every frame, so the timer counts down here.
+		const float DeltaTime = GetWorld() ? GetWorld()->GetDeltaSeconds() : 0.0f;
+		GoalLineCheckTimerSeconds = FMath::Max(0.0f, GoalLineCheckTimerSeconds - DeltaTime);
+		DrawText(GoalLineCheckText, FLinearColor::Yellow, ScreenWidth * 0.5f - 150.0f, ScreenHeight * 0.45f, HUDFont, 1.0f);
 	}
 
 	// Stats screen (halftime / full time): possession, shots, shots
@@ -173,4 +195,16 @@ void AFootballHUD::ShowGoalBanner(const FString& TeamName)
 {
 	GoalBannerText = TeamName;
 	GoalBannerTimerSeconds = GoalBannerDuration;
+}
+
+void AFootballHUD::SetVARReviewState(bool bInReviewing, const FString& InIncidentText)
+{
+	bShowVARReview = bInReviewing;
+	VARReviewText = InIncidentText;
+}
+
+void AFootballHUD::SetGoalLineCheck(const FString& InCheckText)
+{
+	GoalLineCheckText = InCheckText;
+	GoalLineCheckTimerSeconds = GoalLineCheckDuration;
 }

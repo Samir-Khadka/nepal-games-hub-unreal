@@ -58,6 +58,51 @@ FVector ABallActor::GetBallVelocity() const
 	return BallCollision->GetPhysicsLinearVelocity();
 }
 
+bool ABallActor::HasWholeBallCrossedLine(float GoalLineX, float BallRadiusCm, bool bAttackingPositiveX) const
+{
+	// The whole ball is over the line only when its centre has crossed
+	// the line by at least one ball radius.
+	const float BallX = GetActorLocation().X;
+	return bAttackingPositiveX
+		? (BallX >= GoalLineX + BallRadiusCm)
+		: (BallX <= GoalLineX - BallRadiusCm);
+}
+
+float ABallActor::GetBallRadiusCm() const
+{
+	if (BallCollision)
+	{
+		return BallCollision->GetScaledSphereRadius();
+	}
+
+	// No collision component: fall back to a real football's radius,
+	// about 11 cm. (The collision sphere is larger, 22 cm, for
+	// gameplay, so this default only applies when the component is
+	// missing.)
+	return 11.0f;
+}
+
+EGoalLineResult ABallActor::CheckGoalLine(float GoalLineX, bool bAttackingPositiveX) const
+{
+	const float BallRadiusCm = GetBallRadiusCm();
+	if (HasWholeBallCrossedLine(GoalLineX, BallRadiusCm, bAttackingPositiveX))
+	{
+		return EGoalLineResult::GoalConfirmed;
+	}
+
+	// How far the ball centre is short of the line, in cm: positive
+	// while the centre is still behind the line.
+	const float BallX = GetActorLocation().X;
+	const float ShortOfLineCm = bAttackingPositiveX ? (GoalLineX - BallX) : (BallX - GoalLineX);
+	if (ShortOfLineCm > BallRadiusCm)
+	{
+		return EGoalLineResult::NoGoal;
+	}
+
+	// Within one radius of the line: too close to call on position alone.
+	return EGoalLineResult::CheckRequired;
+}
+
 void ABallActor::NotifyHit(UPrimitiveComponent* MyComp, AActor* Other, UPrimitiveComponent* OtherComp, bool bSelfMoved, FVector HitLocation, FVector HitNormal, FVector NormalImpulse, const FHitResult& Hit)
 {
 	Super::NotifyHit(MyComp, Other, OtherComp, bSelfMoved, HitLocation, HitNormal, NormalImpulse, Hit);

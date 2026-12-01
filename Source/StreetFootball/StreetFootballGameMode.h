@@ -8,6 +8,8 @@
 
 #include "CoreMinimal.h"
 #include "GameFramework/GameModeBase.h"
+#include "VARReview.h"
+#include "BallActor.h"
 #include "StreetFootballGameMode.generated.h"
 
 class AFootballerCharacter;
@@ -234,6 +236,40 @@ public:
 
 	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Events")
 	void AddMatchEvent(const FString& Description);
+
+	// VAR review: owned by the game mode, created in the constructor.
+	UPROPERTY(BlueprintReadOnly, Category = "StreetFootball|VAR")
+	UStreetFootballVARReview* VARReview;
+
+	// True while a VAR review is in progress; the HUD reads this flag.
+	UPROPERTY(BlueprintReadOnly, Category = "StreetFootball|VAR")
+	bool bVARReviewActive;
+
+	// Plain-English name of the incident under review, for the HUD.
+	UPROPERTY(BlueprintReadOnly, Category = "StreetFootball|VAR")
+	FString CurrentVARIncidentText;
+
+	// Ask for a VAR review of an incident. Returns false when a review
+	// is already running. When a review starts, the event is added to
+	// the match-events feed and the match clock pauses until the
+	// review resolves.
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|VAR")
+	bool RequestVARReview(EVARIncidentType IncidentType, bool bOffsideEvidence, bool bFoulEvidence, bool bHandballEvidence, bool bWrongPlayerEvidence);
+
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|VAR")
+	EVARReviewState GetVARState() const;
+
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|VAR")
+	EVARDecision GetVARDecision() const;
+
+	// Goal-line check for a goal: the ball against the goal line at
+	// X = +/-5250 cm on the 105 m pitch (the goal X already used by
+	// the AI). Call this before confirming a goal; it does not change
+	// how ScoreGoal works. A near-line ball adds a goal-line check
+	// event to the match-events feed. Not const: logging that event
+	// mutates the match state.
+	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Match")
+	EGoalLineResult CheckGoalLineForGoal(ABallActor* Ball, bool bHomeAttackingPositiveX);
 
 	UFUNCTION(BlueprintCallable, Category = "StreetFootball|Events")
 	TArray<FMatchEvent> GetRecentEvents(int32 Count) const;

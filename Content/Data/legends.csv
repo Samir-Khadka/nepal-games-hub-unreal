@@ -1,0 +1,63 @@
+LegendID,PlayerName,Nation,Position,EraYears,MainClubs,Note
+L001,Pelé,BRA,FW,1956–1977,Santos; New York Cosmos,"Three-time World Cup winner; scored over 1,000 career goals"
+L002,Diego Maradona,ARG,FW,1976–1997,Boca Juniors; Barcelona; Napoli,Won the 1986 World Cup almost single-handedly; Napoli's greatest icon
+L003,Lionel Messi,ARG,FW,2004–present,Barcelona; Paris Saint-Germain; Inter Miami,Record eight Ballon d'Or awards; 2022 World Cup winner
+L004,Cristiano Ronaldo,POR,FW,2002–present,Sporting CP; Manchester United; Real Madrid; Juventus; Al-Nassr,Five Ballon d'Or awards; all-time top scorer in men's international football
+L005,Johan Cruyff,NED,FW,1964–1984,Ajax; Barcelona; Feyenoord,Architect of Total Football; three Ballon d'Or awards
+L006,Franz Beckenbauer,GER,DF,1964–1983,Bayern Munich; New York Cosmos; Hamburger SV,Won the World Cup as player and manager; redefined the sweeper role
+L007,Zinedine Zidane,FRA,MF,1989–2006,Cannes; Bordeaux; Juventus; Real Madrid,1998 World Cup hero; one of the most elegant midfielders ever
+L008,Ronaldo Nazário,BRA,FW,1993–2011,Cruzeiro; PSV Eindhoven; Barcelona; Inter; Real Madrid; Milan; Corinthians,Two-time World Cup winner; nicknamed O Fenômeno for his explosive pace and finishing
+L009,Ronaldinho,BRA,FW,1998–2015,Grêmio; Paris Saint-Germain; Barcelona; Milan; Flamengo; Atlético Mineiro,2002 World Cup winner; Ballon d'Or 2005; the joyful face of the beautiful game
+L010,Paolo Maldini,ITA,DF,1984–2009,Milan,One-club legend; 25 seasons at Milan and five European Cups
+L011,Lev Yashin,URS,GK,1950–1971,Dynamo Moscow,The Black Spider; only goalkeeper ever to win the Ballon d'Or
+L012,Alfredo Di Stéfano,ARG,FW,1945–1966,River Plate; Millonarios; Real Madrid; Espanyol,The Blond Arrow; led Real Madrid to five straight European Cups
+L013,Garrincha,BRA,FW,1953–1972,Botafogo; Corinthians,Joy of the People; starred at the 1958 and 1962 World Cups
+L014,Bobby Charlton,ENG,MF,1956–1980,Manchester United; Preston North End,1966 World Cup winner; Munich air disaster survivor who rebuilt United
+L015,George Best,NIR,FW,1963–1984,Manchester United,European Cup winner 1968; one of the most gifted dribblers ever
+L016,Eusébio,POR,FW,1961–1979,Benfica; Boston Minutemen; Monterrey,The Black Panther; 1965 Ballon d'Or; top scorer at the 1966 World Cup
+L017,Gerd Müller,GER,FW,1963–1981,Bayern Munich; Fort Lauderdale Strikers,Der Bomber; 68 goals in 62 games for West Germany
+L018,Michel Platini,FRA,MF,1972–1987,Nancy; Saint-Étienne; Juventus,Three straight Ballon d'Or awards; starred at Euro 1984
+L019,Marco van Basten,NED,FW,1981–1995,Ajax; Milan,Three Ballon d'Or awards; famous volley won Euro 1988
+L020,Lothar Matthäus,GER,MF,1979–2000,Borussia Mönchengladbach; Bayern Munich; Inter,Most-capped German player; 1990 World Cup-winning captain
+L021,Franco Baresi,ITA,DF,1977–1997,Milan,One-club Milan captain; cornerstone of Sacchi's great defence
+L022,Cafu,BRA,DF,1989–2008,São Paulo; Real Zaragoza; Roma; Milan,Only player to appear in three straight World Cup finals; 142 Brazil caps
+L023,Roberto Carlos,BRA,DF,1991–2015,Palmeiras; Inter; Real Madrid; Fenerbahçe; Corinthians,2002 World Cup winner; famous for his bending free kicks
+L024,Xavi Hernández,ESP,MF,1998–2019,Barcelona; Al Sadd,Metronome of Barcelona and Spain's tiki-taka era; 2010 World Cup winner
+L025,Andrés Iniesta,ESP,MF,2002–2024,Barcelona; Vissel Kobe; Emirates,Scored Spain's 2010 World Cup final winner; four Champions Leagues
+L026,Iker Casillas,ESP,GK,1999–2020,Real Madrid; Porto,San Iker; captained Spain to the 2010 World Cup and two Euros
+L027,Gianluigi Buffon,ITA,GK,1995–2023,Parma; Juventus; Paris Saint-Germain,"2006 World Cup winner; 176 Italy caps, a European record for a goalkeeper"
+L028,Sergio Ramos,ESP,DF,2004–present,Sevilla; Real Madrid; Paris Saint-Germain; Monterrey,2010 World Cup winner; scored the 93rd-minute header in the 2014 Champions League final
+L029,Luka Modrić,CRO,MF,2003–present,Dinamo Zagreb; Tottenham Hotspur; Real Madrid; Milan,2018 Ballon d'Or; led Croatia to the 2018 World Cup final
+L030,Kevin De Bruyne,BEL,MF,2008–present,Genk; Chelsea; VfL Wolfsburg; Manchester City; Napoli,One of the best playmakers of his generation; key to Manchester City's treble
+L031,Mohamed Salah,EGY,FW,2010–present,Al Mokawloon; Basel; Chelsea; Fiorentina; Roma; Liverpool,Egypt's greatest modern player; Premier League record 32-goal season in 2017-18
+L032,Neymar,BRA,FW,2009–present,Santos; Barcelona; Paris Saint-Germain; Al-Hilal,Brazil's second-highest scorer ever; Olympic gold 2016
+L033,Thierry Henry,FRA,FW,1994–2014,Monaco; Juventus; Arsenal; Barcelona; New York Red Bulls,1998 World Cup winner; Arsenal's all-time top scorer
+L034,Dennis Bergkamp,NED,FW,1986–2006,Ajax; Inter; Arsenal,The Iceman; famous for his flawless first touch
+L035,Ruud Gullit,NED,MF,1979–1998,Feyenoord; PSV Eindhoven; Milan; Sampdoria; Chelsea,1987 Ballon d'Or; captained the Netherlands to Euro 1988
+L036,Frank Rijkaard,NED,MF,1980–1995,Ajax; Sporting CP; Real Zaragoza; Milan,Euro 1988 winner; dominant defensive midfielder and later great coach
+L037,Clarence Seedorf,NED,MF,1992–2014,Ajax; Sampdoria; Real Madrid; Inter; Milan; Botafogo,Only player to win the Champions League with three different clubs
+L038,Andrea Pirlo,ITA,MF,1995–2017,Brescia; Inter; Milan; Juventus; New York City FC,Il Maestro; 2006 World Cup winner; the deep-lying playmaker's playmaker
+L039,Francesco Totti,ITA,FW,1992–2017,Roma,One-club Roma captain; 2006 World Cup winner
+L040,Alessandro Del Piero,ITA,FW,1991–2014,Juventus; Sydney FC,2006 World Cup winner; Juventus' all-time top scorer
+L041,Raúl,ESP,FW,1994–2015,Real Madrid; Schalke 04; Al Sadd; New York Cosmos,Real Madrid's captain and record scorer for years; three Champions Leagues
+L042,David Beckham,ENG,MF,1992–2013,Manchester United; Real Madrid; LA Galaxy; Milan; Paris Saint-Germain,Iconic free-kick taker; won league titles in four countries
+L043,Steven Gerrard,ENG,MF,1998–2016,Liverpool; LA Galaxy,Liverpool captain; inspired the 2005 Champions League comeback in Istanbul
+L044,Frank Lampard,ENG,MF,1995–2016,West Ham United; Chelsea; Manchester City; New York City FC,Chelsea's all-time top scorer from midfield
+L045,Wayne Rooney,ENG,FW,2002–2021,Everton; Manchester United; D.C. United; Derby County,Manchester United and England's all-time top scorer
+L046,Alan Shearer,ENG,FW,1988–2006,Southampton; Blackburn Rovers; Newcastle United,Premier League's all-time top scorer with 260 goals
+L047,Gary Lineker,ENG,FW,1978–1994,Leicester City; Everton; Barcelona; Tottenham Hotspur; Nagoya Grampus,Golden Boot at the 1986 World Cup; never booked in his career
+L048,Kenny Dalglish,SCO,FW,1969–1990,Celtic; Liverpool,King Kenny; Scotland's joint-record scorer; six league titles with Liverpool
+L049,Ryan Giggs,WAL,MF,1990–2014,Manchester United,13 Premier League titles; 963 appearances for Manchester United
+L050,Gareth Bale,WAL,FW,2006–2023,Southampton; Tottenham Hotspur; Real Madrid; Los Angeles FC,Wales' record scorer; five Champions Leagues with Real Madrid
+L051,Robert Lewandowski,POL,FW,2005–present,Borussia Dortmund; Bayern Munich; Barcelona,Scored five goals in nine minutes; 2020 FIFA Best Men's Player
+L052,Erling Haaland,NOR,FW,2015–present,Bryne; Molde; Red Bull Salzburg; Borussia Dortmund; Manchester City,Record 36 Premier League goals in his debut season
+L053,Kylian Mbappé,FRA,FW,2015–present,Monaco; Paris Saint-Germain; Real Madrid,2018 World Cup winner at 19; hat-trick in the 2022 final
+L054,Didier Drogba,CIV,FW,1998–2018,Le Mans; Guingamp; Marseille; Chelsea; Galatasaray; Montreal Impact; Phoenix Rising,Chelsea's 2012 Champions League final hero; Ivory Coast's all-time top scorer
+L055,Samuel Eto'o,CMR,FW,1997–2019,Real Madrid; Mallorca; Barcelona; Inter; Anzhi Makhachkala; Chelsea; Everton; Antalyaspor; Konyaspor; Qatar SC,Won the treble twice with two clubs; four-time African Footballer of the Year
+L056,George Weah,LBR,FW,1985–2003,Monaco; Paris Saint-Germain; Milan; Chelsea; Manchester City; Marseille,Only African Ballon d'Or winner (1995); later President of Liberia
+L057,Roger Milla,CMR,FW,1966–1996,Tonnerre Yaoundé; Valenciennes; Monaco; Bastia; Saint-Étienne; Montpellier; JS Saint-Pierroise,Oldest World Cup scorer at 42; iconic corner-flag dance at Italia 90
+L058,Hristo Stoichkov,BUL,FW,1982–2003,CSKA Sofia; Barcelona; Parma; Al-Nassr; Kashiwa Reysol; Chicago Fire; D.C. United,1994 Ballon d'Or; led Bulgaria to the 1994 World Cup semi-final
+L059,Romário,BRA,FW,1985–2009,Vasco da Gama; PSV Eindhoven; Barcelona; Flamengo; Valencia; Fluminense,1994 World Cup winner and FIFA World Player of the Year
+L060,Rivaldo,BRA,FW,1991–2015,Santa Cruz; Mogi Mirim; Corinthians; Palmeiras; Deportivo La Coruña; Barcelona; Milan; Olympiacos; AEK Athens; Bunyodkor,1999 Ballon d'Or; 2002 World Cup winner
+L061,Kaká,BRA,MF,2001–2017,São Paulo; Milan; Real Madrid; Orlando City,2007 Ballon d'Or; last player born before Messi/Ronaldo era to win it
+L062,Zico,BRA,MF,1971–1994,Flamengo; Udinese; Kashima Antlers,The White Pelé; Flamengo's greatest ever player

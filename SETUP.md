@@ -3,20 +3,23 @@
 Everything in this file happens on **a Windows PC**. Nothing here can be
 done from the machine that wrote this scaffold.
 
-## 0. Sanity-check the scaffold (optional, no engine needed)
+## 0. Sanity-check the scaffold first (no engine needed)
 
-Before opening the project, you can run the two Python checks from any
-machine with Python 3.10+ — no Unreal install required:
+Run the two Python checks before anything else, from any machine with
+Python 3.10+ — no Unreal install required:
 
 ```bash
 python3 tests/verify_logic.py    # game logic + CSVs vs TeamData.h
 python3 tests/static_checks.py   # uproject, INI files, C++ structure, input bindings
 ```
 
-Both must exit 0. They also run automatically on every push via
+Both must exit 0 (1,458 logic checks and 336 static checks at the time
+of writing). They also run automatically on every push via
 `.github/workflows/scaffold-check.yml`. They catch data, config and logic
 mistakes — they do **not** prove the project compiles; only step 5 below
-does that.
+does that. If a check fails, fix the named file (or the data) before
+opening the editor: a failing check means the CSVs and the C++ structs
+have drifted, and the DataTable import in step 6 will fail the same way.
 
 ## 1. Check the PC meets the requirements
 
@@ -73,13 +76,32 @@ spaces if possible, e.g. `C:\Projects\StreetFootball\`.
 Do them in this order. Each `Content/*/README.md` lists the exact assets
 for its folder.
 
-1. **Data first:** in the Content Browser, import `Content/Data/teams.csv`
-   and `Content/Data/players.csv` as DataTables (row structs `FTeamInfoRow`
-   and `FTeamPlayerRow`). They land at `/Game/Data/DT_Teams` and
-   `/Game/Data/DT_Players`. See `Content/Data/README.md`. The players
-   table has 18 rows per team (11 starters + 7 substitutes, `SquadRole`
-   column last); the CSV header order must match `TeamData.h`
-   field-for-field — `tests/verify_logic.py` checks this.
+1. **Data first:** in the Content Browser, import every CSV in
+   `Content/Data/` as a DataTable, choosing the row struct shown here.
+   They land at `/Game/Data/<name>`. See `Content/Data/README.md` for
+   the full table, the ID ranges and the squad-by-ID-range rule. The
+   CSV header order must match `TeamData.h` field-for-field —
+   `tests/verify_logic.py` checks this, and the import will fail in the
+   editor if the columns drift.
+
+   | CSV | Row struct | DataTable asset |
+   |---|---|---|
+   | `teams.csv` | `FTeamInfoRow` | `/Game/Data/DT_Teams` |
+   | `players.csv` | `FTeamPlayerRow` | `/Game/Data/DT_Players` |
+   | `national_teams.csv` | `FNationalTeamRow` | `/Game/Data/DT_NationalTeams` |
+   | `national_squads.csv` | `FNationalSquadRow` | `/Game/Data/DT_NationalSquads` |
+   | `clubs.csv` | `FClubRow` | `/Game/Data/DT_Clubs` |
+   | `leagues.csv` | `FLeagueRow` | `/Game/Data/DT_Leagues` |
+   | `competitions.csv` | `FCompetitionRow` | `/Game/Data/DT_Competitions` |
+   | `legends.csv` | `FLegendRow` | `/Game/Data/DT_Legends` |
+
+   The players table has 2,329 rows: 72 fictional Nepali players, 1,728
+   top-5-league squad players and 529 extra internationals. A club's
+   18-man squad is the rows whose PlayerID falls in that league's range
+   (see `Content/Data/README.md`) — do not count TeamName rows, because
+   73 extra internationals play for top-5 clubs without being in the
+   squad. In `players.csv`, `PlayerID` is the first column and `Nation`
+   the last; `SquadRole` is second-to-last.
 2. **Stadium map:** create the level `Maps/StadiumMain` — 105×68 m pitch
    with mow stripes and markings, goals with nets, four stands, floodlight
    pylons, pagoda roofs and a Himalaya backdrop (see `GAME_DESIGN.md` for
@@ -105,7 +127,18 @@ for its folder.
    `GAME_DESIGN.md`. Wire the squad screen's substitution buttons to
    `AStreetFootballGameMode::MakeSubstitution` (allowed only at a
    stoppage or halftime — `CanSubstitute` tells the UI when) and the
-   stats screen to `AFootballHUD::SetShowStats`.
+   stats screen to `AFootballHUD::SetShowStats`. Wire the competition
+   UI to the game instance: `StartLeagueSeason` /
+   `StartWorldCupStyleTournament` / `StartChampionsLeagueStyleTournament`
+   / `SelectLegendsTeam`, and read the tables from
+   `GetCompetitionManager()`. Wire the VAR banner and the goal-line
+   check line to the HUD: the game mode already feeds them via
+   `AFootballHUD::SetVARReviewState` and `SetGoalLineCheck` (VAR banner
+   while a review runs, goal-line line for 3 s after a near-line call).
+   Two entry points have no C++ caller yet and must be called from
+   Blueprint: `RequestVARReview` on the game mode (the menu or HUD
+   needs a button for it), and `CheckGoalLineForGoal` (call it before
+   confirming a goal — `ScoreGoal` does not call it itself).
 6. **Audio:** add crowd ambience, whistle, kick and goal-cheer sounds
    (original or licensed only — never rip audio from another game).
 7. **Play-test:** Play In Editor, then a full match start to finish.

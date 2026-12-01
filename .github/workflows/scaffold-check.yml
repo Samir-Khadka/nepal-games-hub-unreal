@@ -1,0 +1,29 @@
+# StreetFootball scaffold check
+#
+# Runs on every push: validates the project files and the pure game logic
+# without needing the Unreal Editor. Compilation and editor work still
+# happen on a PC with UE 5.8 (see SETUP.md) — this workflow only catches
+# data, config and logic mistakes early.
+name: Scaffold check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  scaffold-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check uproject, INI files, C++ structure and input bindings
+        run: python3 tests/static_checks.py
+
+      - name: Check data tables and game logic
+        run: python3 tests/verify_logic.py
